@@ -80,3 +80,12 @@
 - Kept the canonical four-page visual PDF; excluded the older PDF and mockup references in the Claude archive.
 - Validation: supplemental generator completed with 344 entries, 64 core flags, 26 types represented, 11 Gentle swaps and 16 care notes. The 688 records remain two separate catalogues pending semantic deduplication and normalization.
 - Documentation only. No app code or cloud resources created; Phase 1 remains NOT STARTED.
+
+
+## 2026-12-10 — Phase 1 scaffold started
+- Added the root Next.js App Router + TypeScript application scaffold while preserving the design documentation under `ZTAGAME-docs/`.
+- Added Tailwind CSS v4, Zustand, Framer Motion, Vitest, ESLint, Prettier and strict TypeScript configuration.
+- Added a responsive placeholder home page and project-identity smoke test.
+- Configured static export to `out/` and Firebase Hosting configuration targeting that directory; Firebase CLI initialization and deployment remain pending.
+- Added GitHub Actions CI for lint, typecheck, tests and production build, plus root agent instructions.
+- Local dependency installation, lockfile generation and validation are pending; no Supabase, Cloudflare, billing or production deployment was created.
