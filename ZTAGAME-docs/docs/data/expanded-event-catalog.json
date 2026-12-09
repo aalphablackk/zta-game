@@ -1,0 +1,9607 @@
+{
+ "version": 1,
+ "total": 344,
+ "core": 64,
+ "minigames": {
+  "MG-01": {
+   "name": "Tap Dodge",
+   "family": "Motion & Pace"
+  },
+  "MG-02": {
+   "name": "Rhythm Timing",
+   "family": "Timing"
+  },
+  "MG-03": {
+   "name": "Sweet-Spot Meter",
+   "family": "Timing"
+  },
+  "MG-04": {
+   "name": "Sequence Memory",
+   "family": "Puzzle & Planning"
+  },
+  "MG-05": {
+   "name": "Dialogue Duel",
+   "family": "Conversation & Choice"
+  },
+  "MG-06": {
+   "name": "Lane Steering",
+   "family": "Motion & Pace"
+  },
+  "MG-07": {
+   "name": "Swipe & Parry",
+   "family": "Reaction"
+  },
+  "MG-08": {
+   "name": "Rush Management",
+   "family": "Management"
+  },
+  "MG-09": {
+   "name": "Repair Puzzle",
+   "family": "Puzzle & Planning"
+  },
+  "MG-10": {
+   "name": "Hold & Release",
+   "family": "Timing"
+  },
+  "MG-11": {
+   "name": "Spot & Pick",
+   "family": "Puzzle & Planning"
+  },
+  "MG-12": {
+   "name": "Choice Scene",
+   "family": "Conversation & Choice"
+  },
+  "MG-13": {
+   "name": "Read the Room",
+   "family": "Conversation & Choice"
+  },
+  "MG-14": {
+   "name": "Quiz Sprint",
+   "family": "Puzzle & Planning"
+  },
+  "MG-15": {
+   "name": "Trade & Haggle",
+   "family": "Conversation & Choice"
+  },
+  "MG-16": {
+   "name": "Budget Balancer",
+   "family": "Puzzle & Planning"
+  },
+  "MG-17": {
+   "name": "Steady Trace",
+   "family": "Puzzle & Planning"
+  },
+  "MG-18": {
+   "name": "Balance Stack",
+   "family": "Puzzle & Planning"
+  },
+  "MG-19": {
+   "name": "Route Planner",
+   "family": "Puzzle & Planning"
+  },
+  "MG-20": {
+   "name": "Mix Lab",
+   "family": "Puzzle & Planning"
+  },
+  "MG-21": {
+   "name": "Clue Board",
+   "family": "Puzzle & Planning"
+  },
+  "MG-22": {
+   "name": "Pace Meter",
+   "family": "Motion & Pace"
+  },
+  "MG-23": {
+   "name": "Aim & Shoot",
+   "family": "Timing"
+  },
+  "MG-24": {
+   "name": "Plate Spinner",
+   "family": "Management"
+  },
+  "MG-25": {
+   "name": "Tune Dial",
+   "family": "Timing"
+  },
+  "MG-26": {
+   "name": "Calm Reset",
+   "family": "Restore"
+  }
+ },
+ "tones": {
+  "T": "Threat",
+  "O": "Opportunity",
+  "S": "Social",
+  "M": "Moral",
+  "E": "Everyday",
+  "C": "Crisis",
+  "X": "Milestone"
+ },
+ "domains": [
+  {
+   "code": "HM",
+   "name": "Home & daily life",
+   "intro": "Small moments at home that teach resourcefulness. Mostly Everyday tone.",
+   "count": 16
+  },
+  {
+   "code": "CM",
+   "name": "Commute, street & transport",
+   "intro": "Getting from A to B. Threat scenes are capped (see pacing), and every one has a safe option and a non-violent Gentle version.",
+   "count": 17
+  },
+  {
+   "code": "JB",
+   "name": "Work & Zero Jobs",
+   "intro": "Survival work and everyday workplaces. These scenes teach Business and Discipline and keep the player from ever being stuck.",
+   "count": 18
+  },
+  {
+   "code": "MN",
+   "name": "Money & housing",
+   "intro": "Rent, bills, debt, windfalls and big purchases. Financial literacy is taught in plain language, never preached.",
+   "count": 18
+  },
+  {
+   "code": "HL",
+   "name": "Health & wellbeing",
+   "intro": "Body and mind. Mental health is treated respectfully and practically; no diagnosis, no shame. Outcomes here use 'how you showed up' language instead of pass/fail.",
+   "count": 19
+  },
+  {
+   "code": "FM",
+   "name": "Family",
+   "intro": "Family helps early and creates obligations later. Bereavement is a reflective scene with no mini-game and no grading.",
+   "count": 15
+  },
+  {
+   "code": "FR",
+   "name": "Friends & community",
+   "intro": "Loyalty, fun and growth with friends and neighbours. These scenes keep life from being all work.",
+   "count": 11
+  },
+  {
+   "code": "RM",
+   "name": "Romance",
+   "intro": "Healthy relationship modelling: boundaries, consent and communication. No coercive mechanics; break-ups are handled with care.",
+   "count": 16
+  },
+  {
+   "code": "RV",
+   "name": "Rivals & mentors",
+   "intro": "People who push you or guide you. Rivals can become allies; mentors deliver honest, evidence-based encouragement.",
+   "count": 10
+  },
+  {
+   "code": "CR",
+   "name": "Career (any path)",
+   "intro": "Scenes any career can use: interviews, pitches, reviews, deadlines, networking. Career packs reuse these and add their own.",
+   "count": 19
+  },
+  {
+   "code": "PF",
+   "name": "Performance & creative",
+   "intro": "Stage, studio and studio-like creative work. The Musician pack (first career) is drawn largely from here.",
+   "count": 23
+  },
+  {
+   "code": "BZ",
+   "name": "Business & enterprise",
+   "intro": "Stalls, shops, restaurants and companies. These scenes teach cash flow and people skills.",
+   "count": 18
+  },
+  {
+   "code": "SP",
+   "name": "Sports & competition",
+   "intro": "Training, fixtures and big matches across many sports. Injury and age-curve scenes are included.",
+   "count": 17
+  },
+  {
+   "code": "ST",
+   "name": "Study & professional",
+   "intro": "Exams, clinics, courts, labs, cockpits and workshops: the scenes of licensed and knowledge careers.",
+   "count": 20
+  },
+  {
+   "code": "PS",
+   "name": "Public service & campaigns",
+   "intro": "Politics, activism, emergency services and duty careers. Tone is respectful; no partisan content is baked into events.",
+   "count": 15
+  },
+  {
+   "code": "ON",
+   "name": "Online & fame",
+   "intro": "Creators, public figures and anyone with an audience. Healthy-boundaries scenes are as common as growth scenes.",
+   "count": 16
+  },
+  {
+   "code": "HU",
+   "name": "Side hustles & contests",
+   "intro": "Racing, fighting, markets, battles and contests. Hustles are always optional, with named risk meters and legal alternatives.",
+   "count": 21
+  },
+  {
+   "code": "WD",
+   "name": "World, weather & seasons",
+   "intro": "The shared world: seasons, weather, economy and citywide events shift opportunities for everyone.",
+   "count": 15
+  },
+  {
+   "code": "TR",
+   "name": "Travel & adventure",
+   "intro": "Trips give perks, cultures and stories. Adventure scenes reward preparation and curiosity.",
+   "count": 12
+  },
+  {
+   "code": "MR",
+   "name": "Moral & community",
+   "intro": "Values scenes: the choice itself is the play. They shape reputation, relationships and flags without a right or wrong badge.",
+   "count": 14
+  },
+  {
+   "code": "LG",
+   "name": "Life stages & legacy",
+   "intro": "Milestones from coming of age to legacy and generation hand-offs. Most are celebrations or reflections, never punishments.",
+   "count": 14
+  }
+ ],
+ "events": [
+  {
+   "id": "HM-01",
+   "slug": "hm-slept-through-the-alarm",
+   "domain": "HM",
+   "title": "Slept through the alarm",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Wake up late before something important",
+   "approaches": [
+    {
+     "label": "Sprint there",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Call ahead",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Discipline",
+    "Allies"
+   ],
+   "safeOption": "Message them and reschedule",
+   "lessonSeed": "Backup alarm and an earlier night before big days",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-02",
+   "slug": "hm-kitchen-disaster",
+   "domain": "HM",
+   "title": "Kitchen disaster",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Cooking at home goes wrong",
+   "approaches": [
+    {
+     "label": "Rescue the dish",
+     "minigames": [
+      "MG-03",
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Calm"
+   ],
+   "safeOption": "Order cheap takeaway",
+   "lessonSeed": "Slow down on the steps you rush",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-03",
+   "slug": "hm-fire-in-the-kitchen",
+   "domain": "HM",
+   "title": "Fire in the kitchen",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Pan fire when focus is low",
+   "approaches": [
+    {
+     "label": "Contain it",
+     "minigames": [
+      "MG-04"
+     ]
+    },
+    {
+     "label": "Get out and call",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Cooking",
+    "Gear"
+   ],
+   "safeOption": "Leave and call emergency services",
+   "lessonSeed": "Lid on, heat off, leave if unsure",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-04",
+   "slug": "hm-power-cut-at-home",
+   "domain": "HM",
+   "title": "Power cut at home",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Lights go out in the evening",
+   "approaches": [
+    {
+     "label": "Fix the fuse",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Make the best of it",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Gear",
+    "Calm"
+   ],
+   "safeOption": "Candle plus a call to a friend",
+   "lessonSeed": "Know where the fuse box is",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-05",
+   "slug": "hm-leaking-pipe",
+   "domain": "HM",
+   "title": "Leaking pipe",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Water on the floor",
+   "approaches": [
+    {
+     "label": "Stop the leak",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Mop and report",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Handy",
+    "Gear",
+    "Money"
+   ],
+   "safeOption": "Call the landlord",
+   "lessonSeed": "Learn the stopcock and report early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-06",
+   "slug": "hm-cracked-phone-before-a-call",
+   "domain": "HM",
+   "title": "Cracked phone before a call",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Screen breaks before a key call",
+   "approaches": [
+    {
+     "label": "Quick fix",
+     "minigames": [
+      "MG-17"
+     ]
+    },
+    {
+     "label": "Borrow one",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Money",
+    "Allies"
+   ],
+   "safeOption": "Borrow a phone",
+   "lessonSeed": "Back things up; small repairs are learnable",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-07",
+   "slug": "hm-locked-out-at-night",
+   "domain": "HM",
+   "title": "Locked out at night",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Keys missing at the door",
+   "approaches": [
+    {
+     "label": "Retrace your steps",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Call a friend",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Allies"
+   ],
+   "safeOption": "Wait at a cafe for the spare",
+   "lessonSeed": "Leave a spare with someone you trust",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-08",
+   "slug": "hm-noisy-neighbours",
+   "domain": "HM",
+   "title": "Noisy neighbours",
+   "core": false,
+   "tone": "social",
+   "trigger": "Party next door before a big day",
+   "approaches": [
+    {
+     "label": "Knock politely",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Earplugs and rest",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Energy",
+    "Reputation"
+   ],
+   "safeOption": "Earplugs and an early night",
+   "lessonSeed": "Say what you need, kindly and early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-09",
+   "slug": "hm-laundry-disaster",
+   "domain": "HM",
+   "title": "Laundry disaster",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Colours bleed before an interview",
+   "approaches": [
+    {
+     "label": "Treat the stain",
+     "minigames": [
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Handy",
+    "Calm"
+   ],
+   "safeOption": "Wear your second-best outfit",
+   "lessonSeed": "Sort first, panic never",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-10",
+   "slug": "hm-moving-day",
+   "domain": "HM",
+   "title": "Moving day",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You move to a new place",
+   "approaches": [
+    {
+     "label": "Pack the van",
+     "minigames": [
+      "MG-18"
+     ]
+    },
+    {
+     "label": "Plan the route",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Allies",
+    "Money"
+   ],
+   "safeOption": "Hire movers",
+   "lessonSeed": "Ask friends early and pack smart",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-11",
+   "slug": "hm-hosting-dinner",
+   "domain": "HM",
+   "title": "Hosting dinner",
+   "core": false,
+   "tone": "social",
+   "trigger": "Friends or family come over",
+   "approaches": [
+    {
+     "label": "Time the courses",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Keep it simple",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Calm"
+   ],
+   "safeOption": "Order in and enjoy the company",
+   "lessonSeed": "Simple done well beats fancy done rushed",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-12",
+   "slug": "hm-grocery-budget-stretch",
+   "domain": "HM",
+   "title": "Grocery budget stretch",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Money is tight this week",
+   "approaches": [
+    {
+     "label": "Plan the basket",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Discipline"
+   ],
+   "safeOption": "Cheap staples and leftovers",
+   "lessonSeed": "Planning saves more than coupons",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-13",
+   "slug": "hm-suspicious-text-message",
+   "domain": "HM",
+   "title": "Suspicious text message",
+   "core": false,
+   "tone": "threat",
+   "trigger": "A link says you won a prize",
+   "approaches": [
+    {
+     "label": "Spot the fake",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Street smarts",
+    "Attention"
+   ],
+   "safeOption": "Delete and report it",
+   "lessonSeed": "Urgent plus too good to be true means pause",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-14",
+   "slug": "hm-garden-in-bloom",
+   "domain": "HM",
+   "title": "Garden in bloom",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A hobby plant finally flowers",
+   "approaches": [
+    {
+     "label": "Tend it right",
+     "minigames": [
+      "MG-03"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Hobby skill"
+   ],
+   "safeOption": "Enjoy it and take a photo",
+   "lessonSeed": "Slow effort compounds quietly",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-15",
+   "slug": "hm-surprise-visitor",
+   "domain": "HM",
+   "title": "Surprise visitor",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Someone drops by and the home is messy",
+   "approaches": [
+    {
+     "label": "Tidy sprint",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Allies"
+   ],
+   "safeOption": "Take them out for coffee",
+   "lessonSeed": "A few minutes of prep beats a week of dread",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HM-16",
+   "slug": "hm-wi-fi-dies-at-a-deadline",
+   "domain": "HM",
+   "title": "Wi-Fi dies at a deadline",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Connection drops with work due",
+   "approaches": [
+    {
+     "label": "Troubleshoot",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Hotspot plan",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Calm"
+   ],
+   "safeOption": "Work offline and email an update",
+   "lessonSeed": "Communicate early when tools fail",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-01",
+   "slug": "cm-trouble-on-the-way-home",
+   "domain": "CM",
+   "title": "Trouble on the way home",
+   "core": true,
+   "tone": "threat",
+   "trigger": "Late walk home in a rough area",
+   "approaches": [
+    {
+     "label": "Run",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Talk it out",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Stand firm",
+     "minigames": [
+      "MG-07"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Street smarts",
+    "Confidence",
+    "Allies"
+   ],
+   "safeOption": "Hand it over (lose about 40 coins)",
+   "lessonSeed": "Rest first, take a taxi, or walk with a friend",
+   "gentleSwap": "Replace with a lost bag or a pickpocket on the main road",
+   "careNote": null
+  },
+  {
+   "id": "CM-02",
+   "slug": "cm-missed-the-bus",
+   "domain": "CM",
+   "title": "Missed the bus",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Late for an interview or a gig",
+   "approaches": [
+    {
+     "label": "Shortcut run",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Plan another route",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Fitness",
+    "Money"
+   ],
+   "safeOption": "Pay for a cab",
+   "lessonSeed": "Leave 10 minutes earlier for important things",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-03",
+   "slug": "cm-pickpocket-at-the-market",
+   "domain": "CM",
+   "title": "Pickpocket at the market",
+   "core": true,
+   "tone": "threat",
+   "trigger": "Crowded market stall area",
+   "approaches": [
+    {
+     "label": "Spot them",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Street smarts",
+    "Attention"
+   ],
+   "safeOption": "Keep valuables zipped inside",
+   "lessonSeed": "Awareness beats speed",
+   "gentleSwap": "Replace with a hawker overcharging you",
+   "careNote": null
+  },
+  {
+   "id": "CM-04",
+   "slug": "cm-packed-train-your-stop-is-next",
+   "domain": "CM",
+   "title": "Packed train, your stop is next",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Rush hour on public transport",
+   "approaches": [
+    {
+     "label": "Push through politely",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Ask for room",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Confidence"
+   ],
+   "safeOption": "Get off one stop early",
+   "lessonSeed": "Polite words open more doors than elbows",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-05",
+   "slug": "cm-flat-tyre-on-the-way",
+   "domain": "CM",
+   "title": "Flat tyre on the way",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Bike or car trouble before a gig",
+   "approaches": [
+    {
+     "label": "Change it",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Call for help",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Handy",
+    "Gear",
+    "Money"
+   ],
+   "safeOption": "Call roadside help",
+   "lessonSeed": "Check tyres before long trips",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-06",
+   "slug": "cm-lost-in-a-new-neighbourhood",
+   "domain": "CM",
+   "title": "Lost in a new neighbourhood",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Wrong turn in an unfamiliar area",
+   "approaches": [
+    {
+     "label": "Find the route",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Ask a local",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Confidence"
+   ],
+   "safeOption": "Use a paid map app or taxi",
+   "lessonSeed": "Asking is a skill, not a weakness",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-07",
+   "slug": "cm-taxi-overcharge",
+   "domain": "CM",
+   "title": "Taxi overcharge",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A driver quotes a price that feels off",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Street smarts",
+    "Confidence"
+   ],
+   "safeOption": "Ask the fare up front next time",
+   "lessonSeed": "Agree the price before you ride",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-08",
+   "slug": "cm-heavy-rain-on-the-commute",
+   "domain": "CM",
+   "title": "Heavy rain on the commute",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Storm before something important",
+   "approaches": [
+    {
+     "label": "Dash",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Plan shelter stops",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Gear"
+   ],
+   "safeOption": "Wait it out and message ahead",
+   "lessonSeed": "A spare layer is cheap insurance",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-09",
+   "slug": "cm-last-bus-is-gone",
+   "domain": "CM",
+   "title": "Last bus is gone",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Stranded late at night",
+   "approaches": [
+    {
+     "label": "Plan the route",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Call a friend",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Allies",
+    "Money"
+   ],
+   "safeOption": "Share a cab with a friend",
+   "lessonSeed": "Know your options before you need them",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-10",
+   "slug": "cm-bike-courier-dash",
+   "domain": "CM",
+   "title": "Bike courier dash",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A rush delivery weaves through traffic",
+   "approaches": [
+    {
+     "label": "Weave through",
+     "minigames": [
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Driving",
+    "Nerve",
+    "Gear"
+   ],
+   "safeOption": "Take the slower safe route",
+   "lessonSeed": "Speed only counts if you arrive safely",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-11",
+   "slug": "cm-road-rage",
+   "domain": "CM",
+   "title": "Road rage",
+   "core": false,
+   "tone": "threat",
+   "trigger": "A driver confronts you on the road",
+   "approaches": [
+    {
+     "label": "De-escalate",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Pull away",
+     "minigames": [
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Confidence"
+   ],
+   "safeOption": "Drive on and avoid eye contact",
+   "lessonSeed": "You never have to win this one",
+   "gentleSwap": "Replace with a parking dispute",
+   "careNote": null
+  },
+  {
+   "id": "CM-12",
+   "slug": "cm-fare-inspector",
+   "domain": "CM",
+   "title": "Fare inspector",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You are caught without a ticket",
+   "approaches": [
+    {
+     "label": "Explain",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Reputation"
+   ],
+   "safeOption": "Pay the fine",
+   "lessonSeed": "Small honest mistakes are fixable",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-13",
+   "slug": "cm-loose-dog-on-the-path",
+   "domain": "CM",
+   "title": "Loose dog on the path",
+   "core": false,
+   "tone": "threat",
+   "trigger": "A dog charges toward you",
+   "approaches": [
+    {
+     "label": "Stay calm and back away",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Calm it down",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Fitness"
+   ],
+   "safeOption": "Step behind a gate or car",
+   "lessonSeed": "Slow, calm movement beats sprinting",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-14",
+   "slug": "cm-feeling-followed",
+   "domain": "CM",
+   "title": "Feeling followed",
+   "core": false,
+   "tone": "threat",
+   "trigger": "Someone seems to follow you at night",
+   "approaches": [
+    {
+     "label": "Reach a busy place",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Call someone",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Street smarts",
+    "Allies"
+   ],
+   "safeOption": "Walk into a busy shop and call a friend",
+   "lessonSeed": "Trust your instincts and go where people are",
+   "gentleSwap": null,
+   "careNote": "Never graded as failure; the safe option always works; no violence is shown"
+  },
+  {
+   "id": "CM-15",
+   "slug": "cm-breakdown-on-the-road",
+   "domain": "CM",
+   "title": "Breakdown on the road",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Car stops on a quiet road",
+   "approaches": [
+    {
+     "label": "Diagnose it",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Call it in",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Mechanics",
+    "Gear"
+   ],
+   "safeOption": "Call roadside help",
+   "lessonSeed": "Prepare a small car kit",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-16",
+   "slug": "cm-parking-dispute",
+   "domain": "CM",
+   "title": "Parking dispute",
+   "core": false,
+   "tone": "social",
+   "trigger": "Someone blocks you in",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Ask a neighbour or wait",
+   "lessonSeed": "Calm requests work better than demands",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CM-17",
+   "slug": "cm-help-a-stranger-with-directions",
+   "domain": "CM",
+   "title": "Help a stranger with directions",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A lost visitor asks for help",
+   "approaches": [
+    {
+     "label": "Give clear directions",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Empathy"
+   ],
+   "safeOption": "Point them to a map",
+   "lessonSeed": "Small kindness builds the community you live in",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-01",
+   "slug": "jb-dinner-rush",
+   "domain": "JB",
+   "title": "Dinner rush",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Food job or stall shift",
+   "approaches": [
+    {
+     "label": "Cook and serve",
+     "minigames": [
+      "MG-08",
+      "MG-03"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Energy",
+    "Gear",
+    "Discipline"
+   ],
+   "safeOption": "Ask a coworker to cover plating",
+   "lessonSeed": "Prep ahead and keep stations tidy",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-02",
+   "slug": "jb-delivery-rush-hour",
+   "domain": "JB",
+   "title": "Delivery rush hour",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Many orders at once",
+   "approaches": [
+    {
+     "label": "Plan the route",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Dash",
+     "minigames": [
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Driving",
+    "Energy",
+    "Gear"
+   ],
+   "safeOption": "Decline the last order",
+   "lessonSeed": "Batch nearby drops to save time",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-03",
+   "slug": "jb-wrong-order-angry-customer",
+   "domain": "JB",
+   "title": "Wrong order, angry customer",
+   "core": true,
+   "tone": "social",
+   "trigger": "A mix-up at the counter",
+   "approaches": [
+    {
+     "label": "Calm them",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Fix it fast",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Cooking",
+    "Confidence"
+   ],
+   "safeOption": "Offer a refund",
+   "lessonSeed": "Listen first, fix second",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-04",
+   "slug": "jb-unfair-boss",
+   "domain": "JB",
+   "title": "Unfair boss",
+   "core": true,
+   "tone": "moral",
+   "trigger": "You are blamed for something you did not do",
+   "approaches": [
+    {
+     "label": "Speak up",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Document it",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Reputation"
+   ],
+   "safeOption": "Write it down and talk to HR",
+   "lessonSeed": "Facts stay calm when feelings run hot",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-05",
+   "slug": "jb-till-does-not-balance",
+   "domain": "JB",
+   "title": "Till does not balance",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Cash is off at close",
+   "approaches": [
+    {
+     "label": "Find the error",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Business"
+   ],
+   "safeOption": "Report it honestly",
+   "lessonSeed": "Count twice, report fast",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-06",
+   "slug": "jb-heavy-lifting-shift",
+   "domain": "JB",
+   "title": "Heavy lifting shift",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A warehouse or moving job",
+   "approaches": [
+    {
+     "label": "Pace yourself",
+     "minigames": [
+      "MG-22"
+     ]
+    },
+    {
+     "label": "Lift smart",
+     "minigames": [
+      "MG-18"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Energy"
+   ],
+   "safeOption": "Ask for a trolley or a teammate",
+   "lessonSeed": "Technique beats strength",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-07",
+   "slug": "jb-night-shift-fatigue",
+   "domain": "JB",
+   "title": "Night shift fatigue",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Long hours with falling focus",
+   "approaches": [
+    {
+     "label": "Stay sharp",
+     "minigames": [
+      "MG-22"
+     ]
+    },
+    {
+     "label": "Power nap",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Discipline"
+   ],
+   "safeOption": "Take your break",
+   "lessonSeed": "Rest is part of performance",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-08",
+   "slug": "jb-abusive-caller",
+   "domain": "JB",
+   "title": "Abusive caller",
+   "core": false,
+   "tone": "social",
+   "trigger": "Call-centre customer lashes out",
+   "approaches": [
+    {
+     "label": "De-escalate",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Confidence"
+   ],
+   "safeOption": "Escalate to a supervisor",
+   "lessonSeed": "You are not a punching bag; boundaries are skills",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-09",
+   "slug": "jb-night-patrol",
+   "domain": "JB",
+   "title": "Night patrol",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Security guard round",
+   "approaches": [
+    {
+     "label": "Spot the issue",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Radio it in",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Calm"
+   ],
+   "safeOption": "Call a supervisor",
+   "lessonSeed": "Report, do not chase",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-10",
+   "slug": "jb-event-staff-chaos",
+   "domain": "JB",
+   "title": "Event staff chaos",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Doors open and the crowd arrives",
+   "approaches": [
+    {
+     "label": "Juggle the tasks",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Triage the queue",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Discipline"
+   ],
+   "safeOption": "Ask a lead for help",
+   "lessonSeed": "Prioritise out loud",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-11",
+   "slug": "jb-found-something-valuable-at-work",
+   "domain": "JB",
+   "title": "Found something valuable at work",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A cleaner finds an item",
+   "approaches": [
+    {
+     "label": "Hand it in or keep it",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values"
+   ],
+   "safeOption": "Hand it in and note it",
+   "lessonSeed": "Integrity is reputation that compounds",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-12",
+   "slug": "jb-credit-stolen",
+   "domain": "JB",
+   "title": "Credit stolen",
+   "core": false,
+   "tone": "social",
+   "trigger": "A coworker presents your idea",
+   "approaches": [
+    {
+     "label": "Speak up",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Show the record",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Reputation"
+   ],
+   "safeOption": "Raise it privately",
+   "lessonSeed": "Keep a record of your work",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-13",
+   "slug": "jb-shift-swap-request",
+   "domain": "JB",
+   "title": "Shift swap request",
+   "core": false,
+   "tone": "social",
+   "trigger": "A coworker asks you to cover",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Relationships"
+   ],
+   "safeOption": "Offer a different day",
+   "lessonSeed": "Say yes only when you can mean it",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-14",
+   "slug": "jb-trial-day",
+   "domain": "JB",
+   "title": "Trial day",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "First day at a new job",
+   "approaches": [
+    {
+     "label": "Show your skills",
+     "minigames": [
+      "MG-03",
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skills",
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Ask questions early",
+   "lessonSeed": "Curiosity reads as competence",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-15",
+   "slug": "jb-tutoring-a-struggling-student",
+   "domain": "JB",
+   "title": "Tutoring a struggling student",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A learner is stuck",
+   "approaches": [
+    {
+     "label": "Explain it",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Quiz it",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Subject skill"
+   ],
+   "safeOption": "Break it into smaller steps",
+   "lessonSeed": "Teaching is the fastest way to learn",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-16",
+   "slug": "jb-overtime-offer",
+   "domain": "JB",
+   "title": "Overtime offer",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Extra shift for extra pay",
+   "approaches": [
+    {
+     "label": "Weigh it up",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Money"
+   ],
+   "safeOption": "Decline politely",
+   "lessonSeed": "Money is not worth burnout",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-17",
+   "slug": "jb-wiring-a-small-job",
+   "domain": "JB",
+   "title": "Wiring a small job",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Handyman job with a fault",
+   "approaches": [
+    {
+     "label": "Trace the fault",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Handy",
+    "Gear"
+   ],
+   "safeOption": "Call a licensed colleague",
+   "lessonSeed": "Safety first, pride second",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "JB-18",
+   "slug": "jb-pay-dispute",
+   "domain": "JB",
+   "title": "Pay dispute",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Wages are late or short",
+   "approaches": [
+    {
+     "label": "Make your case",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Business"
+   ],
+   "safeOption": "File a formal complaint",
+   "lessonSeed": "Keep records and use proper channels",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-01",
+   "slug": "mn-rent-due-landlord-at-the-door",
+   "domain": "MN",
+   "title": "Rent due, landlord at the door",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Rent is unpaid",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Relationships",
+    "Confidence"
+   ],
+   "safeOption": "Pay part and agree a plan",
+   "lessonSeed": "Talk early and bring a plan",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-02",
+   "slug": "mn-unexpected-bill",
+   "domain": "MN",
+   "title": "Unexpected bill",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "A repair or fee lands",
+   "approaches": [
+    {
+     "label": "Rebalance",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Discipline"
+   ],
+   "safeOption": "Use the emergency fund",
+   "lessonSeed": "Small buffers prevent big stress",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-03",
+   "slug": "mn-bank-loan-meeting",
+   "domain": "MN",
+   "title": "Bank loan meeting",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You ask for a loan",
+   "approaches": [
+    {
+     "label": "Make your case",
+     "minigames": [
+      "MG-05",
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Reputation"
+   ],
+   "safeOption": "Start with a smaller loan",
+   "lessonSeed": "Know the numbers before you ask",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-04",
+   "slug": "mn-prize-call-scam",
+   "domain": "MN",
+   "title": "Prize-call scam",
+   "core": true,
+   "tone": "threat",
+   "trigger": "A caller says you won money",
+   "approaches": [
+    {
+     "label": "Spot the tricks",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Street smarts"
+   ],
+   "safeOption": "Hang up and block",
+   "lessonSeed": "Real prizes never ask for fees",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-05",
+   "slug": "mn-lucky-windfall",
+   "domain": "MN",
+   "title": "Lucky windfall",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Unexpected money arrives",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    },
+    {
+     "label": "Split it",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Values"
+   ],
+   "safeOption": "Save half first",
+   "lessonSeed": "Decide before the excitement fades",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-06",
+   "slug": "mn-debt-collector-call",
+   "domain": "MN",
+   "title": "Debt collector call",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "An overdue account follows up",
+   "approaches": [
+    {
+     "label": "Negotiate a plan",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Business"
+   ],
+   "safeOption": "Ask for terms in writing",
+   "lessonSeed": "Calm facts beat avoidance",
+   "gentleSwap": null,
+   "careNote": "No threats or shame; mentor tone stays kind"
+  },
+  {
+   "id": "MN-07",
+   "slug": "mn-buying-a-car",
+   "domain": "MN",
+   "title": "Buying a car",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A seller sets a price",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    },
+    {
+     "label": "Check it over",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Mechanics"
+   ],
+   "safeOption": "Walk away",
+   "lessonSeed": "The best leverage is the willingness to leave",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-08",
+   "slug": "mn-flatmate-misses-rent",
+   "domain": "MN",
+   "title": "Flatmate misses rent",
+   "core": false,
+   "tone": "social",
+   "trigger": "Shared bills strain",
+   "approaches": [
+    {
+     "label": "Talk it through",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Agree a short written plan",
+   "lessonSeed": "Ask clearly, listen fully",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-09",
+   "slug": "mn-eviction-notice",
+   "domain": "MN",
+   "title": "Eviction notice",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "You must move soon",
+   "approaches": [
+    {
+     "label": "Find a place",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Negotiate time",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Allies"
+   ],
+   "safeOption": "Stay with family or a friend",
+   "lessonSeed": "A setback with a plan is still progress",
+   "gentleSwap": null,
+   "careNote": "Never a game over; housing ladder always has a free fallback"
+  },
+  {
+   "id": "MN-10",
+   "slug": "mn-insurance-claim",
+   "domain": "MN",
+   "title": "Insurance claim",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You file a claim",
+   "approaches": [
+    {
+     "label": "File it right",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Discipline"
+   ],
+   "safeOption": "Ask the insurer to review",
+   "lessonSeed": "Keep copies of everything",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-11",
+   "slug": "mn-savings-goal-reached",
+   "domain": "MN",
+   "title": "Savings goal reached",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You hit a personal target",
+   "approaches": [
+    {
+     "label": "Celebrate and choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline"
+   ],
+   "safeOption": "Bank it and set a new goal",
+   "lessonSeed": "Progress that is visible feels real",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-12",
+   "slug": "mn-investment-tip",
+   "domain": "MN",
+   "title": "Investment tip",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A friend promises easy returns",
+   "approaches": [
+    {
+     "label": "Check the evidence",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Attention"
+   ],
+   "safeOption": "Invest only what you can afford to lose",
+   "lessonSeed": "If it sounds easy, check twice",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-13",
+   "slug": "mn-market-crash",
+   "domain": "MN",
+   "title": "Market crash",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Prices fall fast",
+   "approaches": [
+    {
+     "label": "Rebalance",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Business"
+   ],
+   "safeOption": "Hold and wait",
+   "lessonSeed": "Plans beat panic",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-14",
+   "slug": "mn-flash-sale-temptation",
+   "domain": "MN",
+   "title": "Flash sale temptation",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A sale pressures you to buy now",
+   "approaches": [
+    {
+     "label": "Breathe and decide",
+     "minigames": [
+      "MG-10"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Confidence"
+   ],
+   "safeOption": "Sleep on it",
+   "lessonSeed": "Urgency is often marketing",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-15",
+   "slug": "mn-crowdfunding-campaign",
+   "domain": "MN",
+   "title": "Crowdfunding campaign",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You launch a funding page",
+   "approaches": [
+    {
+     "label": "Build the pitch",
+     "minigames": [
+      "MG-20"
+     ]
+    },
+    {
+     "label": "Tell the story",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Marketing",
+    "Confidence"
+   ],
+   "safeOption": "Start with friends and family",
+   "lessonSeed": "Clear stories beat loud ones",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-16",
+   "slug": "mn-pawn-shop-deal",
+   "domain": "MN",
+   "title": "Pawn shop deal",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You sell an item for cash",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Keep the item",
+   "lessonSeed": "Know the item's value before you walk in",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-17",
+   "slug": "mn-viewing-an-apartment",
+   "domain": "MN",
+   "title": "Viewing an apartment",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A landlord shows a flat",
+   "approaches": [
+    {
+     "label": "Spot the problems",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Business"
+   ],
+   "safeOption": "Ask for a second visit",
+   "lessonSeed": "Look for what the photos hide",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MN-18",
+   "slug": "mn-tax-time",
+   "domain": "MN",
+   "title": "Tax time",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Forms are due",
+   "approaches": [
+    {
+     "label": "File correctly",
+     "minigames": [
+      "MG-04",
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Discipline"
+   ],
+   "safeOption": "Ask a trusted friend or an accountant",
+   "lessonSeed": "Keep receipts as you go",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-01",
+   "slug": "hl-burnout-warning",
+   "domain": "HL",
+   "title": "Burnout warning",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Burnout meter is high",
+   "approaches": [
+    {
+     "label": "Reset",
+     "minigames": [
+      "MG-26"
+     ]
+    },
+    {
+     "label": "Plan a rest stop",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Happiness"
+   ],
+   "safeOption": "Take the day off",
+   "lessonSeed": "Rest is a strategy, not a reward",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-02",
+   "slug": "hl-hospital-stay",
+   "domain": "HL",
+   "title": "Hospital stay",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Health reaches 0",
+   "approaches": [
+    {
+     "label": "Recovery plan",
+     "minigames": [
+      "MG-12",
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Relationships"
+   ],
+   "safeOption": "Accept care and rest",
+   "lessonSeed": "Health is the base of every other goal",
+   "gentleSwap": null,
+   "careNote": "Never game over; costs are capped and care is always available"
+  },
+  {
+   "id": "HL-03",
+   "slug": "hl-gym-injury",
+   "domain": "HL",
+   "title": "Gym injury",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "You overdid it in training",
+   "approaches": [
+    {
+     "label": "Rehab routine",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Discipline"
+   ],
+   "safeOption": "See a physio and rest",
+   "lessonSeed": "Progress needs recovery",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-04",
+   "slug": "hl-food-poisoning",
+   "domain": "HL",
+   "title": "Food poisoning",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A bad meal knocks you out",
+   "approaches": [
+    {
+     "label": "Recover well",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Health",
+    "Allies"
+   ],
+   "safeOption": "Ask a friend to help",
+   "lessonSeed": "Rest, fluids, ask for help",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-05",
+   "slug": "hl-flu-season",
+   "domain": "HL",
+   "title": "Flu season",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Everyone around you is sick",
+   "approaches": [
+    {
+     "label": "Prepare and decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Health",
+    "Discipline"
+   ],
+   "safeOption": "Stay home when ill",
+   "lessonSeed": "Rest early, stop it spreading",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-06",
+   "slug": "hl-doctor-visit",
+   "domain": "HL",
+   "title": "Doctor visit",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A check-up or a symptom",
+   "approaches": [
+    {
+     "label": "Explain clearly",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Bring notes",
+   "lessonSeed": "Clear notes get clear answers",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-07",
+   "slug": "hl-mental-health-day",
+   "domain": "HL",
+   "title": "Mental-health day",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "You feel overwhelmed",
+   "approaches": [
+    {
+     "label": "Reset",
+     "minigames": [
+      "MG-26"
+     ]
+    },
+    {
+     "label": "Reach out",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Happiness",
+    "Relationships"
+   ],
+   "safeOption": "Call a trusted person",
+   "lessonSeed": "Asking for support is strength",
+   "gentleSwap": null,
+   "careNote": "Mentor line points to real-world support in settings; no diagnosing"
+  },
+  {
+   "id": "HL-08",
+   "slug": "hl-panic-before-the-big-thing",
+   "domain": "HL",
+   "title": "Panic before the big thing",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Heart racing before a performance",
+   "approaches": [
+    {
+     "label": "Breathe",
+     "minigames": [
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Step out and take a short pause",
+   "lessonSeed": "Slow breath, slow mind",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-09",
+   "slug": "hl-sleepless-week",
+   "domain": "HL",
+   "title": "Sleepless week",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Stress keeps you awake",
+   "approaches": [
+    {
+     "label": "Wind down",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Happiness"
+   ],
+   "safeOption": "Pause screens and rest",
+   "lessonSeed": "Sleep is a performance skill",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-10",
+   "slug": "hl-sports-injury-recovery",
+   "domain": "HL",
+   "title": "Sports injury recovery",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Slow return to play",
+   "approaches": [
+    {
+     "label": "Rehab pace",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Fitness"
+   ],
+   "safeOption": "Do the plan, not the highlight",
+   "lessonSeed": "Patience protects the long game",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-11",
+   "slug": "hl-allergy-flare",
+   "domain": "HL",
+   "title": "Allergy flare",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A reaction starts",
+   "approaches": [
+    {
+     "label": "Find the trigger",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Health"
+   ],
+   "safeOption": "Move away and take medicine",
+   "lessonSeed": "Notice patterns early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-12",
+   "slug": "hl-healthy-cooking-challenge",
+   "domain": "HL",
+   "title": "Healthy cooking challenge",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A friend dares you to cook well",
+   "approaches": [
+    {
+     "label": "Balance the plate",
+     "minigames": [
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Health"
+   ],
+   "safeOption": "Pick a familiar recipe",
+   "lessonSeed": "Variety, colour, simple prep",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-13",
+   "slug": "hl-morning-run",
+   "domain": "HL",
+   "title": "Morning run",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A steady jog challenge",
+   "approaches": [
+    {
+     "label": "Keep your pace",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Discipline"
+   ],
+   "safeOption": "Walk-run mix",
+   "lessonSeed": "Consistency beats intensity",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-14",
+   "slug": "hl-therapy-or-counselling-session",
+   "domain": "HL",
+   "title": "Therapy or counselling session",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You choose to talk to someone",
+   "approaches": [
+    {
+     "label": "Open up",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Happiness",
+    "Confidence"
+   ],
+   "safeOption": "Shorten the session",
+   "lessonSeed": "Support is a skill you can build",
+   "gentleSwap": null,
+   "careNote": "No scoring; reflect and grow only"
+  },
+  {
+   "id": "HL-15",
+   "slug": "hl-bad-news-at-a-check-up",
+   "domain": "HL",
+   "title": "Bad news at a check-up",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A result needs follow-up",
+   "approaches": [
+    {
+     "label": "Ask good questions",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Relationships"
+   ],
+   "safeOption": "Bring a friend",
+   "lessonSeed": "One step at a time",
+   "gentleSwap": null,
+   "careNote": "Reflective scene; no pass/fail"
+  },
+  {
+   "id": "HL-16",
+   "slug": "hl-someone-collapses-nearby",
+   "domain": "HL",
+   "title": "Someone collapses nearby",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "A stranger falls ill",
+   "approaches": [
+    {
+     "label": "Call and help",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "First aid skill"
+   ],
+   "safeOption": "Call emergency services first",
+   "lessonSeed": "Calling for help is the first act of help",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-17",
+   "slug": "hl-craving-at-the-party",
+   "domain": "HL",
+   "title": "Craving at the party",
+   "core": false,
+   "tone": "social",
+   "trigger": "Temptation in a social setting",
+   "approaches": [
+    {
+     "label": "Hold your ground",
+     "minigames": [
+      "MG-10"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Confidence"
+   ],
+   "safeOption": "Leave early with a friend",
+   "lessonSeed": "You can say no without a speech",
+   "gentleSwap": null,
+   "careNote": "Substance themes stay abstract and never instructional"
+  },
+  {
+   "id": "HL-18",
+   "slug": "hl-heat-wave",
+   "domain": "HL",
+   "title": "Heat wave",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Hot days drain you",
+   "approaches": [
+    {
+     "label": "Pace your day",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Health",
+    "Energy"
+   ],
+   "safeOption": "Rest in shade",
+   "lessonSeed": "Plan around the weather",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HL-19",
+   "slug": "hl-dentist-visit",
+   "domain": "HL",
+   "title": "Dentist visit",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Anxiety about a routine visit",
+   "approaches": [
+    {
+     "label": "Reset",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm"
+   ],
+   "safeOption": "Bring music",
+   "lessonSeed": "Small fears shrink when faced",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-01",
+   "slug": "fm-parent-needs-a-loan",
+   "domain": "FM",
+   "title": "Parent needs a loan",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A parent asks for money",
+   "approaches": [
+    {
+     "label": "Weigh it up",
+     "minigames": [
+      "MG-16"
+     ]
+    },
+    {
+     "label": "Talk it through",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Relationships"
+   ],
+   "safeOption": "Offer smaller help and time",
+   "lessonSeed": "Support can take many forms",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-02",
+   "slug": "fm-graduation-clashes-with-a-gig",
+   "domain": "FM",
+   "title": "Graduation clashes with a gig",
+   "core": false,
+   "tone": "social",
+   "trigger": "Two big dates collide",
+   "approaches": [
+    {
+     "label": "Plan it",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Relationships",
+    "Discipline"
+   ],
+   "safeOption": "Attend and record the gig later",
+   "lessonSeed": "Some moments only happen once",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-03",
+   "slug": "fm-family-dinner-argument",
+   "domain": "FM",
+   "title": "Family dinner argument",
+   "core": true,
+   "tone": "social",
+   "trigger": "Tension at the table",
+   "approaches": [
+    {
+     "label": "Keep the peace",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Calm"
+   ],
+   "safeOption": "Take a short walk",
+   "lessonSeed": "Seek to understand before you reply",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-04",
+   "slug": "fm-grandparent-s-recipe",
+   "domain": "FM",
+   "title": "Grandparent's recipe",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "An elder teaches you a family dish",
+   "approaches": [
+    {
+     "label": "Copy the steps",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Patience"
+   ],
+   "safeOption": "Write it down together",
+   "lessonSeed": "Traditions are shared skills",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-05",
+   "slug": "fm-parents-worry-about-your-dream",
+   "domain": "FM",
+   "title": "Parents worry about your dream",
+   "core": false,
+   "tone": "social",
+   "trigger": "They question your path",
+   "approaches": [
+    {
+     "label": "Explain your plan",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Listen first",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Invite them to a show",
+   "lessonSeed": "Show progress with evidence",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-06",
+   "slug": "fm-little-sibling-needs-homework-help",
+   "domain": "FM",
+   "title": "Little sibling needs homework help",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A child asks for help",
+   "approaches": [
+    {
+     "label": "Make it clear",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Subject skill"
+   ],
+   "safeOption": "Look it up together",
+   "lessonSeed": "Teaching builds confidence both ways",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-07",
+   "slug": "fm-family-emergency-call",
+   "domain": "FM",
+   "title": "Family emergency call",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A relative needs you now",
+   "approaches": [
+    {
+     "label": "Get there fast",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Allies"
+   ],
+   "safeOption": "Send help while you arrange travel",
+   "lessonSeed": "Presence is a priority; plans can flex",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-08",
+   "slug": "fm-birthday-forgotten",
+   "domain": "FM",
+   "title": "Birthday forgotten",
+   "core": false,
+   "tone": "social",
+   "trigger": "You missed a loved one's day",
+   "approaches": [
+    {
+     "label": "Apologise well",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Relationships"
+   ],
+   "safeOption": "Make a plan to celebrate",
+   "lessonSeed": "A real apology names the harm",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-09",
+   "slug": "fm-family-business-offer",
+   "domain": "FM",
+   "title": "Family business offer",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A relative offers you a role",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Relationships"
+   ],
+   "safeOption": "Ask for a trial",
+   "lessonSeed": "Mix love and clear terms",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-10",
+   "slug": "fm-holiday-gathering",
+   "domain": "FM",
+   "title": "Holiday gathering",
+   "core": false,
+   "tone": "social",
+   "trigger": "The whole family comes together",
+   "approaches": [
+    {
+     "label": "Keep it flowing",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Calm"
+   ],
+   "safeOption": "Share tasks",
+   "lessonSeed": "Hosting is teamwork",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-11",
+   "slug": "fm-bereavement",
+   "domain": "FM",
+   "title": "Bereavement",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "A relative passes away",
+   "approaches": [
+    {
+     "label": "Reflect",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Relationships",
+    "Happiness"
+   ],
+   "safeOption": "Take time and lean on others",
+   "lessonSeed": "Grief is love with nowhere to go",
+   "gentleSwap": null,
+   "careNote": "No mini-game, no grading; skip allowed; mentor offers quiet support"
+  },
+  {
+   "id": "FM-12",
+   "slug": "fm-new-baby-arrives",
+   "domain": "FM",
+   "title": "New baby arrives",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "Parenting begins",
+   "approaches": [
+    {
+     "label": "Survive the first night",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Relationships"
+   ],
+   "safeOption": "Ask for help",
+   "lessonSeed": "Support teams make sleep possible",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-13",
+   "slug": "fm-toddler-tantrum",
+   "domain": "FM",
+   "title": "Toddler tantrum",
+   "core": false,
+   "tone": "social",
+   "trigger": "A small child melts down",
+   "approaches": [
+    {
+     "label": "Calm them",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Calm"
+   ],
+   "safeOption": "Take a breather",
+   "lessonSeed": "Name the feeling, then the plan",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-14",
+   "slug": "fm-teen-conflict",
+   "domain": "FM",
+   "title": "Teen conflict",
+   "core": false,
+   "tone": "social",
+   "trigger": "An older child pushes back",
+   "approaches": [
+    {
+     "label": "Listen first",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Set the boundary",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Take a pause",
+   "lessonSeed": "Boundaries and listening can coexist",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FM-15",
+   "slug": "fm-lost-pet",
+   "domain": "FM",
+   "title": "Lost pet",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A pet is missing",
+   "approaches": [
+    {
+     "label": "Search the area",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Post and ask",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Allies"
+   ],
+   "safeOption": "Ask neighbours",
+   "lessonSeed": "Systematic search beats panic",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-01",
+   "slug": "fr-friend-s-band-needs-a-drummer",
+   "domain": "FR",
+   "title": "Friend's band needs a drummer",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A pal asks you to fill in",
+   "approaches": [
+    {
+     "label": "Keep the beat",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Rhythm",
+    "Confidence"
+   ],
+   "safeOption": "Offer one song only",
+   "lessonSeed": "Say yes to small stretches",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-02",
+   "slug": "fr-friend-in-need-late-at-night",
+   "domain": "FR",
+   "title": "Friend in need late at night",
+   "core": false,
+   "tone": "social",
+   "trigger": "A friend calls upset",
+   "approaches": [
+    {
+     "label": "Listen well",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Energy"
+   ],
+   "safeOption": "Offer to meet tomorrow",
+   "lessonSeed": "Presence beats solutions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-03",
+   "slug": "fr-friend-borrows-money",
+   "domain": "FR",
+   "title": "Friend borrows money",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A pal asks to borrow",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    },
+    {
+     "label": "Set terms",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Relationships"
+   ],
+   "safeOption": "Offer a smaller gift",
+   "lessonSeed": "Clear terms protect both",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-04",
+   "slug": "fr-old-friend-reunion",
+   "domain": "FR",
+   "title": "Old friend reunion",
+   "core": false,
+   "tone": "social",
+   "trigger": "You meet someone from your past",
+   "approaches": [
+    {
+     "label": "Reconnect",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Keep it short",
+   "lessonSeed": "Things change; so can you",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-05",
+   "slug": "fr-surprise-party-planning",
+   "domain": "FR",
+   "title": "Surprise party planning",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You plan a party for a friend",
+   "approaches": [
+    {
+     "label": "Run it",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Allies"
+   ],
+   "safeOption": "Keep it small",
+   "lessonSeed": "A shared plan makes it fun",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-06",
+   "slug": "fr-group-chat-drama",
+   "domain": "FR",
+   "title": "Group chat drama",
+   "core": false,
+   "tone": "social",
+   "trigger": "Misreading tone causes a fight",
+   "approaches": [
+    {
+     "label": "Calm it",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Call instead of typing",
+   "lessonSeed": "Voices carry more than text",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-07",
+   "slug": "fr-peer-pressure-on-a-big-night",
+   "domain": "FR",
+   "title": "Peer pressure on a big night",
+   "core": true,
+   "tone": "social",
+   "trigger": "Friends push you to go out before an important day",
+   "approaches": [
+    {
+     "label": "Say no kindly",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Confidence"
+   ],
+   "safeOption": "Join for one hour",
+   "lessonSeed": "Good friends respect your goals",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-08",
+   "slug": "fr-neighbourhood-clean-up",
+   "domain": "FR",
+   "title": "Neighbourhood clean-up",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A community day",
+   "approaches": [
+    {
+     "label": "Tackle tasks",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Allies"
+   ],
+   "safeOption": "Bring snacks",
+   "lessonSeed": "Helping makes you known and liked",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-09",
+   "slug": "fr-community-talent-night",
+   "domain": "FR",
+   "title": "Community talent night",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A local stage",
+   "approaches": [
+    {
+     "label": "Perform",
+     "minigames": [
+      "MG-02",
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Confidence"
+   ],
+   "safeOption": "Bring a friend",
+   "lessonSeed": "First stages build later ones",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-10",
+   "slug": "fr-introduce-two-friends",
+   "domain": "FR",
+   "title": "Introduce two friends",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You connect two people",
+   "approaches": [
+    {
+     "label": "Match them",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Networking",
+    "Empathy"
+   ],
+   "safeOption": "Invite both to a casual meal",
+   "lessonSeed": "Being a connector pays back",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "FR-11",
+   "slug": "fr-friend-moves-away",
+   "domain": "FR",
+   "title": "Friend moves away",
+   "core": false,
+   "tone": "social",
+   "trigger": "A close friend leaves",
+   "approaches": [
+    {
+     "label": "Say goodbye well",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy"
+   ],
+   "safeOption": "Plan a call date",
+   "lessonSeed": "Distance changes things, not love",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-01",
+   "slug": "rm-meet-someone",
+   "domain": "RM",
+   "title": "Meet someone",
+   "core": true,
+   "tone": "social",
+   "trigger": "A spark at a place you love",
+   "approaches": [
+    {
+     "label": "Start a chat",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Empathy"
+   ],
+   "safeOption": "Say hi and leave a number",
+   "lessonSeed": "Interest shows in listening",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-02",
+   "slug": "rm-first-date-plan",
+   "domain": "RM",
+   "title": "First date plan",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You choose where to go",
+   "approaches": [
+    {
+     "label": "Plan it",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Empathy"
+   ],
+   "safeOption": "Pick somewhere comfortable",
+   "lessonSeed": "Plan for them, not to impress",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-03",
+   "slug": "rm-first-date-conversation",
+   "domain": "RM",
+   "title": "First date conversation",
+   "core": true,
+   "tone": "social",
+   "trigger": "You sit down together",
+   "approaches": [
+    {
+     "label": "Find common ground",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Empathy"
+   ],
+   "safeOption": "Ask open questions",
+   "lessonSeed": "Curiosity is charming",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-04",
+   "slug": "rm-date-night-on-a-budget",
+   "domain": "RM",
+   "title": "Date night on a budget",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Money is tight",
+   "approaches": [
+    {
+     "label": "Be creative",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Empathy"
+   ],
+   "safeOption": "Cook at home",
+   "lessonSeed": "Thoughtful beats expensive",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-05",
+   "slug": "rm-cooking-for-a-date",
+   "domain": "RM",
+   "title": "Cooking for a date",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You cook dinner",
+   "approaches": [
+    {
+     "label": "Time it",
+     "minigames": [
+      "MG-03",
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Calm"
+   ],
+   "safeOption": "Choose a simple menu",
+   "lessonSeed": "Calm hosts make guests relax",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-06",
+   "slug": "rm-meeting-the-parents",
+   "domain": "RM",
+   "title": "Meeting the parents",
+   "core": false,
+   "tone": "social",
+   "trigger": "An important introduction",
+   "approaches": [
+    {
+     "label": "Charm and be honest",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Empathy"
+   ],
+   "safeOption": "Bring a small gift",
+   "lessonSeed": "Be yourself, prepared",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-07",
+   "slug": "rm-jealous-moment",
+   "domain": "RM",
+   "title": "Jealous moment",
+   "core": false,
+   "tone": "social",
+   "trigger": "A misunderstanding stirs jealousy",
+   "approaches": [
+    {
+     "label": "Talk it out",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Calm"
+   ],
+   "safeOption": "Take a pause first",
+   "lessonSeed": "Name feelings without blame",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-08",
+   "slug": "rm-argument-and-make-up",
+   "domain": "RM",
+   "title": "Argument and make-up",
+   "core": true,
+   "tone": "social",
+   "trigger": "A real disagreement",
+   "approaches": [
+    {
+     "label": "Repair it",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Take a break and come back",
+   "lessonSeed": "Repair beats being right",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-09",
+   "slug": "rm-anniversary",
+   "domain": "RM",
+   "title": "Anniversary",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A milestone to mark",
+   "approaches": [
+    {
+     "label": "Plan a surprise",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Money"
+   ],
+   "safeOption": "A simple heartfelt gesture",
+   "lessonSeed": "Effort shows care",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-10",
+   "slug": "rm-long-distance-strain",
+   "domain": "RM",
+   "title": "Long-distance strain",
+   "core": false,
+   "tone": "social",
+   "trigger": "Time apart wears on you",
+   "approaches": [
+    {
+     "label": "Stay close",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Empathy"
+   ],
+   "safeOption": "Schedule regular calls",
+   "lessonSeed": "Consistency builds trust",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-11",
+   "slug": "rm-asking-someone-out",
+   "domain": "RM",
+   "title": "Asking someone out",
+   "core": false,
+   "tone": "social",
+   "trigger": "You gather courage",
+   "approaches": [
+    {
+     "label": "Breathe",
+     "minigames": [
+      "MG-10"
+     ]
+    },
+    {
+     "label": "Ask",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Start as a friend",
+   "lessonSeed": "Courage is acting while nervous",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-12",
+   "slug": "rm-moving-in-together",
+   "domain": "RM",
+   "title": "Moving in together",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "A shared home",
+   "approaches": [
+    {
+     "label": "Merge the homes",
+     "minigames": [
+      "MG-18"
+     ]
+    },
+    {
+     "label": "Share the budget",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Relationships",
+    "Money"
+   ],
+   "safeOption": "Try a trial month",
+   "lessonSeed": "Discuss money and space early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-13",
+   "slug": "rm-partner-s-dream-vs-yours",
+   "domain": "RM",
+   "title": "Partner's dream vs yours",
+   "core": false,
+   "tone": "moral",
+   "trigger": "Two goals compete",
+   "approaches": [
+    {
+     "label": "Find a plan",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Business"
+   ],
+   "safeOption": "Alternate priorities",
+   "lessonSeed": "Support is a two-way road",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-14",
+   "slug": "rm-break-up",
+   "domain": "RM",
+   "title": "Break-up",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "A relationship ends",
+   "approaches": [
+    {
+     "label": "Reflect",
+     "minigames": [
+      "MG-12"
+     ]
+    },
+    {
+     "label": "Talk it out",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Relationships",
+    "Happiness"
+   ],
+   "safeOption": "Lean on friends and family",
+   "lessonSeed": "Endings can be kind",
+   "gentleSwap": null,
+   "careNote": "No scoring; mentor and friends appear; no rival-blame framing"
+  },
+  {
+   "id": "RM-15",
+   "slug": "rm-proposal-moment",
+   "domain": "RM",
+   "title": "Proposal moment",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You choose to commit",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Relationships"
+   ],
+   "safeOption": "Take your time",
+   "lessonSeed": "Commitment is a choice made daily",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RM-16",
+   "slug": "rm-wedding-planning",
+   "domain": "RM",
+   "title": "Wedding planning",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "A big shared event",
+   "approaches": [
+    {
+     "label": "Plan the day",
+     "minigames": [
+      "MG-16",
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Money"
+   ],
+   "safeOption": "Keep it small",
+   "lessonSeed": "Keep the point: the marriage",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-01",
+   "slug": "rv-rival-steals-your-idea",
+   "domain": "RV",
+   "title": "Rival steals your idea",
+   "core": true,
+   "tone": "social",
+   "trigger": "Someone copies your work",
+   "approaches": [
+    {
+     "label": "Show the proof",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Confront calmly",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Confidence"
+   ],
+   "safeOption": "Speak with the mentor first",
+   "lessonSeed": "Keep drafts and dates",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-02",
+   "slug": "rv-rival-s-public-challenge",
+   "domain": "RV",
+   "title": "Rival's public challenge",
+   "core": false,
+   "tone": "social",
+   "trigger": "A rival calls you out",
+   "approaches": [
+    {
+     "label": "Answer calmly",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Decline kindly",
+   "lessonSeed": "You choose when to compete",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-03",
+   "slug": "rv-rival-needs-help",
+   "domain": "RV",
+   "title": "Rival needs help",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A rival is in trouble",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Reputation"
+   ],
+   "safeOption": "Offer a small kindness",
+   "lessonSeed": "Character shows when no one is watching",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-04",
+   "slug": "rv-mentor-s-honest-critique",
+   "domain": "RV",
+   "title": "Mentor's honest critique",
+   "core": true,
+   "tone": "social",
+   "trigger": "A mentor gives blunt feedback",
+   "approaches": [
+    {
+     "label": "Hear it out",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Humility"
+   ],
+   "safeOption": "Ask for examples",
+   "lessonSeed": "Good feedback is a gift",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-05",
+   "slug": "rv-mentor-masterclass",
+   "domain": "RV",
+   "title": "Mentor masterclass",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A mentor teaches you something rare",
+   "approaches": [
+    {
+     "label": "Absorb it",
+     "minigames": [
+      "MG-04",
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Preparation",
+    "Skill"
+   ],
+   "safeOption": "Take notes",
+   "lessonSeed": "Learning compounds when you teach it back",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-06",
+   "slug": "rv-mentor-s-test",
+   "domain": "RV",
+   "title": "Mentor's test",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A mentor sets a skill check",
+   "approaches": [
+    {
+     "label": "Skill check",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skill",
+    "Confidence"
+   ],
+   "safeOption": "Ask to try again later",
+   "lessonSeed": "Failing a test shows what to practise",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-07",
+   "slug": "rv-mentor-introduces-you",
+   "domain": "RV",
+   "title": "Mentor introduces you",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A mentor opens a door",
+   "approaches": [
+    {
+     "label": "Make an impression",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Preparation",
+    "Networking"
+   ],
+   "safeOption": "Thank them in writing",
+   "lessonSeed": "Credibility transfers; honour it",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-08",
+   "slug": "rv-rival-s-sabotage",
+   "domain": "RV",
+   "title": "Rival's sabotage",
+   "core": false,
+   "tone": "threat",
+   "trigger": "Something goes wrong and looks planned",
+   "approaches": [
+    {
+     "label": "Trace it",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Fix it",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Tech"
+   ],
+   "safeOption": "Report it calmly",
+   "lessonSeed": "Evidence first, accusation later",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-09",
+   "slug": "rv-reconcile-with-a-rival",
+   "domain": "RV",
+   "title": "Reconcile with a rival",
+   "core": false,
+   "tone": "social",
+   "trigger": "Rivalry cools",
+   "approaches": [
+    {
+     "label": "Find common ground",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Share credit publicly",
+   "lessonSeed": "Rivals can become allies",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "RV-10",
+   "slug": "rv-mentee-asks-for-help",
+   "domain": "RV",
+   "title": "Mentee asks for help",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A newcomer looks up to you",
+   "approaches": [
+    {
+     "label": "Teach clearly",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Quiz them",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Skill"
+   ],
+   "safeOption": "Point them to resources",
+   "lessonSeed": "Teaching reflects your growth",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-01",
+   "slug": "cr-interview",
+   "domain": "CR",
+   "title": "Interview",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A job or pivot interview",
+   "approaches": [
+    {
+     "label": "Answer well",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skills",
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Reschedule if sick",
+   "lessonSeed": "Prepare three stories",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-02",
+   "slug": "cr-offer-negotiation",
+   "domain": "CR",
+   "title": "Offer negotiation",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A job offer arrives",
+   "approaches": [
+    {
+     "label": "Negotiate terms",
+     "minigames": [
+      "MG-05",
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Ask for time",
+   "lessonSeed": "Everything is negotiable, politely",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-03",
+   "slug": "cr-elevator-pitch",
+   "domain": "CR",
+   "title": "Elevator pitch",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A chance meeting with a decision maker",
+   "approaches": [
+    {
+     "label": "Pitch",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Ask for a card",
+   "lessonSeed": "Lead with the value",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-04",
+   "slug": "cr-performance-review",
+   "domain": "CR",
+   "title": "Performance review",
+   "core": false,
+   "tone": "social",
+   "trigger": "Your boss reviews your work",
+   "approaches": [
+    {
+     "label": "Respond",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Present proof",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Confidence"
+   ],
+   "safeOption": "Ask for a follow-up",
+   "lessonSeed": "Keep a win log",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-05",
+   "slug": "cr-promotion-chance",
+   "domain": "CR",
+   "title": "Promotion chance",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A higher role opens",
+   "approaches": [
+    {
+     "label": "Make your case",
+     "minigames": [
+      "MG-05",
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skills",
+    "Reputation"
+   ],
+   "safeOption": "Apply next cycle",
+   "lessonSeed": "Ask for feedback either way",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-06",
+   "slug": "cr-layoff-or-contract-ends",
+   "domain": "CR",
+   "title": "Layoff or contract ends",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "A role disappears",
+   "approaches": [
+    {
+     "label": "Regroup",
+     "minigames": [
+      "MG-12",
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Allies"
+   ],
+   "safeOption": "Use savings and apply widely",
+   "lessonSeed": "A setback is a pivot point",
+   "gentleSwap": null,
+   "careNote": "Mentor focuses on what carries over; never game over"
+  },
+  {
+   "id": "CR-07",
+   "slug": "cr-networking-event",
+   "domain": "CR",
+   "title": "Networking event",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A room full of strangers",
+   "approaches": [
+    {
+     "label": "Work the room",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Spot the right person",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Networking"
+   ],
+   "safeOption": "Meet one person only",
+   "lessonSeed": "Ask good questions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-08",
+   "slug": "cr-deadline-crunch",
+   "domain": "CR",
+   "title": "Deadline crunch",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Many tasks and little time",
+   "approaches": [
+    {
+     "label": "Juggle",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Triage",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Energy"
+   ],
+   "safeOption": "Ask for an extension early",
+   "lessonSeed": "Say so early; options narrow later",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-09",
+   "slug": "cr-team-presentation",
+   "domain": "CR",
+   "title": "Team presentation",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You present to colleagues",
+   "approaches": [
+    {
+     "label": "Deliver it",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Present a shorter version",
+   "lessonSeed": "Practice out loud",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-10",
+   "slug": "cr-cold-outreach",
+   "domain": "CR",
+   "title": "Cold outreach",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You message a stranger for help",
+   "approaches": [
+    {
+     "label": "Write it well",
+     "minigames": [
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Networking",
+    "Confidence"
+   ],
+   "safeOption": "Send fewer, better notes",
+   "lessonSeed": "Short, specific, warm",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-11",
+   "slug": "cr-skill-assessment",
+   "domain": "CR",
+   "title": "Skill assessment",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A test of your craft",
+   "approaches": [
+    {
+     "label": "Test",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skill",
+    "Preparation"
+   ],
+   "safeOption": "Reschedule",
+   "lessonSeed": "Practice reveals gaps",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-12",
+   "slug": "cr-client-wants-a-refund",
+   "domain": "CR",
+   "title": "Client wants a refund",
+   "core": false,
+   "tone": "social",
+   "trigger": "A customer is unhappy",
+   "approaches": [
+    {
+     "label": "Listen and fix",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Business"
+   ],
+   "safeOption": "Offer a partial credit",
+   "lessonSeed": "Fix the problem, keep the relationship",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-13",
+   "slug": "cr-team-conflict",
+   "domain": "CR",
+   "title": "Team conflict",
+   "core": false,
+   "tone": "social",
+   "trigger": "Two colleagues clash",
+   "approaches": [
+    {
+     "label": "Mediate",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Ask a manager to help",
+   "lessonSeed": "Focus on the work, not the person",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-14",
+   "slug": "cr-industry-conference",
+   "domain": "CR",
+   "title": "Industry conference",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A busy event",
+   "approaches": [
+    {
+     "label": "Plan the day",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Meet people",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Networking",
+    "Energy"
+   ],
+   "safeOption": "Pick three sessions",
+   "lessonSeed": "Quality over quantity",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-15",
+   "slug": "cr-gatekeeper-says-no",
+   "domain": "CR",
+   "title": "Gatekeeper says no",
+   "core": false,
+   "tone": "social",
+   "trigger": "A door closes",
+   "approaches": [
+    {
+     "label": "Reframe it",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Try another door",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Networking"
+   ],
+   "safeOption": "Ask for feedback",
+   "lessonSeed": "No is information, not identity",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-16",
+   "slug": "cr-imposter-moment",
+   "domain": "CR",
+   "title": "Imposter moment",
+   "core": true,
+   "tone": "social",
+   "trigger": "You doubt you belong",
+   "approaches": [
+    {
+     "label": "Reset",
+     "minigames": [
+      "MG-26"
+     ]
+    },
+    {
+     "label": "Review the Proof Wall",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Proof Wall"
+   ],
+   "safeOption": "Talk to your mentor",
+   "lessonSeed": "Facts beat feelings; look at what you did",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-17",
+   "slug": "cr-award-nomination",
+   "domain": "CR",
+   "title": "Award nomination",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "Recognition is near",
+   "approaches": [
+    {
+     "label": "Accept with grace",
+     "minigames": [
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence"
+   ],
+   "safeOption": "Thank people first",
+   "lessonSeed": "Gratitude travels",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-18",
+   "slug": "cr-fresh-start-interview",
+   "domain": "CR",
+   "title": "Fresh Start interview",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A pivot into a new field",
+   "approaches": [
+    {
+     "label": "Show what carries over",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Transferable skills",
+    "Confidence"
+   ],
+   "safeOption": "Ask for a taster project",
+   "lessonSeed": "Highlight what carries over",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "CR-19",
+   "slug": "cr-side-project-goes-public",
+   "domain": "CR",
+   "title": "Side project goes public",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A hobby gets attention",
+   "approaches": [
+    {
+     "label": "Launch it",
+     "minigames": [
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skill",
+    "Marketing"
+   ],
+   "safeOption": "Share with friends first",
+   "lessonSeed": "Ship small, learn fast",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-01",
+   "slug": "pf-stage-fright",
+   "domain": "PF",
+   "title": "Stage fright",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Before a big show",
+   "approaches": [
+    {
+     "label": "Breathe then play",
+     "minigames": [
+      "MG-10",
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Rehearsal",
+    "Performance"
+   ],
+   "safeOption": "Step aside for a minute",
+   "lessonSeed": "Rehearse and ritual calm nerves",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-02",
+   "slug": "pf-open-mic-night",
+   "domain": "PF",
+   "title": "Open mic night",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "First live performance",
+   "approaches": [
+    {
+     "label": "Perform",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Songs",
+    "Rehearsal"
+   ],
+   "safeOption": "Play one song only",
+   "lessonSeed": "Feedback is data, not a verdict",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-03",
+   "slug": "pf-scout-in-the-crowd",
+   "domain": "PF",
+   "title": "Scout in the crowd",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "Someone from the industry is watching",
+   "approaches": [
+    {
+     "label": "Play your best",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Songs quality",
+    "Rehearsal"
+   ],
+   "safeOption": "Play your most familiar song",
+   "lessonSeed": "Luck favours the prepared",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-04",
+   "slug": "pf-power-cut-mid-gig",
+   "domain": "PF",
+   "title": "Power cut mid-gig",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "The sound dies on stage",
+   "approaches": [
+    {
+     "label": "Fix the board",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Go acoustic",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Gear",
+    "Calm"
+   ],
+   "safeOption": "Improvise a short acoustic set",
+   "lessonSeed": "Stay calm and keep the audience with you",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-05",
+   "slug": "pf-rain-ruins-the-busking-session",
+   "domain": "PF",
+   "title": "Rain ruins the busking session",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Weather turns",
+   "approaches": [
+    {
+     "label": "Move under shelter",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Play through it",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Gear",
+    "Discipline"
+   ],
+   "safeOption": "Pack up and try tomorrow",
+   "lessonSeed": "Always have a plan B spot",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-06",
+   "slug": "pf-move-on-order",
+   "domain": "PF",
+   "title": "Move-on order",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A police officer or manager asks you to leave",
+   "approaches": [
+    {
+     "label": "Explain politely",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Reputation"
+   ],
+   "safeOption": "Move and return later",
+   "lessonSeed": "Know the local rules",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-07",
+   "slug": "pf-equipment-fails-mid-song",
+   "domain": "PF",
+   "title": "Equipment fails mid-song",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "An amp or string breaks",
+   "approaches": [
+    {
+     "label": "Swap and tune",
+     "minigames": [
+      "MG-25"
+     ]
+    },
+    {
+     "label": "Quick fix",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Gear"
+   ],
+   "safeOption": "Switch to a vocal-only bit",
+   "lessonSeed": "Carry spares",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-08",
+   "slug": "pf-songwriting-block",
+   "domain": "PF",
+   "title": "Songwriting block",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Ideas dry up",
+   "approaches": [
+    {
+     "label": "Mix ideas",
+     "minigames": [
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Songwriting",
+    "Calm"
+   ],
+   "safeOption": "Take a walk",
+   "lessonSeed": "Constraints help creativity",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-09",
+   "slug": "pf-co-write-session",
+   "domain": "PF",
+   "title": "Co-write session",
+   "core": false,
+   "tone": "social",
+   "trigger": "You write with another artist",
+   "approaches": [
+    {
+     "label": "Blend ideas",
+     "minigames": [
+      "MG-13",
+      "MG-20"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Songwriting",
+    "Empathy"
+   ],
+   "safeOption": "Co-write one verse",
+   "lessonSeed": "Listening makes better songs",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-10",
+   "slug": "pf-studio-time-ticking",
+   "domain": "PF",
+   "title": "Studio time ticking",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Paid hours are running out",
+   "approaches": [
+    {
+     "label": "Record the take",
+     "minigames": [
+      "MG-03",
+      "MG-25"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Production",
+    "Money"
+   ],
+   "safeOption": "Book another day",
+   "lessonSeed": "Rehearse before you pay",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-11",
+   "slug": "pf-mixing-the-demo",
+   "domain": "PF",
+   "title": "Mixing the demo",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Balance the tracks",
+   "approaches": [
+    {
+     "label": "Tune it",
+     "minigames": [
+      "MG-25"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Production",
+    "Gear"
+   ],
+   "safeOption": "Ask for a friend's ears",
+   "lessonSeed": "Take breaks to keep your ears fresh",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-12",
+   "slug": "pf-shady-producer-deal",
+   "domain": "PF",
+   "title": "Shady producer deal",
+   "core": true,
+   "tone": "moral",
+   "trigger": "A producer offers unclear terms",
+   "approaches": [
+    {
+     "label": "Read the clauses",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Reputation"
+   ],
+   "safeOption": "Ask for a lawyer",
+   "lessonSeed": "Read everything, ask questions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-13",
+   "slug": "pf-fan-meet-and-greet",
+   "domain": "PF",
+   "title": "Fan meet-and-greet",
+   "core": false,
+   "tone": "social",
+   "trigger": "A fan shares a story",
+   "approaches": [
+    {
+     "label": "Listen",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Keep it short and warm",
+   "lessonSeed": "Your work matters to people",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-14",
+   "slug": "pf-soundcheck-crisis",
+   "domain": "PF",
+   "title": "Soundcheck crisis",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Monitors are wrong before doors",
+   "approaches": [
+    {
+     "label": "Fix and tune",
+     "minigames": [
+      "MG-09",
+      "MG-25"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Calm"
+   ],
+   "safeOption": "Ask the venue tech",
+   "lessonSeed": "Check sound early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-15",
+   "slug": "pf-dance-routine-blackout",
+   "domain": "PF",
+   "title": "Dance routine blackout",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You forget a step mid-routine",
+   "approaches": [
+    {
+     "label": "Recall",
+     "minigames": [
+      "MG-04"
+     ]
+    },
+    {
+     "label": "Improvise",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Memory",
+    "Calm"
+   ],
+   "safeOption": "Smile and recover",
+   "lessonSeed": "Recovery is part of performance",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-16",
+   "slug": "pf-audition-tape",
+   "domain": "PF",
+   "title": "Audition tape",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A recorded audition",
+   "approaches": [
+    {
+     "label": "Record it",
+     "minigames": [
+      "MG-02",
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Preparation"
+   ],
+   "safeOption": "Record another take",
+   "lessonSeed": "Natural beats perfect",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-17",
+   "slug": "pf-heckler",
+   "domain": "PF",
+   "title": "Heckler",
+   "core": false,
+   "tone": "social",
+   "trigger": "A crowd member disrupts your set",
+   "approaches": [
+    {
+     "label": "Reply with humour",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Wit"
+   ],
+   "safeOption": "Ignore and continue",
+   "lessonSeed": "Stay in command of the room",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-18",
+   "slug": "pf-joke-bombs",
+   "domain": "PF",
+   "title": "Joke bombs",
+   "core": false,
+   "tone": "social",
+   "trigger": "A bit gets silence",
+   "approaches": [
+    {
+     "label": "Recover",
+     "minigames": [
+      "MG-26"
+     ]
+    },
+    {
+     "label": "Pivot",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Move on to the next bit",
+   "lessonSeed": "Failing live is how you learn timing",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-19",
+   "slug": "pf-commission-negotiation",
+   "domain": "PF",
+   "title": "Commission negotiation",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A client wants a custom piece",
+   "approaches": [
+    {
+     "label": "Agree the scope",
+     "minigames": [
+      "MG-05",
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Quote a deposit",
+   "lessonSeed": "Define the scope",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-20",
+   "slug": "pf-gallery-opening",
+   "domain": "PF",
+   "title": "Gallery opening",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "Your first public show",
+   "approaches": [
+    {
+     "label": "Meet guests",
+     "minigames": [
+      "MG-05",
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Bring a friend",
+   "lessonSeed": "Talk about the work, not just the price",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-21",
+   "slug": "pf-photo-shoot-light-shift",
+   "domain": "PF",
+   "title": "Photo shoot light shift",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Light changes in the middle of a shoot",
+   "approaches": [
+    {
+     "label": "Adjust",
+     "minigames": [
+      "MG-25"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Photography",
+    "Calm"
+   ],
+   "safeOption": "Reschedule",
+   "lessonSeed": "Learn to read light",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-22",
+   "slug": "pf-costume-tear",
+   "domain": "PF",
+   "title": "Costume tear",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A wardrobe issue before the show",
+   "approaches": [
+    {
+     "label": "Stitch it",
+     "minigames": [
+      "MG-17"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Handy",
+    "Calm"
+   ],
+   "safeOption": "Ask for a spare",
+   "lessonSeed": "Pin it and carry on",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PF-23",
+   "slug": "pf-festival-slot",
+   "domain": "PF",
+   "title": "Festival slot",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "A big stage appears",
+   "approaches": [
+    {
+     "label": "Perform",
+     "minigames": [
+      "MG-02"
+     ]
+    },
+    {
+     "label": "Manage the set",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Stamina"
+   ],
+   "safeOption": "Play a shorter set",
+   "lessonSeed": "Pacing is a skill",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-01",
+   "slug": "bz-stall-opening-day",
+   "domain": "BZ",
+   "title": "Stall opening day",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "First day of your stall",
+   "approaches": [
+    {
+     "label": "Set up",
+     "minigames": [
+      "MG-18"
+     ]
+    },
+    {
+     "label": "Serve",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Energy"
+   ],
+   "safeOption": "Open for half a day",
+   "lessonSeed": "Small starts teach big lessons",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-02",
+   "slug": "bz-supplier-raises-prices",
+   "domain": "BZ",
+   "title": "Supplier raises prices",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Costs go up",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Reputation"
+   ],
+   "safeOption": "Find an alternative supplier",
+   "lessonSeed": "Relationships are leverage",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-03",
+   "slug": "bz-staff-member-quits",
+   "domain": "BZ",
+   "title": "Staff member quits",
+   "core": false,
+   "tone": "social",
+   "trigger": "A team member resigns",
+   "approaches": [
+    {
+     "label": "Talk it through",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Business"
+   ],
+   "safeOption": "Offer a trial schedule change",
+   "lessonSeed": "Exit talks teach culture",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-04",
+   "slug": "bz-choosing-your-first-hire",
+   "domain": "BZ",
+   "title": "Choosing your first hire",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You pick between candidates",
+   "approaches": [
+    {
+     "label": "Weigh the evidence",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Attention"
+   ],
+   "safeOption": "Start with a trial",
+   "lessonSeed": "Hire for attitude and skill",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-05",
+   "slug": "bz-customer-review-blast",
+   "domain": "BZ",
+   "title": "Customer review blast",
+   "core": false,
+   "tone": "social",
+   "trigger": "A viral review appears",
+   "approaches": [
+    {
+     "label": "Reply with care",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Learn from it",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Calm"
+   ],
+   "safeOption": "Thank and fix",
+   "lessonSeed": "Respond with calm and facts",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-06",
+   "slug": "bz-cash-flow-gap",
+   "domain": "BZ",
+   "title": "Cash-flow gap",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Money is out before money is in",
+   "approaches": [
+    {
+     "label": "Rebalance",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Discipline"
+   ],
+   "safeOption": "Delay a payment by agreement",
+   "lessonSeed": "Cash is oxygen",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-07",
+   "slug": "bz-investor-pitch",
+   "domain": "BZ",
+   "title": "Investor pitch",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You pitch a funder",
+   "approaches": [
+    {
+     "label": "Present",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Request a smaller amount",
+   "lessonSeed": "Know your numbers",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-08",
+   "slug": "bz-health-inspection",
+   "domain": "BZ",
+   "title": "Health inspection",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "An inspector visits",
+   "approaches": [
+    {
+     "label": "Spot the issues",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Rush the fixes",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Discipline"
+   ],
+   "safeOption": "Close for a short clean",
+   "lessonSeed": "Clean habits are cheap",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-09",
+   "slug": "bz-equipment-breakdown",
+   "domain": "BZ",
+   "title": "Equipment breakdown",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A key machine fails",
+   "approaches": [
+    {
+     "label": "Repair it",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Mechanics",
+    "Gear"
+   ],
+   "safeOption": "Call a repairer",
+   "lessonSeed": "Maintain before it fails",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-10",
+   "slug": "bz-order-surge",
+   "domain": "BZ",
+   "title": "Order surge",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A viral boost doubles demand",
+   "approaches": [
+    {
+     "label": "Keep up",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Energy"
+   ],
+   "safeOption": "Close orders early",
+   "lessonSeed": "Scale carefully",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-11",
+   "slug": "bz-competitor-opens-next-door",
+   "domain": "BZ",
+   "title": "Competitor opens next door",
+   "core": false,
+   "tone": "social",
+   "trigger": "A rival opens nearby",
+   "approaches": [
+    {
+     "label": "Read the market",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Differentiate",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Hold your prices and improve service",
+   "lessonSeed": "Competition clarifies your edge",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-12",
+   "slug": "bz-expansion-decision",
+   "domain": "BZ",
+   "title": "Expansion decision",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A second site is offered",
+   "approaches": [
+    {
+     "label": "Plan and fund",
+     "minigames": [
+      "MG-16",
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Money"
+   ],
+   "safeOption": "Test with a pop-up",
+   "lessonSeed": "Grow when stable, not when excited",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-13",
+   "slug": "bz-stock-count-mismatch",
+   "domain": "BZ",
+   "title": "Stock count mismatch",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Inventory is off",
+   "approaches": [
+    {
+     "label": "Find the leak",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Discipline"
+   ],
+   "safeOption": "Count again",
+   "lessonSeed": "Small leaks sink ships",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-14",
+   "slug": "bz-setting-your-price",
+   "domain": "BZ",
+   "title": "Setting your price",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You set a product price",
+   "approaches": [
+    {
+     "label": "Find the sweet spot",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Marketing"
+   ],
+   "safeOption": "Test two prices",
+   "lessonSeed": "Price tells a story",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-15",
+   "slug": "bz-franchise-or-licence-deal",
+   "domain": "BZ",
+   "title": "Franchise or licence deal",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A bigger partner approaches",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Reputation"
+   ],
+   "safeOption": "Ask a lawyer",
+   "lessonSeed": "Brand is an asset",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-16",
+   "slug": "bz-delivery-delays",
+   "domain": "BZ",
+   "title": "Delivery delays",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Suppliers are late",
+   "approaches": [
+    {
+     "label": "Re-plan",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Calm"
+   ],
+   "safeOption": "Offer a substitute",
+   "lessonSeed": "Communicate early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-17",
+   "slug": "bz-legal-threat",
+   "domain": "BZ",
+   "title": "Legal threat",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A dispute turns formal",
+   "approaches": [
+    {
+     "label": "Respond calmly",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Gather evidence",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Calm"
+   ],
+   "safeOption": "Hire a lawyer",
+   "lessonSeed": "Stay calm and keep records",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "BZ-18",
+   "slug": "bz-rush-season-hiring",
+   "domain": "BZ",
+   "title": "Rush season hiring",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Seasonal demand",
+   "approaches": [
+    {
+     "label": "Hire well",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Energy"
+   ],
+   "safeOption": "Use fewer hours",
+   "lessonSeed": "Plan the peak early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-01",
+   "slug": "sp-match-day",
+   "domain": "SP",
+   "title": "Match day",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A key fixture",
+   "approaches": [
+    {
+     "label": "Take your chance",
+     "minigames": [
+      "MG-23"
+     ]
+    },
+    {
+     "label": "Support the play",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Technique",
+    "Stamina",
+    "Confidence"
+   ],
+   "safeOption": "Play a simpler role",
+   "lessonSeed": "Trust training and teammates",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-02",
+   "slug": "sp-penalty-or-decisive-shot",
+   "domain": "SP",
+   "title": "Penalty or decisive shot",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A pressure moment",
+   "approaches": [
+    {
+     "label": "Aim",
+     "minigames": [
+      "MG-23",
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Technique",
+    "Confidence"
+   ],
+   "safeOption": "Pass to a teammate",
+   "lessonSeed": "Routine calms nerves",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-03",
+   "slug": "sp-training-camp",
+   "domain": "SP",
+   "title": "Training camp",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Intense training block",
+   "approaches": [
+    {
+     "label": "Pace the week",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Discipline"
+   ],
+   "safeOption": "Take a recovery day",
+   "lessonSeed": "Plan intensity, then recover",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-04",
+   "slug": "sp-injury-comeback",
+   "domain": "SP",
+   "title": "Injury comeback",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Return to play after injury",
+   "approaches": [
+    {
+     "label": "Rehab steps",
+     "minigames": [
+      "MG-04"
+     ]
+    },
+    {
+     "label": "Pace it",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Health",
+    "Discipline"
+   ],
+   "safeOption": "Follow the physio plan",
+   "lessonSeed": "Patience protects careers",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-05",
+   "slug": "sp-academy-trial",
+   "domain": "SP",
+   "title": "Academy trial",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Selectors watch you",
+   "approaches": [
+    {
+     "label": "Show your best",
+     "minigames": [
+      "MG-22",
+      "MG-23"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Technique",
+    "Confidence"
+   ],
+   "safeOption": "Ask for another trial",
+   "lessonSeed": "Show consistency",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-06",
+   "slug": "sp-transfer-or-team-offer",
+   "domain": "SP",
+   "title": "Transfer or team offer",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A new club makes an offer",
+   "approaches": [
+    {
+     "label": "Negotiate",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Ask for a trial period",
+   "lessonSeed": "Compare the full package",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-07",
+   "slug": "sp-sponsor-meeting",
+   "domain": "SP",
+   "title": "Sponsor meeting",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A brand wants you",
+   "approaches": [
+    {
+     "label": "Pitch yourself",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Confidence"
+   ],
+   "safeOption": "Start with a small deal",
+   "lessonSeed": "Fit matters more than money",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-08",
+   "slug": "sp-final-lap",
+   "domain": "SP",
+   "title": "Final lap",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "The last seconds of a race",
+   "approaches": [
+    {
+     "label": "Sprint",
+     "minigames": [
+      "MG-22",
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Nerve"
+   ],
+   "safeOption": "Hold a steady pace",
+   "lessonSeed": "Save a bit for the end",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-09",
+   "slug": "sp-sparring-session",
+   "domain": "SP",
+   "title": "Sparring session",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Controlled practice with a partner",
+   "approaches": [
+    {
+     "label": "Spar",
+     "minigames": [
+      "MG-07"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Technique",
+    "Stamina"
+   ],
+   "safeOption": "Light drills",
+   "lessonSeed": "Practice is where mistakes are cheap",
+   "gentleSwap": "Swap for pad work or a rhythm drill",
+   "careNote": null
+  },
+  {
+   "id": "SP-10",
+   "slug": "sp-playoff-pressure",
+   "domain": "SP",
+   "title": "Playoff pressure",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A big crowd and a close score",
+   "approaches": [
+    {
+     "label": "Steady up",
+     "minigames": [
+      "MG-10"
+     ]
+    },
+    {
+     "label": "Make the play",
+     "minigames": [
+      "MG-23"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Nerve"
+   ],
+   "safeOption": "Ask for a timeout",
+   "lessonSeed": "Breathe, trust, play",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-11",
+   "slug": "sp-banned-shortcut-offered",
+   "domain": "SP",
+   "title": "Banned shortcut offered",
+   "core": false,
+   "tone": "moral",
+   "trigger": "Someone offers a prohibited edge",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Reputation"
+   ],
+   "safeOption": "Refuse and report",
+   "lessonSeed": "Shortcuts steal future you",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-12",
+   "slug": "sp-referee-s-bad-call",
+   "domain": "SP",
+   "title": "Referee's bad call",
+   "core": false,
+   "tone": "social",
+   "trigger": "A call goes against you",
+   "approaches": [
+    {
+     "label": "Keep your head",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Confidence"
+   ],
+   "safeOption": "Take a breath and play on",
+   "lessonSeed": "Control what you can",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-13",
+   "slug": "sp-marathon-wall",
+   "domain": "SP",
+   "title": "Marathon wall",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Late race fatigue",
+   "approaches": [
+    {
+     "label": "Manage your pace",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Discipline"
+   ],
+   "safeOption": "Slow down and finish",
+   "lessonSeed": "Walk-run is still running",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-14",
+   "slug": "sp-ranked-clutch",
+   "domain": "SP",
+   "title": "Ranked clutch",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Last round in an esports match",
+   "approaches": [
+    {
+     "label": "Clutch it",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Read the plays",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Skill",
+    "Confidence"
+   ],
+   "safeOption": "Play it safe",
+   "lessonSeed": "Review games, not just win",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-15",
+   "slug": "sp-scrim-review",
+   "domain": "SP",
+   "title": "Scrim review",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Team reviews footage",
+   "approaches": [
+    {
+     "label": "Spot the patterns",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Discipline"
+   ],
+   "safeOption": "Keep notes",
+   "lessonSeed": "Reviews make wins repeatable",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-16",
+   "slug": "sp-team-captain-vote",
+   "domain": "SP",
+   "title": "Team captain vote",
+   "core": false,
+   "tone": "social",
+   "trigger": "Teammates pick a leader",
+   "approaches": [
+    {
+     "label": "Speak well",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Confidence"
+   ],
+   "safeOption": "Back someone else",
+   "lessonSeed": "Leading is serving",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "SP-17",
+   "slug": "sp-retirement-decision",
+   "domain": "SP",
+   "title": "Retirement decision",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "An athlete weighs a final season",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Health",
+    "Relationships"
+   ],
+   "safeOption": "Take a transition role",
+   "lessonSeed": "Careers end; you continue",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-01",
+   "slug": "st-exam-day",
+   "domain": "ST",
+   "title": "Exam day",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "A big test",
+   "approaches": [
+    {
+     "label": "Answer fast and right",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Study",
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Ask for a retake",
+   "lessonSeed": "Revise in short, steady sessions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-02",
+   "slug": "st-cramming-night",
+   "domain": "ST",
+   "title": "Cramming night",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Little time before an exam",
+   "approaches": [
+    {
+     "label": "Focus sprint",
+     "minigames": [
+      "MG-04",
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Discipline"
+   ],
+   "safeOption": "Sleep and review in the morning",
+   "lessonSeed": "Sleep helps memory",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-03",
+   "slug": "st-group-project-clash",
+   "domain": "ST",
+   "title": "Group project clash",
+   "core": true,
+   "tone": "social",
+   "trigger": "Team members disagree",
+   "approaches": [
+    {
+     "label": "Mediate",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Split the work",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Discipline"
+   ],
+   "safeOption": "Set roles in writing",
+   "lessonSeed": "Clarity prevents conflict",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-04",
+   "slug": "st-lab-experiment-goes-wrong",
+   "domain": "ST",
+   "title": "Lab experiment goes wrong",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A result is odd",
+   "approaches": [
+    {
+     "label": "Isolate the cause",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Steady hands",
+     "minigames": [
+      "MG-17"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Science skill",
+    "Attention"
+   ],
+   "safeOption": "Repeat it carefully",
+   "lessonSeed": "Errors are clues",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-05",
+   "slug": "st-thesis-or-project-defence",
+   "domain": "ST",
+   "title": "Thesis or project defence",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You defend your work",
+   "approaches": [
+    {
+     "label": "Present and answer",
+     "minigames": [
+      "MG-05",
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Preparation",
+    "Confidence"
+   ],
+   "safeOption": "Ask to clarify",
+   "lessonSeed": "Prepare for the toughest question",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-06",
+   "slug": "st-scholarship-interview",
+   "domain": "ST",
+   "title": "Scholarship interview",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A panel asks about your goals",
+   "approaches": [
+    {
+     "label": "Tell your story",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Bring a mentor's letter",
+   "lessonSeed": "Be specific about your why",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-07",
+   "slug": "st-pop-quiz",
+   "domain": "ST",
+   "title": "Pop quiz",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "An unexpected test",
+   "approaches": [
+    {
+     "label": "Answer fast",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Study",
+    "Calm"
+   ],
+   "safeOption": "Show your working",
+   "lessonSeed": "Revisit weak topics",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-08",
+   "slug": "st-residency-night-shift",
+   "domain": "ST",
+   "title": "Residency night shift",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A long hospital shift",
+   "approaches": [
+    {
+     "label": "Triage",
+     "minigames": [
+      "MG-08",
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Medical skill",
+    "Energy"
+   ],
+   "safeOption": "Call a senior",
+   "lessonSeed": "Ask for help early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-09",
+   "slug": "st-case-puzzle",
+   "domain": "ST",
+   "title": "Case puzzle",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A patient or client case is unclear",
+   "approaches": [
+    {
+     "label": "Piece the clues",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Study"
+   ],
+   "safeOption": "Consult a mentor",
+   "lessonSeed": "Look for what does not fit",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-10",
+   "slug": "st-surgery-simulation",
+   "domain": "ST",
+   "title": "Surgery simulation",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "A steady-hands training scenario",
+   "approaches": [
+    {
+     "label": "Trace the path",
+     "minigames": [
+      "MG-17"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Steady skill",
+    "Calm"
+   ],
+   "safeOption": "Pause and reset",
+   "lessonSeed": "Slow is smooth, smooth is fast",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-11",
+   "slug": "st-cross-examination",
+   "domain": "ST",
+   "title": "Cross-examination",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You question a witness",
+   "approaches": [
+    {
+     "label": "Press the point",
+     "minigames": [
+      "MG-05",
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Law skill",
+    "Confidence"
+   ],
+   "safeOption": "Ask for a recess",
+   "lessonSeed": "Ask simple, specific questions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-12",
+   "slug": "st-case-file-overload",
+   "domain": "ST",
+   "title": "Case file overload",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Mountains of documents",
+   "approaches": [
+    {
+     "label": "Sort what matters",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Triage",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Attention"
+   ],
+   "safeOption": "Delegate parts",
+   "lessonSeed": "Start with the key facts",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-13",
+   "slug": "st-flight-check",
+   "domain": "ST",
+   "title": "Flight check",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A pre-flight routine",
+   "approaches": [
+    {
+     "label": "Run the checklist",
+     "minigames": [
+      "MG-04",
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Attention"
+   ],
+   "safeOption": "Call the tower",
+   "lessonSeed": "Checklists save lives",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-14",
+   "slug": "st-simulator-emergency",
+   "domain": "ST",
+   "title": "Simulator emergency",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Training for a crisis",
+   "approaches": [
+    {
+     "label": "Handle it",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Fix the fault",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Technical skill"
+   ],
+   "safeOption": "Follow the checklist",
+   "lessonSeed": "Practise failures in safe places",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-15",
+   "slug": "st-bug-before-launch",
+   "domain": "ST",
+   "title": "Bug before launch",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Code breaks at the last minute",
+   "approaches": [
+    {
+     "label": "Trace the bug",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Find the cause",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Calm"
+   ],
+   "safeOption": "Roll back",
+   "lessonSeed": "Small commits, quick tests",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-16",
+   "slug": "st-site-inspection",
+   "domain": "ST",
+   "title": "Site inspection",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A building site check",
+   "approaches": [
+    {
+     "label": "Spot the hazards",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Study"
+   ],
+   "safeOption": "Stop work",
+   "lessonSeed": "Safety stops work, not the other way around",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-17",
+   "slug": "st-safety-shortcut-spotted",
+   "domain": "ST",
+   "title": "Safety shortcut spotted",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A colleague cuts a corner",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Reputation"
+   ],
+   "safeOption": "Report it",
+   "lessonSeed": "Standards protect everyone",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-18",
+   "slug": "st-teaching-a-class",
+   "domain": "ST",
+   "title": "Teaching a class",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You lead a lesson",
+   "approaches": [
+    {
+     "label": "Keep them engaged",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Juggle",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Preparation"
+   ],
+   "safeOption": "Use a simpler plan",
+   "lessonSeed": "Questions are the lesson",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-19",
+   "slug": "st-grant-application",
+   "domain": "ST",
+   "title": "Grant application",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You write a funding bid",
+   "approaches": [
+    {
+     "label": "Build the proposal",
+     "minigames": [
+      "MG-20",
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Science skill",
+    "Business"
+   ],
+   "safeOption": "Apply for a smaller grant",
+   "lessonSeed": "Clear aims beat length",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ST-20",
+   "slug": "st-discovery-moment",
+   "domain": "ST",
+   "title": "Discovery moment",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "A pattern becomes clear",
+   "approaches": [
+    {
+     "label": "Connect the dots",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Study",
+    "Attention"
+   ],
+   "safeOption": "Share it with a mentor",
+   "lessonSeed": "Curiosity pays in surprising ways",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-01",
+   "slug": "ps-campaign-rally",
+   "domain": "PS",
+   "title": "Campaign rally",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You speak to a crowd",
+   "approaches": [
+    {
+     "label": "Rally them",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Keep it short",
+   "lessonSeed": "Speak to one person at a time",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-02",
+   "slug": "ps-town-hall-heckler",
+   "domain": "PS",
+   "title": "Town hall heckler",
+   "core": false,
+   "tone": "social",
+   "trigger": "A tough question from the floor",
+   "approaches": [
+    {
+     "label": "Answer calmly",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Read the crowd",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Confidence"
+   ],
+   "safeOption": "Ask to follow up",
+   "lessonSeed": "Calm builds trust",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-03",
+   "slug": "ps-door-knocking",
+   "domain": "PS",
+   "title": "Door-knocking",
+   "core": false,
+   "tone": "social",
+   "trigger": "You meet voters or neighbours",
+   "approaches": [
+    {
+     "label": "Listen",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Confidence"
+   ],
+   "safeOption": "Leave a note",
+   "lessonSeed": "Listening is the campaign",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-04",
+   "slug": "ps-budget-vote",
+   "domain": "PS",
+   "title": "Budget vote",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A trade-off with limited funds",
+   "approaches": [
+    {
+     "label": "Allocate",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Values"
+   ],
+   "safeOption": "Delay and consult",
+   "lessonSeed": "Every budget is a value statement",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-05",
+   "slug": "ps-scandal-leak",
+   "domain": "PS",
+   "title": "Scandal leak",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A story breaks about you or a colleague",
+   "approaches": [
+    {
+     "label": "Respond",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Gather facts",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Calm"
+   ],
+   "safeOption": "Pause and prepare",
+   "lessonSeed": "Truth and timing matter",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-06",
+   "slug": "ps-coalition-talks",
+   "domain": "PS",
+   "title": "Coalition talks",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You negotiate with others",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    },
+    {
+     "label": "Find common ground",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Negotiation",
+    "Empathy"
+   ],
+   "safeOption": "Walk away",
+   "lessonSeed": "Understand interests, not just positions",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-07",
+   "slug": "ps-march-safety",
+   "domain": "PS",
+   "title": "March safety",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A big demonstration needs coordination",
+   "approaches": [
+    {
+     "label": "Keep it orderly",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Calm"
+   ],
+   "safeOption": "Reduce the scale",
+   "lessonSeed": "Safety enables voices",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-08",
+   "slug": "ps-charity-fundraiser",
+   "domain": "PS",
+   "title": "Charity fundraiser",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A giving event",
+   "approaches": [
+    {
+     "label": "Run the night",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Count",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Empathy"
+   ],
+   "safeOption": "Keep it small",
+   "lessonSeed": "Impact beats size",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-09",
+   "slug": "ps-flood-response",
+   "domain": "PS",
+   "title": "Flood response",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A disaster hits",
+   "approaches": [
+    {
+     "label": "Route help",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Triage",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Calm"
+   ],
+   "safeOption": "Follow the plan",
+   "lessonSeed": "Prepare first, respond second",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-10",
+   "slug": "ps-fire-call",
+   "domain": "PS",
+   "title": "Fire call",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A fire crew is dispatched",
+   "approaches": [
+    {
+     "label": "Respond",
+     "minigames": [
+      "MG-08",
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Teamwork"
+   ],
+   "safeOption": "Call for backup",
+   "lessonSeed": "Safety first, then speed",
+   "gentleSwap": "Keep it to rescue logistics and training",
+   "careNote": null
+  },
+  {
+   "id": "PS-11",
+   "slug": "ps-paramedic-call",
+   "domain": "PS",
+   "title": "Paramedic call",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "An ambulance response",
+   "approaches": [
+    {
+     "label": "Assess and act",
+     "minigames": [
+      "MG-08"
+     ]
+    },
+    {
+     "label": "Steady hands",
+     "minigames": [
+      "MG-17"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Medical skill",
+    "Calm"
+   ],
+   "safeOption": "Call for support",
+   "lessonSeed": "Calm hands save time",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-12",
+   "slug": "ps-patrol-suspicious-activity",
+   "domain": "PS",
+   "title": "Patrol: suspicious activity",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You notice something odd",
+   "approaches": [
+    {
+     "label": "Spot it",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Report it",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Calm"
+   ],
+   "safeOption": "Radio for help",
+   "lessonSeed": "Observe, report, do not chase",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-13",
+   "slug": "ps-witness-interview",
+   "domain": "PS",
+   "title": "Witness interview",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You speak with a witness",
+   "approaches": [
+    {
+     "label": "Ask well",
+     "minigames": [
+      "MG-13",
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Attention"
+   ],
+   "safeOption": "Ask again later",
+   "lessonSeed": "Good questions come from listening",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-14",
+   "slug": "ps-diplomatic-dinner",
+   "domain": "PS",
+   "title": "Diplomatic dinner",
+   "core": false,
+   "tone": "social",
+   "trigger": "A formal event",
+   "approaches": [
+    {
+     "label": "Mind the manners",
+     "minigames": [
+      "MG-05",
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Etiquette",
+    "Calm"
+   ],
+   "safeOption": "Keep it light",
+   "lessonSeed": "Respect opens doors",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "PS-15",
+   "slug": "ps-drill",
+   "domain": "PS",
+   "title": "Drill",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Military or emergency training",
+   "approaches": [
+    {
+     "label": "Run the course",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Discipline"
+   ],
+   "safeOption": "Rest and repeat",
+   "lessonSeed": "Repetition builds trust",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-01",
+   "slug": "on-a-clip-takes-off",
+   "domain": "ON",
+   "title": "A clip takes off",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A short video goes viral",
+   "approaches": [
+    {
+     "label": "Ride the wave",
+     "minigames": [
+      "MG-24"
+     ]
+    },
+    {
+     "label": "Stay low",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Marketing",
+    "Energy"
+   ],
+   "safeOption": "Reply to the top comments",
+   "lessonSeed": "Plan the follow-up before the wave ends",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-02",
+   "slug": "on-online-backlash",
+   "domain": "ON",
+   "title": "Online backlash",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "Criticism spreads",
+   "approaches": [
+    {
+     "label": "Reply well",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Pause and reflect",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Reputation"
+   ],
+   "safeOption": "Step away for a day",
+   "lessonSeed": "You do not owe the internet an instant reply",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-03",
+   "slug": "on-troll-comment",
+   "domain": "ON",
+   "title": "Troll comment",
+   "core": false,
+   "tone": "social",
+   "trigger": "A cruel remark appears",
+   "approaches": [
+    {
+     "label": "Handle it",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Mute or block",
+   "lessonSeed": "Protect your energy",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-04",
+   "slug": "on-sponsorship-offer",
+   "domain": "ON",
+   "title": "Sponsorship offer",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A brand wants to pay you",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Reputation"
+   ],
+   "safeOption": "Say no to a poor fit",
+   "lessonSeed": "Align with your values",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-05",
+   "slug": "on-livestream-glitch",
+   "domain": "ON",
+   "title": "Livestream glitch",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Your stream breaks",
+   "approaches": [
+    {
+     "label": "Fix it fast",
+     "minigames": [
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Calm"
+   ],
+   "safeOption": "Switch to a backup",
+   "lessonSeed": "Backups are friends",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-06",
+   "slug": "on-algorithm-change",
+   "domain": "ON",
+   "title": "Algorithm change",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Reach drops suddenly",
+   "approaches": [
+    {
+     "label": "Read the signals",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Marketing",
+    "Discipline"
+   ],
+   "safeOption": "Diversify channels",
+   "lessonSeed": "Own your audience",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-07",
+   "slug": "on-collab-request",
+   "domain": "ON",
+   "title": "Collab request",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A creator asks to team up",
+   "approaches": [
+    {
+     "label": "Agree the plan",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Networking",
+    "Business"
+   ],
+   "safeOption": "Try one small collab",
+   "lessonSeed": "Match values and goals",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-08",
+   "slug": "on-content-burnout",
+   "domain": "ON",
+   "title": "Content burnout",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Making things feels heavy",
+   "approaches": [
+    {
+     "label": "Reset",
+     "minigames": [
+      "MG-26"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Happiness"
+   ],
+   "safeOption": "Take a planned break",
+   "lessonSeed": "Rest keeps work good",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-09",
+   "slug": "on-false-rumour",
+   "domain": "ON",
+   "title": "False rumour",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A rumour spreads",
+   "approaches": [
+    {
+     "label": "Trace the source",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Respond",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Reputation",
+    "Calm"
+   ],
+   "safeOption": "State the facts once",
+   "lessonSeed": "Do not feed the fire",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-10",
+   "slug": "on-fan-over-attachment",
+   "domain": "ON",
+   "title": "Fan over-attachment",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A fan crosses a boundary",
+   "approaches": [
+    {
+     "label": "Set a boundary",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Ask a manager to respond",
+   "lessonSeed": "You can be kind and clear",
+   "gentleSwap": null,
+   "careNote": "Boundary-setting scene; never frightening; safe option always works"
+  },
+  {
+   "id": "ON-11",
+   "slug": "on-paparazzi",
+   "domain": "ON",
+   "title": "Paparazzi",
+   "core": false,
+   "tone": "social",
+   "trigger": "Cameras in your face",
+   "approaches": [
+    {
+     "label": "Slip past",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Calm statement",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Reputation"
+   ],
+   "safeOption": "Duck into a cafe",
+   "lessonSeed": "You decide what to share",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-12",
+   "slug": "on-autograph-line",
+   "domain": "ON",
+   "title": "Autograph line",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A long queue of fans",
+   "approaches": [
+    {
+     "label": "Move the line",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Empathy"
+   ],
+   "safeOption": "Shorten the session",
+   "lessonSeed": "Care is a rhythm",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-13",
+   "slug": "on-fame-vs-privacy",
+   "domain": "ON",
+   "title": "Fame vs privacy",
+   "core": false,
+   "tone": "moral",
+   "trigger": "You weigh sharing something personal",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Confidence"
+   ],
+   "safeOption": "Share less",
+   "lessonSeed": "Private lives are allowed",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-14",
+   "slug": "on-podcast-interview",
+   "domain": "ON",
+   "title": "Podcast interview",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A guest slot",
+   "approaches": [
+    {
+     "label": "Tell your story",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Send notes in advance",
+   "lessonSeed": "Stories connect",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-15",
+   "slug": "on-awards-night",
+   "domain": "ON",
+   "title": "Awards night",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You stand on a big stage",
+   "approaches": [
+    {
+     "label": "Accept and speak",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence"
+   ],
+   "safeOption": "Keep it short",
+   "lessonSeed": "Thank people first",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "ON-16",
+   "slug": "on-fan-message-that-matters",
+   "domain": "ON",
+   "title": "Fan message that matters",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A fan writes something personal",
+   "approaches": [
+    {
+     "label": "Read and reply",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy"
+   ],
+   "safeOption": "Save it to the Proof Wall",
+   "lessonSeed": "Your work reaches real people",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-01",
+   "slug": "hu-street-race",
+   "domain": "HU",
+   "title": "Street race",
+   "core": true,
+   "tone": "threat",
+   "trigger": "A wagered race",
+   "approaches": [
+    {
+     "label": "Race",
+     "minigames": [
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Driving",
+    "Car stats",
+    "Nerve"
+   ],
+   "safeOption": "Skip the wager and run a track day",
+   "lessonSeed": "Heat and crashes cost more than prizes",
+   "gentleSwap": "Swap for a licensed track day with a timed lap",
+   "careNote": null
+  },
+  {
+   "id": "HU-02",
+   "slug": "hu-drift-contest",
+   "domain": "HU",
+   "title": "Drift contest",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A skill competition",
+   "approaches": [
+    {
+     "label": "Slide the corners",
+     "minigames": [
+      "MG-03",
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Driving",
+    "Car stats"
+   ],
+   "safeOption": "Run a practice session",
+   "lessonSeed": "Smooth beats fast",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-03",
+   "slug": "hu-pink-slip-boss-race",
+   "domain": "HU",
+   "title": "Pink-slip boss race",
+   "core": false,
+   "tone": "threat",
+   "trigger": "High-stakes boss race",
+   "approaches": [
+    {
+     "label": "Final race",
+     "minigames": [
+      "MG-06"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Driving",
+    "Car stats",
+    "Nerve"
+   ],
+   "safeOption": "Decline and race for cash",
+   "lessonSeed": "Only risk what you can afford to lose",
+   "gentleSwap": "Swap for a time trial with a trophy",
+   "careNote": null
+  },
+  {
+   "id": "HU-04",
+   "slug": "hu-police-heat",
+   "domain": "HU",
+   "title": "Police heat",
+   "core": false,
+   "tone": "threat",
+   "trigger": "A patrol notices you after a race",
+   "approaches": [
+    {
+     "label": "Slip away",
+     "minigames": [
+      "MG-01"
+     ]
+    },
+    {
+     "label": "Pull over",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Driving"
+   ],
+   "safeOption": "Pull over and accept the fine",
+   "lessonSeed": "Consequences are real and fair",
+   "gentleSwap": "Swap for a parking-lot cone drill",
+   "careNote": null
+  },
+  {
+   "id": "HU-05",
+   "slug": "hu-car-tuning",
+   "domain": "HU",
+   "title": "Car tuning",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "Your engine setup",
+   "approaches": [
+    {
+     "label": "Dial it in",
+     "minigames": [
+      "MG-25",
+      "MG-03"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Mechanics",
+    "Gear"
+   ],
+   "safeOption": "Ask the garage",
+   "lessonSeed": "Balance power and grip",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-06",
+   "slug": "hu-garage-deal",
+   "domain": "HU",
+   "title": "Garage deal",
+   "core": false,
+   "tone": "social",
+   "trigger": "A mechanic offers a part",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Mechanics"
+   ],
+   "safeOption": "Walk away",
+   "lessonSeed": "Know the market price",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-07",
+   "slug": "hu-fight-round",
+   "domain": "HU",
+   "title": "Fight round",
+   "core": true,
+   "tone": "threat",
+   "trigger": "A sparring or ring bout",
+   "approaches": [
+    {
+     "label": "Fight",
+     "minigames": [
+      "MG-07"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Technique",
+    "Stamina",
+    "Fight IQ",
+    "Gear"
+   ],
+   "safeOption": "Throw in the towel and rest",
+   "lessonSeed": "Defence wins fights",
+   "gentleSwap": "Swap for a pad-work rhythm drill or a mixed-martial-arts form",
+   "careNote": null
+  },
+  {
+   "id": "HU-08",
+   "slug": "hu-corner-advice",
+   "domain": "HU",
+   "title": "Corner advice",
+   "core": false,
+   "tone": "social",
+   "trigger": "Your coach speaks between rounds",
+   "approaches": [
+    {
+     "label": "Listen and adapt",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Trust",
+    "Technique"
+   ],
+   "safeOption": "Ask for water and a plan",
+   "lessonSeed": "Listen, adjust, return",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-09",
+   "slug": "hu-rap-battle",
+   "domain": "HU",
+   "title": "Rap battle",
+   "core": true,
+   "tone": "threat",
+   "trigger": "You face a verbal opponent",
+   "approaches": [
+    {
+     "label": "Flow",
+     "minigames": [
+      "MG-02",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Wit",
+    "Confidence",
+    "Rehearsal"
+   ],
+   "safeOption": "Pass and judge",
+   "lessonSeed": "Mix rhythm and ideas",
+   "gentleSwap": "Swap for a friendly cypher",
+   "careNote": null
+  },
+  {
+   "id": "HU-10",
+   "slug": "hu-dance-battle",
+   "domain": "HU",
+   "title": "Dance battle",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You face a dance opponent",
+   "approaches": [
+    {
+     "label": "Match the beat",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Confidence"
+   ],
+   "safeOption": "Perform a short set",
+   "lessonSeed": "Style plus timing",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-11",
+   "slug": "hu-talent-show",
+   "domain": "HU",
+   "title": "Talent show",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You enter a local show",
+   "approaches": [
+    {
+     "label": "Perform",
+     "minigames": [
+      "MG-02",
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Confidence"
+   ],
+   "safeOption": "Perform a shorter act",
+   "lessonSeed": "First stages are practice",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-12",
+   "slug": "hu-cook-off",
+   "domain": "HU",
+   "title": "Cook-off",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A cooking contest",
+   "approaches": [
+    {
+     "label": "Cook",
+     "minigames": [
+      "MG-03",
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Cooking",
+    "Calm"
+   ],
+   "safeOption": "Make a simpler dish",
+   "lessonSeed": "Mise en place saves minutes",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-13",
+   "slug": "hu-chess-match",
+   "domain": "HU",
+   "title": "Chess match",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A strategic game",
+   "approaches": [
+    {
+     "label": "Plan and play",
+     "minigames": [
+      "MG-04",
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Strategy",
+    "Calm"
+   ],
+   "safeOption": "Offer a draw",
+   "lessonSeed": "Calm and patterns beat panic",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-14",
+   "slug": "hu-pitch-competition",
+   "domain": "HU",
+   "title": "Pitch competition",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A business contest",
+   "approaches": [
+    {
+     "label": "Present",
+     "minigames": [
+      "MG-10",
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Confidence"
+   ],
+   "safeOption": "Present a shorter pitch",
+   "lessonSeed": "Clear story, clear ask",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-15",
+   "slug": "hu-hackathon",
+   "domain": "HU",
+   "title": "Hackathon",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A coding contest",
+   "approaches": [
+    {
+     "label": "Build fast",
+     "minigames": [
+      "MG-14",
+      "MG-09"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Teamwork"
+   ],
+   "safeOption": "Scope down",
+   "lessonSeed": "Finish a small thing",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-16",
+   "slug": "hu-sneaker-auction-flip",
+   "domain": "HU",
+   "title": "Sneaker auction flip",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A resale auction",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Attention"
+   ],
+   "safeOption": "Skip it",
+   "lessonSeed": "Price before passion",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-17",
+   "slug": "hu-thrift-store-find",
+   "domain": "HU",
+   "title": "Thrift store find",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A hidden gem in a second-hand shop",
+   "approaches": [
+    {
+     "label": "Spot it",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Business"
+   ],
+   "safeOption": "Buy it later",
+   "lessonSeed": "Look closely",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-18",
+   "slug": "hu-online-store-surge",
+   "domain": "HU",
+   "title": "Online store surge",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Orders spike",
+   "approaches": [
+    {
+     "label": "Pack and ship",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Energy"
+   ],
+   "safeOption": "Pause new orders",
+   "lessonSeed": "Ship what you promised",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-19",
+   "slug": "hu-low-stakes-game-night",
+   "domain": "HU",
+   "title": "Low-stakes game night",
+   "core": false,
+   "tone": "social",
+   "trigger": "A card or strategy game among friends",
+   "approaches": [
+    {
+     "label": "Read the tells",
+     "minigames": [
+      "MG-21"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Calm"
+   ],
+   "safeOption": "Skip or leave early",
+   "lessonSeed": "Gated, off by default, no real money, capped",
+   "gentleSwap": null,
+   "careNote": "Gambling-style mechanics gated, capped and optional (D-011)"
+  },
+  {
+   "id": "HU-20",
+   "slug": "hu-car-boot-sale",
+   "domain": "HU",
+   "title": "Car-boot sale",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "A weekend sale",
+   "approaches": [
+    {
+     "label": "Haggle",
+     "minigames": [
+      "MG-15"
+     ]
+    },
+    {
+     "label": "Spot bargains",
+     "minigames": [
+      "MG-11"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Attention"
+   ],
+   "safeOption": "Set a budget",
+   "lessonSeed": "Plan the budget",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "HU-21",
+   "slug": "hu-fishing-tournament",
+   "domain": "HU",
+   "title": "Fishing tournament",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A relaxing contest",
+   "approaches": [
+    {
+     "label": "Cast and wait",
+     "minigames": [
+      "MG-10",
+      "MG-03"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Gear"
+   ],
+   "safeOption": "Fish for fun",
+   "lessonSeed": "Calm beats rush",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-01",
+   "slug": "wd-festival-season",
+   "domain": "WD",
+   "title": "Festival season",
+   "core": true,
+   "tone": "opportunity",
+   "trigger": "A city celebration",
+   "approaches": [
+    {
+     "label": "Handle the crowds",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Energy"
+   ],
+   "safeOption": "Join as an attendee",
+   "lessonSeed": "Big stages are made of small steps",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-02",
+   "slug": "wd-rainy-season",
+   "domain": "WD",
+   "title": "Rainy season",
+   "core": true,
+   "tone": "everyday",
+   "trigger": "Weeks of rain",
+   "approaches": [
+    {
+     "label": "Plan around it",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Gear"
+   ],
+   "safeOption": "Indoor options",
+   "lessonSeed": "Seasons shape plans",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-03",
+   "slug": "wd-power-outage-in-the-city",
+   "domain": "WD",
+   "title": "Power outage in the city",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "The grid goes down",
+   "approaches": [
+    {
+     "label": "Keep things running",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Tech",
+    "Calm"
+   ],
+   "safeOption": "Wait with neighbours",
+   "lessonSeed": "Community is infrastructure",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-04",
+   "slug": "wd-flood-warning",
+   "domain": "WD",
+   "title": "Flood warning",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Water levels rise",
+   "approaches": [
+    {
+     "label": "Plan the route",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Allies"
+   ],
+   "safeOption": "Move to higher ground",
+   "lessonSeed": "Prepare early",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-05",
+   "slug": "wd-recession-announced",
+   "domain": "WD",
+   "title": "Recession announced",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Economy tightens",
+   "approaches": [
+    {
+     "label": "Rebalance",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Discipline"
+   ],
+   "safeOption": "Cut costs and save",
+   "lessonSeed": "Resilience beats speed",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-06",
+   "slug": "wd-tech-boom",
+   "domain": "WD",
+   "title": "Tech boom",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "New opportunities appear",
+   "approaches": [
+    {
+     "label": "Read the signals",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Business",
+    "Attention"
+   ],
+   "safeOption": "Try a small bet",
+   "lessonSeed": "Learn before you leap",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-07",
+   "slug": "wd-exam-season",
+   "domain": "WD",
+   "title": "Exam season",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Students are stressed",
+   "approaches": [
+    {
+     "label": "Focus",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Energy"
+   ],
+   "safeOption": "Stay calm",
+   "lessonSeed": "Routine reduces stress",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-08",
+   "slug": "wd-holiday-rush",
+   "domain": "WD",
+   "title": "Holiday rush",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "Busy shops and gigs",
+   "approaches": [
+    {
+     "label": "Rush",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Business"
+   ],
+   "safeOption": "Work fewer hours",
+   "lessonSeed": "Seasons repeat",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-09",
+   "slug": "wd-new-year-resolutions",
+   "domain": "WD",
+   "title": "New Year resolutions",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A fresh start",
+   "approaches": [
+    {
+     "label": "Set goals",
+     "minigames": [
+      "MG-16",
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Confidence"
+   ],
+   "safeOption": "Choose one habit",
+   "lessonSeed": "Small changes stick",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-10",
+   "slug": "wd-local-election-day",
+   "domain": "WD",
+   "title": "Local election day",
+   "core": false,
+   "tone": "social",
+   "trigger": "Your area votes",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values"
+   ],
+   "safeOption": "Skip",
+   "lessonSeed": "Participation is a choice",
+   "gentleSwap": null,
+   "careNote": "Fictional town and fictional parties; no real-world politics"
+  },
+  {
+   "id": "WD-11",
+   "slug": "wd-neighbourhood-fire",
+   "domain": "WD",
+   "title": "Neighbourhood fire",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A building burns nearby",
+   "approaches": [
+    {
+     "label": "Help safely",
+     "minigames": [
+      "MG-08"
+     ]
+    },
+    {
+     "label": "Call for help",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Allies"
+   ],
+   "safeOption": "Call emergency services",
+   "lessonSeed": "Call for help first",
+   "gentleSwap": "Show it as a smoke alarm scare",
+   "careNote": null
+  },
+  {
+   "id": "WD-12",
+   "slug": "wd-cultural-festival",
+   "domain": "WD",
+   "title": "Cultural festival",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A local celebration",
+   "approaches": [
+    {
+     "label": "Join the rhythm",
+     "minigames": [
+      "MG-02"
+     ]
+    },
+    {
+     "label": "Learn the dance",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Performance",
+    "Curiosity"
+   ],
+   "safeOption": "Watch and enjoy",
+   "lessonSeed": "Curiosity makes friends",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-13",
+   "slug": "wd-big-storm",
+   "domain": "WD",
+   "title": "Big storm",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A storm threatens the stall",
+   "approaches": [
+    {
+     "label": "Secure it",
+     "minigames": [
+      "MG-18",
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Fitness"
+   ],
+   "safeOption": "Close for the day",
+   "lessonSeed": "Prepare for the worst",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-14",
+   "slug": "wd-transport-strike",
+   "domain": "WD",
+   "title": "Transport strike",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Transport stops",
+   "approaches": [
+    {
+     "label": "Re-route",
+     "minigames": [
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Money"
+   ],
+   "safeOption": "Work from home",
+   "lessonSeed": "Plan alternatives",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "WD-15",
+   "slug": "wd-outbreak-in-the-city",
+   "domain": "WD",
+   "title": "Outbreak in the city",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "A health scare spreads",
+   "approaches": [
+    {
+     "label": "Plan and protect",
+     "minigames": [
+      "MG-19"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Health"
+   ],
+   "safeOption": "Stay home and check in",
+   "lessonSeed": "Calm, facts, community",
+   "gentleSwap": null,
+   "careNote": "Fictional illness; no real pathogen details"
+  },
+  {
+   "id": "TR-01",
+   "slug": "tr-missed-flight",
+   "domain": "TR",
+   "title": "Missed flight",
+   "core": true,
+   "tone": "crisis",
+   "trigger": "You arrive too late",
+   "approaches": [
+    {
+     "label": "Rebook",
+     "minigames": [
+      "MG-05"
+     ]
+    },
+    {
+     "label": "Run to the gate",
+     "minigames": [
+      "MG-01"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Money"
+   ],
+   "safeOption": "Take the next flight",
+   "lessonSeed": "Arrive early for big trips",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-02",
+   "slug": "tr-passport-problem",
+   "domain": "TR",
+   "title": "Passport problem",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Documents are missing",
+   "approaches": [
+    {
+     "label": "Check the list",
+     "minigames": [
+      "MG-04"
+     ]
+    },
+    {
+     "label": "Ask for help",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Calm"
+   ],
+   "safeOption": "Visit the consulate",
+   "lessonSeed": "Keep copies",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-03",
+   "slug": "tr-lost-luggage",
+   "domain": "TR",
+   "title": "Lost luggage",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Your bag has not arrived",
+   "approaches": [
+    {
+     "label": "Trace it",
+     "minigames": [
+      "MG-11"
+     ]
+    },
+    {
+     "label": "Claim it",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Calm",
+    "Patience"
+   ],
+   "safeOption": "Buy essentials",
+   "lessonSeed": "Label your bags",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-04",
+   "slug": "tr-visa-interview",
+   "domain": "TR",
+   "title": "Visa interview",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You answer border questions",
+   "approaches": [
+    {
+     "label": "Answer honestly",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Preparation",
+    "Calm"
+   ],
+   "safeOption": "Bring documents",
+   "lessonSeed": "Be clear and brief",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-05",
+   "slug": "tr-tricky-hiking-trail",
+   "domain": "TR",
+   "title": "Tricky hiking trail",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "The path gets hard",
+   "approaches": [
+    {
+     "label": "Pace and plan",
+     "minigames": [
+      "MG-22",
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Gear"
+   ],
+   "safeOption": "Turn back",
+   "lessonSeed": "Know when to turn back",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-06",
+   "slug": "tr-treasure-hunt",
+   "domain": "TR",
+   "title": "Treasure hunt",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A clue-based adventure",
+   "approaches": [
+    {
+     "label": "Follow the clues",
+     "minigames": [
+      "MG-11",
+      "MG-19"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Attention",
+    "Curiosity"
+   ],
+   "safeOption": "Ask a local",
+   "lessonSeed": "Slow down and notice",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-07",
+   "slug": "tr-language-barrier",
+   "domain": "TR",
+   "title": "Language barrier",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "You cannot understand the signs",
+   "approaches": [
+    {
+     "label": "Read the room",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Learn the phrase",
+     "minigames": [
+      "MG-04"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Curiosity",
+    "Calm"
+   ],
+   "safeOption": "Use a translator",
+   "lessonSeed": "Gestures and patience help",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-08",
+   "slug": "tr-roadside-breakdown-abroad",
+   "domain": "TR",
+   "title": "Roadside breakdown abroad",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "Trouble in a new country",
+   "approaches": [
+    {
+     "label": "Diagnose it",
+     "minigames": [
+      "MG-09"
+     ]
+    },
+    {
+     "label": "Call for help",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Mechanics",
+    "Calm"
+   ],
+   "safeOption": "Call the rental company",
+   "lessonSeed": "Know the emergency number",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-09",
+   "slug": "tr-local-festival-invite",
+   "domain": "TR",
+   "title": "Local festival invite",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You are invited to join",
+   "approaches": [
+    {
+     "label": "Join in",
+     "minigames": [
+      "MG-02"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Curiosity",
+    "Confidence"
+   ],
+   "safeOption": "Watch first",
+   "lessonSeed": "Say yes to small adventures",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-10",
+   "slug": "tr-culture-shock",
+   "domain": "TR",
+   "title": "Culture shock",
+   "core": false,
+   "tone": "social",
+   "trigger": "Everything feels different",
+   "approaches": [
+    {
+     "label": "Adapt",
+     "minigames": [
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy",
+    "Curiosity"
+   ],
+   "safeOption": "Take a quiet break",
+   "lessonSeed": "Differences teach",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-11",
+   "slug": "tr-hostel-mix-up",
+   "domain": "TR",
+   "title": "Hostel mix-up",
+   "core": false,
+   "tone": "everyday",
+   "trigger": "Your booking vanishes",
+   "approaches": [
+    {
+     "label": "Sort it out",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Calm"
+   ],
+   "safeOption": "Find another place",
+   "lessonSeed": "Screenshots are proof",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "TR-12",
+   "slug": "tr-mountain-summit-push",
+   "domain": "TR",
+   "title": "Mountain summit push",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A tough climb",
+   "approaches": [
+    {
+     "label": "Pace the climb",
+     "minigames": [
+      "MG-22",
+      "MG-17"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Gear"
+   ],
+   "safeOption": "Turn back safely",
+   "lessonSeed": "The summit is optional, return is not",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-01",
+   "slug": "mr-found-a-wallet",
+   "domain": "MR",
+   "title": "Found a wallet",
+   "core": true,
+   "tone": "moral",
+   "trigger": "Wallet on the pavement",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values (flags)"
+   ],
+   "safeOption": "Hand it to a shop or police",
+   "lessonSeed": "Integrity is a muscle",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-02",
+   "slug": "mr-witnessing-a-mistake",
+   "domain": "MR",
+   "title": "Witnessing a mistake",
+   "core": false,
+   "tone": "moral",
+   "trigger": "You see a colleague err",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Reputation"
+   ],
+   "safeOption": "Tell them privately",
+   "lessonSeed": "Kind honesty helps teams",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-03",
+   "slug": "mr-cheat-offered-on-an-exam",
+   "domain": "MR",
+   "title": "Cheat offered on an exam",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A classmate slides you answers",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Study"
+   ],
+   "safeOption": "Refuse and study",
+   "lessonSeed": "Honest results are yours",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-04",
+   "slug": "mr-friend-asks-you-to-lie",
+   "domain": "MR",
+   "title": "Friend asks you to lie",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A friend wants cover",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    },
+    {
+     "label": "Talk it through",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Relationships"
+   ],
+   "safeOption": "Offer another help",
+   "lessonSeed": "Support does not mean deceit",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-05",
+   "slug": "mr-volunteer-day",
+   "domain": "MR",
+   "title": "Volunteer day",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A community project",
+   "approaches": [
+    {
+     "label": "Tackle tasks",
+     "minigames": [
+      "MG-08"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Energy",
+    "Empathy"
+   ],
+   "safeOption": "Bring a friend",
+   "lessonSeed": "Time given returns in meaning",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-06",
+   "slug": "mr-charity-run",
+   "domain": "MR",
+   "title": "Charity run",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A fundraising race",
+   "approaches": [
+    {
+     "label": "Pace it",
+     "minigames": [
+      "MG-22"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Fitness",
+    "Empathy"
+   ],
+   "safeOption": "Walk the route",
+   "lessonSeed": "Showing up counts",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-07",
+   "slug": "mr-community-garden-plot",
+   "domain": "MR",
+   "title": "Community garden plot",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You help grow a garden",
+   "approaches": [
+    {
+     "label": "Tend it",
+     "minigames": [
+      "MG-03"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Empathy"
+   ],
+   "safeOption": "Water once a week",
+   "lessonSeed": "Slow work feeds everyone",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-08",
+   "slug": "mr-mentoring-youth",
+   "domain": "MR",
+   "title": "Mentoring youth",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "A teen wants guidance",
+   "approaches": [
+    {
+     "label": "Guide them",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Quiz them",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Skill"
+   ],
+   "safeOption": "Share a book",
+   "lessonSeed": "Guidance beats lectures",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-09",
+   "slug": "mr-whistleblowing-dilemma",
+   "domain": "MR",
+   "title": "Whistleblowing dilemma",
+   "core": false,
+   "tone": "moral",
+   "trigger": "You discover wrongdoing",
+   "approaches": [
+    {
+     "label": "Gather evidence",
+     "minigames": [
+      "MG-21"
+     ]
+    },
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Reputation"
+   ],
+   "safeOption": "Report to the right channel",
+   "lessonSeed": "Evidence, then action",
+   "gentleSwap": null,
+   "careNote": "Fictional institutions; supportive framing; no vigilante options"
+  },
+  {
+   "id": "MR-10",
+   "slug": "mr-fair-pay-stand",
+   "domain": "MR",
+   "title": "Fair pay stand",
+   "core": false,
+   "tone": "moral",
+   "trigger": "You push for fairness",
+   "approaches": [
+    {
+     "label": "Make your case",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Values"
+   ],
+   "safeOption": "Join others",
+   "lessonSeed": "Fairness works best together",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-11",
+   "slug": "mr-unfair-rule",
+   "domain": "MR",
+   "title": "Unfair rule",
+   "core": false,
+   "tone": "moral",
+   "trigger": "A rule seems unjust",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Confidence"
+   ],
+   "safeOption": "Ask why",
+   "lessonSeed": "Ask before you judge",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-12",
+   "slug": "mr-extra-change-returned",
+   "domain": "MR",
+   "title": "Extra change returned",
+   "core": false,
+   "tone": "moral",
+   "trigger": "You receive too much change",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values"
+   ],
+   "safeOption": "Return it",
+   "lessonSeed": "Small honesty adds up",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-13",
+   "slug": "mr-coaching-a-youth-team",
+   "domain": "MR",
+   "title": "Coaching a youth team",
+   "core": false,
+   "tone": "opportunity",
+   "trigger": "You coach kids",
+   "approaches": [
+    {
+     "label": "Keep it running",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Sports skill"
+   ],
+   "safeOption": "Keep it fun",
+   "lessonSeed": "Fun is the best coaching",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "MR-14",
+   "slug": "mr-stranger-shows-kindness",
+   "domain": "MR",
+   "title": "Stranger shows kindness",
+   "core": false,
+   "tone": "social",
+   "trigger": "A small gift or help",
+   "approaches": [
+    {
+     "label": "Pay it forward",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Empathy"
+   ],
+   "safeOption": "Say thank you",
+   "lessonSeed": "Kindness spreads",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-01",
+   "slug": "lg-coming-of-age",
+   "domain": "LG",
+   "title": "Coming of age",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You become an adult",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values"
+   ],
+   "safeOption": "Take a quiet moment",
+   "lessonSeed": "Adulthood is a series of choices",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-02",
+   "slug": "lg-first-apartment",
+   "domain": "LG",
+   "title": "First apartment",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "Your own place",
+   "approaches": [
+    {
+     "label": "Budget it",
+     "minigames": [
+      "MG-16"
+     ]
+    },
+    {
+     "label": "Furnish it",
+     "minigames": [
+      "MG-18"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Money",
+    "Discipline"
+   ],
+   "safeOption": "Keep it simple",
+   "lessonSeed": "Start small, grow stable",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-03",
+   "slug": "lg-first-paycheck",
+   "domain": "LG",
+   "title": "First paycheck",
+   "core": true,
+   "tone": "milestone",
+   "trigger": "Your first real pay",
+   "approaches": [
+    {
+     "label": "Split it",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Discipline",
+    "Money"
+   ],
+   "safeOption": "Save a slice",
+   "lessonSeed": "Pay yourself first",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-04",
+   "slug": "lg-tier-gate-celebration",
+   "domain": "LG",
+   "title": "Tier gate celebration",
+   "core": true,
+   "tone": "milestone",
+   "trigger": "You pass a tier gate",
+   "approaches": [
+    {
+     "label": "Choose a reward",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence"
+   ],
+   "safeOption": "Share the win with someone",
+   "lessonSeed": "Celebrate evidence",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-05",
+   "slug": "lg-graduation",
+   "domain": "LG",
+   "title": "Graduation",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You finish a programme",
+   "approaches": [
+    {
+     "label": "Give a speech",
+     "minigames": [
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Preparation"
+   ],
+   "safeOption": "Say thank you",
+   "lessonSeed": "Gratitude is memorable",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-06",
+   "slug": "lg-wedding-day",
+   "domain": "LG",
+   "title": "Wedding day",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "Your big day",
+   "approaches": [
+    {
+     "label": "Run the day",
+     "minigames": [
+      "MG-24"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Planning",
+    "Relationships"
+   ],
+   "safeOption": "Keep it small",
+   "lessonSeed": "The day is for the people",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-07",
+   "slug": "lg-midlife-review",
+   "domain": "LG",
+   "title": "Midlife review",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You reflect on your path",
+   "approaches": [
+    {
+     "label": "Reflect",
+     "minigames": [
+      "MG-26"
+     ]
+    },
+    {
+     "label": "Rebalance",
+     "minigames": [
+      "MG-16"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Happiness",
+    "Relationships"
+   ],
+   "safeOption": "Take a week to plan",
+   "lessonSeed": "Change is possible at any age",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-08",
+   "slug": "lg-career-pivot-crisis",
+   "domain": "LG",
+   "title": "Career pivot crisis",
+   "core": false,
+   "tone": "crisis",
+   "trigger": "You question your path",
+   "approaches": [
+    {
+     "label": "Decide",
+     "minigames": [
+      "MG-12"
+     ]
+    },
+    {
+     "label": "Explain it",
+     "minigames": [
+      "MG-05"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Money"
+   ],
+   "safeOption": "Talk to a mentor",
+   "lessonSeed": "Pivots are strength",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-09",
+   "slug": "lg-retirement-speech",
+   "domain": "LG",
+   "title": "Retirement speech",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You step back",
+   "approaches": [
+    {
+     "label": "Speak",
+     "minigames": [
+      "MG-10",
+      "MG-13"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence",
+    "Relationships"
+   ],
+   "safeOption": "Keep it brief",
+   "lessonSeed": "Say thanks and look ahead",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-10",
+   "slug": "lg-mentoring-a-successor",
+   "domain": "LG",
+   "title": "Mentoring a successor",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You train your replacement",
+   "approaches": [
+    {
+     "label": "Guide",
+     "minigames": [
+      "MG-13"
+     ]
+    },
+    {
+     "label": "Quiz",
+     "minigames": [
+      "MG-14"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Patience",
+    "Skill"
+   ],
+   "safeOption": "Share notes",
+   "lessonSeed": "Legacy is what others carry on",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-11",
+   "slug": "lg-handing-over-the-legacy",
+   "domain": "LG",
+   "title": "Handing over the legacy",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You decide what to pass on",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Values",
+    "Money"
+   ],
+   "safeOption": "Include time as well as money",
+   "lessonSeed": "Give what you wish you had",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-12",
+   "slug": "lg-generation-switch",
+   "domain": "LG",
+   "title": "Generation switch",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "A new character begins",
+   "approaches": [
+    {
+     "label": "Choose",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Legacy"
+   ],
+   "safeOption": "Review the Proof Wall",
+   "lessonSeed": "Start where the last one grew",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-13",
+   "slug": "lg-reunion-then-vs-now",
+   "domain": "LG",
+   "title": "Reunion: Then vs Now",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You review your journey",
+   "approaches": [
+    {
+     "label": "Reflect",
+     "minigames": [
+      "MG-12"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Proof Wall"
+   ],
+   "safeOption": "Share a story",
+   "lessonSeed": "Look how far you have come",
+   "gentleSwap": null,
+   "careNote": null
+  },
+  {
+   "id": "LG-14",
+   "slug": "lg-hall-of-fame-ceremony",
+   "domain": "LG",
+   "title": "Hall-of-fame ceremony",
+   "core": false,
+   "tone": "milestone",
+   "trigger": "You are honoured",
+   "approaches": [
+    {
+     "label": "Speak",
+     "minigames": [
+      "MG-10"
+     ]
+    }
+   ],
+   "readinessInputs": [
+    "Confidence"
+   ],
+   "safeOption": "Share credit",
+   "lessonSeed": "Honour the people who helped",
+   "gentleSwap": null,
+   "careNote": null
+  }
+ ]
+}

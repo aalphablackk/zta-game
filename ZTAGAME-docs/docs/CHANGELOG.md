@@ -1,0 +1,82 @@
+# Changelog
+
+## 2026-12-09 — Canonical visual refresh and wealth progression
+- Replaced the previous seven-screen and interim expanded visual PDFs as active references with `ZTA Game Experience - Current Visual Direction.pdf`; the new PDF contains only the current illustrated gameplay and management direction.
+- Consolidated visual examples around rap battle, first work shift, relationship moment, racing opportunity, life hub, boxing, wardrobe, male/female character creation, money/career management and simulated investing.
+- Standardised moderate visual density: scene and character first, objective and primary controls next, only relevant meters, secondary details progressively disclosed.
+- Added explicit Male/Female avatar-base parity; optional pronouns remain separate and appearance never changes gameplay eligibility or stats.
+- Expanded the economy specification to support long-term wealth beyond $1,000, distinguish cash/savings/assets/liabilities/net worth, and support multiple income and asset-building paths.
+- Added high-value economy testing requirements, including balances and net worth above $1,000,000, integer arithmetic, reconciliation and investment losses.
+- Updated GAME_DESIGN, VISUALS, MINIGAMES, CHARACTER_CUSTOMIZATION, ECONOMY_SPEC, CONTENT_CATALOG, WORLD_SYSTEMS, PERSISTENCE_SPEC, ARCHITECTURE, TESTING_STRATEGY, GLOSSARY, ROADMAP, DECISIONS, README, AGENTS, HANDOFF and this CHANGELOG.
+- No application code, cloud resources, accounts, secrets or deployments were created. Phase 1 remains NOT STARTED.
+
+
+## 2026-12-09 — Documentation expansion and final design consolidation
+- Added `EVENTS.md` and `src/content/event_catalog.json` with 344 event concepts across 17 life domains, all mapped to one of 12 reusable mini-game types.
+- Added `SIMULATION_SPEC.md`, `HEALTH_SYSTEM.md`, `ECONOMY_SPEC.md`, `WORLD_SYSTEMS.md`, `PERSISTENCE_SPEC.md`, `TESTING_STRATEGY.md`, `INFRASTRUCTURE.md`, `KEEP_ALIVE.md` and `ENVIRONMENT_SETUP.md`.
+- Updated game design to use a 24-hour day including sleep, player-controlled day transitions and bounded offline world catch-up.
+- Standardised currency as USD stored in integer cents.
+- Expanded UX, accessibility, NPC/world, life balance and event design requirements.
+- Consolidated zero-cost provider decisions and three-daily Cloudflare heartbeat documentation.
+- Created the canonical visual PDF; earlier mockups were superseded rather than appended.
+- Phase 1 remains NOT STARTED; no application code or cloud resources were created.
+
+## 2026-12-09, Phase 0 (v5)
+- Owner confirmed strict $0/month infrastructure budget and no payment card.
+- Selected Firebase Hosting Spark (static Next.js export), Supabase Free (PostgreSQL/Auth/cloud saves) and GitHub Free.
+- Added `docs/DEPLOYMENT.md` with setup, limits, no-billing guardrails, static-export restrictions, backup and trusted-transaction requirements.
+- Updated ARCHITECTURE, ROADMAP, DECISIONS, README, AGENTS and HANDOFF. Rejected Vercel Hobby for commercial-use restrictions; selected Firebase Hosting Spark rather than Firebase App Hosting, which requires Blaze billing.
+- No application code written; Phase 1 remains NOT STARTED.
+
+## 2026-12-09, Phase 0 (v4)
+- Historical v1 entry: introduced 12 initial mini-game types; superseded by the Session 9 26-type library. Added VISUALS (art direction, tokens, 20-screen inventory), GLOSSARY.
+- Added Freedom and agency, Engagement toolkit, and Readiness sections to GAME_DESIGN; soft gates, shortcuts, free roam, and scenes-on-path to PATH_SYSTEM.
+- Roadmap: new Phase 8 (Scenes & mini-games), early proof in Phase 4, renumbered to 14 phases. Decisions D-016 to D-020.
+- Mockup canvas extended to 7 screens (scene intro, street escape, cooking rush, result).
+
+## 2026-12-09, Phase 0 (v3)
+- Added CONTENT_CATALOG: 11 mechanic archetypes, 40+ careers, 11 hustle families, life lanes, content-pack format, definition-of-done checklists, ideas parking lot.
+- Made the engine archetype-based; Musician, racing, fighting are examples. Added explore mode.
+- Updated ARCHITECTURE, ROADMAP, CAREERS, LIFE_SYSTEMS, DECISIONS (D-014, D-015), HANDOFF, README, AGENTS.
+
+## 2026-12-09, Phase 0 (v2)
+- Renamed project to ZTA (Zero to Alpha).
+- Added docs: PATH_SYSTEM, CAREERS (Musician in depth, career-change rules), LIFE_SYSTEMS (relationships, racing, fighting, hustles, health, money).
+- Rewrote GAME_DESIGN (confidence system, tiers, hours-based time), ARCHITECTURE, ROADMAP (13 phases), DECISIONS (D-007 to D-013), HANDOFF, README.
+
+## 2026-12-09, Phase 0 (v1)
+- Added HANDOFF.md, AGENTS.md, CLAUDE.md, README.md and initial docs.
+
+
+## 2026-12-09 — Gameplay UX and character experience expansion
+
+- Added `CHARACTER_CUSTOMIZATION.md` covering avatar creation, wardrobe, saved looks, cosmetic fairness, inventory and responsive presentation.
+- Expanded `VISUALS.md` into a game-first responsive design system with life hub, event intro, active gameplay, result and wardrobe screen families.
+- Expanded `MINIGAMES.md` with contextual examples for rap battles, open-mic performances, boxing, work shifts, relationships, racing and other life moments.
+- Clarified that event context selects the interaction and not every event requires a mini-game.
+- Added event-to-gameplay experience standards, visual examples and quality gates.
+- Updated game purpose, life systems, content packs, roadmap acceptance gates and decisions D-033 to D-036.
+- Updated the expanded screen PDF with new gameplay concept boards. No application code or cloud resources were created.
+
+
+## 2026-12-09 — Character choice, investing and visual refinement
+
+- Added explicit Male/Female avatar-base selection with parity and independent optional pronouns.
+- Expanded the economy specification with optional simulated investing, fictional investment products, portfolio accounting, risk disclosures, learning and deterministic market settlement.
+- Added money hub and investing screens to the screen inventory and roadmap.
+- Defined moderate visual density and required illustrated, scene-specific gameplay screens with focused HUDs.
+- Updated persistence, content, game design, roadmap, handoff and decisions.
+- Updated visual PDF with a character/wardrobe/money/investing concept board.
+- Documentation only; Phase 1 remains NOT STARTED.
+
+
+## 2026-12-09 — Claude content reconciliation and expanded event library
+- Reviewed the newly supplied Claude archive and its nested repository, 344-entry event source, 26-type mini-game library, generated statistics, and authoring/validation scripts.
+- Preserved the existing 344 engine-oriented event patterns across 17 domains and added a separate 344-entry authored catalogue across 21 domains; 64 supplemental entries are flagged as proposed core content.
+- Added `docs/EVENT_CATALOG_EXPANSION.md`, `docs/data/expanded-event-catalog.json` and reproducible source/generator files under `docs/data/tools/`.
+- Expanded the documented mini-game registry from 12 to 26 types across seven shared families, with accessible alternatives and staged implementation guidance.
+- Added the formal Purpose Charter, Purpose Test, event completeness rules, event director pacing and care-scene safeguards.
+- Updated README, HANDOFF, AGENTS, GAME_DESIGN, EVENTS, CONTENT_CATALOG, ARCHITECTURE, MINIGAMES, ROADMAP, TESTING_STRATEGY, GLOSSARY and DECISIONS.
+- Kept the canonical four-page visual PDF; excluded the older PDF and mockup references in the Claude archive.
+- Validation: supplemental generator completed with 344 entries, 64 core flags, 26 types represented, 11 Gentle swaps and 16 care notes. The 688 records remain two separate catalogues pending semantic deduplication and normalization.
+- Documentation only. No app code or cloud resources created; Phase 1 remains NOT STARTED.

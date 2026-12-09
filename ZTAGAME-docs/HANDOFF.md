@@ -1,0 +1,287 @@
+# HANDOFF: ZTA (Zero to Alpha)
+
+> **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
+> Last updated: 2026-12-09 by ChatGPT (Claude content reconciliation: 26 mini-games, 21-domain supplemental event set)
+
+## 0. Instructions for the next contributor
+
+1. Read this file completely.
+2. Read `docs/GAME_DESIGN.md`, `docs/SIMULATION_SPEC.md`, `docs/PATH_SYSTEM.md`, `docs/CAREERS.md`, `docs/LIFE_SYSTEMS.md`, `docs/HEALTH_SYSTEM.md`, `docs/ECONOMY_SPEC.md`, `docs/EVENTS.md`, `docs/EVENT_CATALOG_EXPANSION.md`, `docs/MINIGAMES.md`, `docs/CONTENT_CATALOG.md`, `docs/WORLD_SYSTEMS.md`, `docs/VISUALS.md`, `docs/ARCHITECTURE.md`, `docs/PERSISTENCE_SPEC.md`, `docs/TESTING_STRATEGY.md`, `docs/INFRASTRUCTURE.md`, `docs/DEPLOYMENT.md`, `docs/KEEP_ALIVE.md`, `docs/ENVIRONMENT_SETUP.md`, `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ROADMAP.md`, `docs/DECISIONS.md` and `docs/GLOSSARY.md`.
+3. Treat the latest accepted decision log entries as authoritative. Preserve old decisions as history; do not silently delete or reverse them.
+4. Phase 1 is **NOT STARTED**. Do not scaffold or write application code until the owner explicitly asks to begin.
+5. Update this handoff, `docs/CHANGELOG.md` and decision log before ending a session.
+
+## 1. Project purpose
+
+**ZTA (Zero to Alpha)** is a browser-based, deep, interconnected life-simulation game. The player begins at Zero and follows a flexible Path Line toward Alpha: a version of themselves that is capable, fulfilled and growing in ways they choose. Alpha does not mean dominating others, being wealthy at all costs or reaching the top of one career.
+
+The game's defining quality is **user experience and versatility**. It should let players live many meaningful versions of a life: career-focused, family-focused, creative, entrepreneurial, academic, community-oriented, health-conscious, exploratory or balanced. Careers are important but are not the entire game. The Path Line guides without forcing a single definition of success.
+
+### Design pillars
+
+1. **Player agency:** meaningful choices, visible trade-offs and no hidden irreversible decisions.
+2. **Life-wide progression:** career, health, sleep, relationships, family, housing, money, learning, community, leisure and legacy interact.
+3. **Versatility:** many careers and life paths use shared mechanics; players can pivot or explore without penalty.
+4. **Deep but understandable simulation:** systems have consequences, but the interface explains what happened and why.
+5. **Failure teaches:** setbacks give insight and a practical next step; no dead ends.
+6. **Confidence is the real reward:** progress is grounded in actual effort, not hollow praise.
+7. **Readiness helps; skill still matters:** preparation changes challenge parameters but does not secretly decide outcomes.
+8. **Ethical engagement:** no pay-to-win, loot boxes, fake scarcity, coercive retention or punitive streaks.
+9. **Accessible by default:** mobile-first, responsive, inclusive controls, reduced motion and clear safe options.
+10. **A living world:** NPCs and locations have persistent, deterministic/event-driven state without taking control of the player's calendar.
+
+## 2. Approved stack and architecture
+
+| Layer | Decision |
+|---|---|
+| Frontend | Next.js App Router + TypeScript |
+| Styling | Tailwind CSS |
+| UI state | Zustand; UI-facing only |
+| Motion | Framer Motion, respecting reduced-motion settings |
+| Game engine | Pure TypeScript in `src/engine/`, independent of React/browser/network APIs |
+| Testing | Vitest; Playwright later for end-to-end |
+| Database/Auth/cloud saves | Supabase Free, introduced in persistence phase |
+| Frontend hosting | Firebase Hosting Spark, static export to `out/` |
+| Independent heartbeat | Cloudflare Workers Free, one Cron Trigger, three daily attempts |
+| Source control/CI | GitHub Free |
+| Rendering | DOM/CSS/SVG/Canvas initially; Phaser only if proven necessary |
+
+## 3. Non-negotiable simulation decisions
+
+- Each personal in-game day is exactly **24 hours / 1,440 minutes**.
+- Sleep is inside the 24-hour day, not additional.
+- Activities explicitly consume minutes; overbooking is rejected.
+- The player advances their personal calendar only through a validated end-of-day action.
+- Real-world time, browser timers, hosting requests and infrastructure heartbeats never advance the player's personal day or age.
+- Offline catch-up is bounded to low-impact world facts only; no automatic missed shifts, sleep debt, rent penalties, relationship breakups or major irreversible decisions.
+- Health is multidimensional: physical health, mental wellbeing, energy, fatigue, sleep duration/quality, sleep debt, stress, burnout, illness and injury are separate.
+- Sleep debt accumulates over repeated short nights and recovers gradually. Critical exhaustion can block demanding actions and forced rest must persist across reloads.
+- Canonical currency is **USD ($)**, displayed with two decimals and stored internally as integer cents.
+- The world model is hybrid: player-controlled personal calendar plus persistent deterministic/event-driven NPC and world state.
+- Event system: 344 primary engine-oriented patterns across 17 domains plus 344 supplemental authored entries across 21 domains (688 planning candidates total). The supplemental set flags 64 core candidates and covers 26 mini-game types across seven families. Semantic deduplication and runtime normalization remain Phase 2 content-integration work.
+
+## 4. Zero-cost infrastructure decisions
+
+Strict $0/month. No payment card, billing account, automatic paid upgrade, pay-as-you-go infrastructure or paid domain.
+
+| Service | Approved use | Important limitation |
+|---|---|---|
+| Firebase Hosting Spark | Static frontend and `*.web.app` link | 10 GB stored hosting content and 10 GB/month transfer published quota; quota exhaustion may disable hosting until reset |
+| Supabase Free | PostgreSQL, Auth, RLS and cloud saves | 500 MB DB, 1 GB file storage, 5 GB egress, 5 GB cached egress, 50,000 MAU; inactivity pause after insufficient activity; no automatic backups |
+| Cloudflare Workers Free | Independent heartbeat | 100,000 requests/day, 10 ms CPU per invocation, 5 Cron Triggers/account |
+| GitHub Free | Source, docs and lightweight CI | Stay within current included Actions quota |
+
+One Worker, one Cron Trigger:
+
+```text
+5 0,8,16 * * *
+```
+
+UTC: 00:05, 08:05, 16:05. Nigeria WAT: 01:05, 09:05, 17:05. It calls a restricted heartbeat RPC and updates an infrastructure-only health record. It does not alter player or world simulation state. This is a mitigation, not a guarantee; if Supabase is already paused, manual dashboard restoration is required. See `docs/INFRASTRUCTURE.md`, `docs/KEEP_ALIVE.md` and `docs/DEPLOYMENT.md`.
+
+## 4A. Latest owner direction: immersive gameplay and custom characters
+
+The owner confirmed that ZTA must feel like a living, playable life simulation, not a dashboard of cards. A persistent avatar must be customisable (appearance, hair, clothing, accessories and saved outfits) and appear consistently across home, work, performances, relationships and events.
+
+Events should emerge from the player's current life and context. Examples include open-mic singing, rap battles, boxing-gym challenges, work shifts, relationship conversations, racing opportunities, auditions, cooking rushes, repairs and family decisions. Each event should use the most fitting interaction: a reusable mini-game, dialogue, exploration, planning or a direct choice. Do not force a mini-game onto every event. The 12 approved mini-game types remain shared mechanics, configured and presented differently for each context.
+
+The active scene/gameplay screen should take over the main viewport, show the relevant characters and environment, provide a clear objective and responsive controls, and then return the player to their life with explainable consequences. The home hub should orient the player without becoming an overcrowded admin dashboard. Responsive behaviour is required from narrow phones through desktop. See `docs/VISUALS.md`, `docs/MINIGAMES.md` and `docs/CHARACTER_CUSTOMIZATION.md`.
+
+The canonical four-page visual PDF includes gameplay concept boards for the daily hub/open mic/boxing/wardrobe; rap battle/work shift/relationship/racing; and Male/Female character creation/wardrobe/money hub/investing. These are visual direction only, not implemented screens. Example balances, prices and portfolio returns are placeholder artwork.
+
+## 4A. Latest owner direction: character choice, wealth-building and moderate screen density
+
+The player must be able to choose a **Male or Female avatar base** during character creation. Both paths must have equivalent customisation depth, wardrobe support and access to every career/event; avatar base is not a class or stat modifier. Optional pronouns are independent. The player may revisit the avatar-base choice in the character editor without losing progress.
+
+The economy must support earning money through jobs, gigs, creative work, contracts, business and asset ownership, plus optional **simulated investing**. The player can save, build a portfolio, choose fictional investment products, learn about risk and review performance. Returns are variable and never guaranteed; there is no real-money trading integration. Investing is one optional path, not a required route to Alpha. The money hub separates cash, savings, bills/debt, business cash and invested value.
+
+The visual standard is **moderate density with actual gameplay illustration**: character and environment artwork, a clear objective, a small relevant HUD and visible controls. Do not turn scene screens into text-only cards or overload them with every statistic. Responsive layouts must work on phones, tablets and desktop. The canonical PDF adds a four-screen visual board for Male/Female character creation, wardrobe, money/career and investing. All figures in the artwork are placeholders, not economy balance decisions.
+
+See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`, `docs/DECISIONS.md` and the expanded PDF.
+
+## 5. Current status
+
+**Current phase:** Phase 0 — documentation and design consolidation.  
+**Phase 1:** NOT STARTED.  
+**Application code:** none.  
+**Cloud projects/resources:** none.  
+**Deployment:** none.
+
+### Phase tracker
+
+| # | Phase | Status |
+|---|---|---|
+| 0 | Foundation, game design and documentation | 🟦 Expanded package prepared; owner review/acceptance pending |
+| 1 | Project scaffold and tooling | ⬜ NOT STARTED |
+| 2 | Core pure TypeScript simulation engine | ⬜ NOT STARTED |
+| 3 | Path Line system | ⬜ NOT STARTED |
+| 4 | Musician vertical slice and first scenes | ⬜ NOT STARTED |
+| 5 | Musician full career and career pivot | ⬜ NOT STARTED |
+| 6 | Life systems, relationships, health and housing | ⬜ NOT STARTED |
+| 7 | Hustle framework and side challenges | ⬜ NOT STARTED |
+| 8 | Scenes and mini-game library | ⬜ NOT STARTED |
+| 9 | Events, decisions, coaching and UX polish | ⬜ NOT STARTED |
+| 10 | Persistence, Auth, cloud saves and generations | ⬜ NOT STARTED |
+| 11 | Career and hustle expansion | ⬜ NOT STARTED |
+| 12 | Social features | ⬜ NOT STARTED |
+| 13 | Balance, PWA, accessibility, analytics and launch | ⬜ NOT STARTED |
+
+The roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
+
+## 6. Documentation deliverables in this package
+
+- `docs/GAME_DESIGN.md` — purpose, pillars, loops, freedom and player experience.
+- `docs/PATH_SYSTEM.md` — Path Line progression and player agency.
+- `docs/CAREERS.md` and `docs/CONTENT_CATALOG.md` — career packs and mechanic archetypes.
+- `docs/LIFE_SYSTEMS.md` — relationships, family, hustles and life lanes.
+- `docs/SIMULATION_SPEC.md` — 24-hour day, activity contract, day transition and hybrid simulation.
+- `docs/HEALTH_SYSTEM.md` — sleep, fatigue, sleep debt, stress, burnout and health.
+- `docs/ECONOMY_SPEC.md` — USD integer-cent economy and ledger.
+- `docs/WORLD_SYSTEMS.md` — NPCs, city, schedules, businesses and offline world updates.
+- `docs/EVENTS.md`, `docs/EVENT_CATALOG_EXPANSION.md`, both JSON catalogues and `docs/data/tools/` — 688 planning records across two sources, with 64 supplemental core candidates.
+- `docs/MINIGAMES.md` — 26 mini-game types across seven reusable families, readiness, accessibility and scene rules.
+- `docs/VISUALS.md` and `ZTA Game Experience - Current Visual Direction.pdf` — canonical visual direction (four pages; earlier mockups are superseded).
+- `docs/ARCHITECTURE.md` — engine/UI/persistence boundaries.
+- `docs/PERSISTENCE_SPEC.md` — local/cloud saves, RLS, sync, migrations and recovery.
+- `docs/TESTING_STRATEGY.md` — test layers, invariants and UX gates.
+- `docs/INFRASTRUCTURE.md`, `docs/DEPLOYMENT.md`, `docs/KEEP_ALIVE.md`, `docs/ENVIRONMENT_SETUP.md` — zero-cost operations and deployment.
+- `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/GLOSSARY.md`, `docs/CHANGELOG.md` — planning and history.
+
+## 7. Next actions
+
+1. Owner reviews the 688-record planning inventory (two separate 344-record catalogues), the 26-type mini-game library, and the canonical four-page visual PDF before Phase 1.
+2. Resolve the remaining owner questions in Section 8 or explicitly accept the documented defaults.
+3. Run the documentation/content validation checklist in Section 9; correct any contradictions discovered.
+4. Confirm the zero-cost signup constraints against the owner's actual Firebase, Supabase and Cloudflare account onboarding screens before creating any resources.
+5. Only after owner approval, begin Phase 1 scaffold in a new Git branch, preserving all docs and the `src/content/event_catalog.json` catalogue.
+6. Keep the engine independently testable without cloud credentials; do not delay the first local prototype for the heartbeat service.
+
+## 8. Remaining owner decisions
+
+| Topic | Current default / status |
+|---|---|
+| Branding | ZTA: Zero to Alpha; logo and final identity can be refined later |
+| Setting | Fictional city; neighbourhood and cultural flavour still open |
+| Character creation | Male/Female avatar base, appearance, optional pronouns; no stat advantages based on avatar choice |
+| Monetisation | Free at launch; no pay-to-win or manipulative monetisation. Any later commercial model needs separate approval |
+| Content rating | Standard, stylised and non-graphic; Gentle mode swaps violence/distress-heavy scenes for safer equivalents |
+| First career | Musician remains the reference vertical slice; not the only career |
+| Next careers | Entrepreneur is a provisional next pack; owner may reorder |
+| USD with fictional setting | Accepted; regional display/localisation can be considered later |
+| Aging pace | Not final; tune after playtesting, do not hard-code 12 days/year |
+| Supabase signup | Must verify no card/billing activation is requested in owner's account; stop if required |
+
+## 9. Documentation QA checklist
+
+- [x] 24-hour day and sleep inclusion specified.
+- [x] Personal game time separated from real-world infrastructure time.
+- [x] Bounded offline world catch-up defined.
+- [x] Health dimensions and gradual sleep-debt recovery specified.
+- [x] USD and integer-cent accounting specified.
+- [x] Primary event catalogue created with 344 unique IDs and 12 valid initial mappings; supplemental 344-entry catalogue covers all 26 types.
+- [x] Event safe options, outcome tiers, triggers, cooldowns and follow-up hooks defined.
+- [x] Canonical visual PDF replaced earlier mockups; superseded PDF screens are excluded from the active handoff.
+- [x] Male/Female avatar selection and parity documented.
+- [x] Optional simulated investing, risk disclosures and portfolio accounting documented.
+- [x] Moderate visual density and illustrated gameplay-screen requirements documented.
+- [x] Earlier PDF mockups removed from the active handoff; one canonical four-page visual PDF remains.
+- [x] Long-term financial progression beyond $1,000 and a separate net-worth model documented.
+- [x] Male/Female avatar parity and responsive gameplay requirements documented.
+- [x] Strict zero-cost architecture and free-tier limitations documented.
+- [x] Three daily heartbeat executions and manual restore limitation documented.
+- [ ] Owner has reviewed and accepted the final documentation package.
+- [ ] Actual provider signup without card/billing activation verified.
+
+## 10. Known risks and blockers
+
+- Supabase Free may pause after insufficient activity; heartbeat does not guarantee prevention.
+- Supabase Free has no automatic database backups; manual exports and restore drills are required.
+- Firebase Hosting Spark has monthly storage/transfer limits and may disable hosting at quota exhaustion.
+- Static Next.js export excludes request-time server features; features must be designed for client + Supabase RLS/RPC.
+- The event catalogue is broad but still needs narrative playtesting, cultural review and balance tuning.
+- No implementation has validated actual engine complexity or performance yet.
+
+## 11. Session log
+
+### Session 1: 2026-12-09, Claude
+- Brainstormed concept and stack. Created foundation docs under the working title "From Zero".
+- No code written.
+
+### Session 2: 2026-12-09, Claude
+- Owner requested Path Line progression, rich career simulation (Musician first), career changes, side challenges, relationships and confidence/motivation focus; project renamed ZTA.
+- Added PATH_SYSTEM, CAREERS and LIFE_SYSTEMS; rewrote GAME_DESIGN, ROADMAP, ARCHITECTURE and DECISIONS.
+- Street Vendor became a shared Zero Job; Musician became the reference career.
+- No code written.
+
+### Session 3: 2026-12-09, Claude
+- Owner clarified that Musician, racing and fighting were examples, not the limits of the game.
+- Added CONTENT_CATALOG with 11 mechanic archetypes, 40+ careers, 11 hustle families, life lanes and content-pack rules.
+- Added explore mode for players who do not yet know their desired career.
+- No code written.
+
+### Session 4: 2026-12-09, Claude
+- Owner requested a less restrictive game, event-triggered scenes, readiness-based mini-games and stronger visual direction.
+- Historical Session 1 record: introduced the initial 12 mini-game types; the current library is expanded to 26 types in seven families (see Session 9 and `docs/MINIGAMES.md`).
+- Added soft gates, shortcuts, retroactive credit, Guided / Free Roam / Challenge modes and a dedicated mini-game roadmap phase.
+- Expanded the original mockup set to seven screens.
+- No code written.
+
+### Session 5: 2026-12-09, ChatGPT
+- Owner confirmed strict $0/month infrastructure and no payment card.
+- Selected Firebase Hosting Spark for static Next.js export, Supabase Free for PostgreSQL/Auth/cloud saves and GitHub Free.
+- Added deployment guidance, static-export constraints, free-tier limitations, local-first fallback and trusted database-operation requirements.
+- No code written. Phase 1 remained NOT STARTED.
+
+### Session 6: 2026-12-09, ChatGPT
+- Inspected the uploaded ZTA package and the earlier zero-cost documentation revision.
+- Identified contradictions: 16-hour usable day, generic coins, loose offline-time behaviour and incomplete event coverage.
+- Historical Session 4 record: added 344 primary event patterns across 17 domains, then mapped to MG-01..MG-12. Session 9 adds a separate 344-entry authored set and expands the shared registry to 26 types.
+- Added `EVENTS.md`, `SIMULATION_SPEC.md`, `HEALTH_SYSTEM.md`, `ECONOMY_SPEC.md`, `WORLD_SYSTEMS.md`, `PERSISTENCE_SPEC.md`, `TESTING_STRATEGY.md`, `INFRASTRUCTURE.md`, `KEEP_ALIVE.md` and `ENVIRONMENT_SETUP.md`.
+- Updated game design, life systems, careers, mini-games, visuals, architecture, roadmap, decisions, README and agent instructions.
+- Produced a 32-page interim PDF by appending event-scene concepts to the original mockups; this was later superseded by the current visual direction PDF.
+- No application code, cloud resources, accounts, secrets or deployments were created. Phase 1 remains NOT STARTED.
+- Next: owner review and final content/UX sign-off before Phase 1.
+
+
+
+### Session 7: 2026-12-09, ChatGPT
+- Owner clarified Male/Female avatar selection, broader money-making and investing gameplay, and a moderate visual density standard.
+- Updated character customisation, economy, visual system, content catalogue, persistence, game design, roadmap, decision log and handoff.
+- Added character creation, wardrobe, money/career and investing visual concepts; sample financial values are illustrative.
+- No application code or cloud infrastructure created. Phase 1 remains NOT STARTED.
+
+
+### Session 8: 2026-12-09, ChatGPT — visual consolidation and wealth progression
+- Owner clarified that long-term gameplay should support substantial wealth, not remain around a starting balance below $1,000.
+- Added D-040: no artificial sub-$1,000 ceiling; distinguish cash, savings, assets, liabilities and net worth; support multiple income/wealth paths and optional simulated investing.
+- Owner requested that the new visual direction replace the previous mockups rather than be appended to them.
+- Added D-041 and designated `ZTA Game Experience - Current Visual Direction.pdf` as the sole canonical visual handoff.
+- Rebuilt the visual package to contain only the current illustrated gameplay direction: life hub, rap battle, work shift, relationship scene, racing, boxing, wardrobe, Male/Female character creation, money/career hub and investing portfolio.
+- Updated economy, visual, character, mini-game, content, world, persistence, architecture, roadmap, glossary, decision, README, agent and handoff documentation.
+- No application code or infrastructure was implemented. Phase 1 remains NOT STARTED.
+
+
+## Current visual authority
+
+`ZTA Game Experience - Current Visual Direction.pdf` is the only active visual handoff. Earlier seven-screen and interim expanded PDFs are superseded; do not use them as current implementation references. The current 4-page PDF is intentionally concise and shows the approved illustrated, moderate-density experience. See `docs/VISUALS.md` for responsive and interaction rules.
+
+
+### Session 9: 2026-12-09, ChatGPT — Claude content reconciliation
+- Reviewed the newly supplied Claude ZIP, including its nested repo, authored event source, generated event data, mini-game library, Purpose Charter, event pacing/care rules, and build scripts.
+- Preserved the existing 344 engine-oriented event patterns and added Claude's separate 344 authored entries across 21 domains, with 64 proposed core entries.
+- Added the supplemental machine-readable catalogue and reproducible Python generator under `docs/data/`; generator validation reports 344 entries, 64 core, 26 mini-game types, 11 Gentle swaps and 16 care notes.
+- Expanded `MINIGAMES.md` from 12 to 26 documented types across seven reusable families; added family-based implementation and accessibility coverage.
+- Added the formal Purpose Charter, event completeness/purpose tests, Event Director pacing rules, Care Protocol references and semantic-deduplication gate.
+- Updated README, AGENTS, GAME_DESIGN, EVENTS, CONTENT_CATALOG, ARCHITECTURE, TESTING_STRATEGY, ROADMAP, GLOSSARY, DECISIONS, CHANGELOG and HANDOFF.
+- Did not import Claude's older 28-screen PDF or its older visual system. The current four-page `ZTA Game Experience - Current Visual Direction.pdf` remains the sole canonical visual handoff.
+- No application code, cloud resources, accounts, secrets or deployments were created. Phase 1 remains NOT STARTED.
+
+
+## Current event and mini-game inventory (Session 9)
+
+- Primary engine-oriented event patterns: 344 in `src/content/event_catalog.json` across 17 domains; current records reference MG-01..MG-12.
+- Supplemental authored event entries: 344 in `docs/data/expanded-event-catalog.json` across 21 domains; 64 marked `core`; all 26 mini-game types are represented.
+- Combined planning inventory: 688 records across two separate catalogues. They have different IDs and schemas; semantic overlap is possible and must be reviewed before runtime integration.
+- Mini-game registry: 26 types across seven reusable families. Build family engines incrementally; 26 types do not mean 26 bespoke codebases.
+- Rebuild supplemental documentation/data by running `python3 build_events_doc.py` from `docs/data/tools/`.
+- The current four-page `ZTA Game Experience - Current Visual Direction.pdf` remains the only visual authority. Claude's uploaded 28-screen PDF is historical and excluded from the final archive.
