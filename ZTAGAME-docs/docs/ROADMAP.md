@@ -244,3 +244,19 @@ Implementation acceptance in the relevant later phases must include economy test
 - [ ] Normalize the 21 supplemental domain codes into the canonical runtime domain taxonomy.
 - [ ] Build shared mini-game family engines; do not implement 26 unrelated bespoke systems.
 - [ ] Select a small launch subset for the first playable vertical slice; the full inventory is not a launch requirement.
+
+
+### Phase 1 progress — 2026-12-10
+- [x] Create Next.js + TypeScript + Tailwind app in repo root (initial scaffold)
+- [x] Install dependencies in manifest: Zustand, Framer Motion, Vitest, Prettier (actual npm installation and lockfile generation pending locally)
+- [x] Create initial app and tests folder structure
+- [x] npm scripts for dev, build, test, typecheck, lint and format
+- [x] TypeScript strict mode
+- [x] GitHub Actions CI workflow
+- [x] Placeholder home page "ZTA: Zero to Alpha"
+- [x] Configure Next.js static export and Firebase Hosting target directory `out/`
+- [ ] Run local npm install, generate package-lock.json, and verify clean reproducible install
+- [ ] Run lint, typecheck, tests and production build locally; verify `out/`
+- [ ] Initialize Firebase CLI, deploy preview and verify URL/deep links within Spark/no-billing constraint
+
+**Phase 1 status:** IN PROGRESS. Do not mark complete until local checks, CI and Firebase preview proof are verified and owner accepts the result.
