@@ -285,3 +285,13 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - Mini-game registry: 26 types across seven reusable families. Build family engines incrementally; 26 types do not mean 26 bespoke codebases.
 - Rebuild supplemental documentation/data by running `python3 build_events_doc.py` from `docs/data/tools/`.
 - The current four-page `ZTA Game Experience - Current Visual Direction.pdf` remains the only visual authority. Claude's uploaded 28-screen PDF is historical and excluded from the final archive.
+
+
+## Phase 1 implementation session — 2026-12-10
+
+- The owner explicitly approved proceeding with implementation after the Firebase project was created on Spark.
+- Created the application scaffold at the repository root, preserving the original documentation under `ZTAGAME-docs/`.
+- Added Next.js App Router, TypeScript strict mode, Tailwind CSS v4, Zustand and Framer Motion dependencies, Vitest, ESLint, Prettier, static export configuration, Firebase Hosting configuration targeting `out/`, GitHub Actions CI, a responsive placeholder home page and a smoke test.
+- Added root `AGENTS.md` with project guardrails.
+- Firebase CLI initialization, npm dependency installation, lockfile generation, local validation and deployment are still pending. Phase 1 is IN PROGRESS, not complete.
+- Next owner action: pull this branch, run `npm install`, then run lint, typecheck, tests and build; send the first failing output if any.
