@@ -148,3 +148,6 @@ Reason: the Claude handoff adds broader event coverage and detailed authored app
 
 **D-044, 2026-12-09, Accepted.** The Purpose Charter, Purpose Test, Event Completeness Rule, Event Director pacing constraints and Care Protocol are mandatory content quality gates.
 Reason: event variety must serve ZTA's purpose of building capability, agency and a fulfilling life, while preventing repetitive, coercive, humiliating or unsafe gameplay.
+
+
+**D-045, 2026-12-10, Accepted.** Phase 1 application scaffold uses Next.js App Router with TypeScript strict mode, Tailwind CSS v4, Zustand for UI-facing state, Framer Motion for accessible motion, Vitest, ESLint and Prettier. The app is configured for static export to `out/` and Firebase Hosting Spark. Cloud services beyond Firebase project creation are deferred until their roadmap phases. Reason: establish a reproducible local-first foundation while preserving the strict $0/no-card deployment constraint.
