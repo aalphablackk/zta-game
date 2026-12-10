@@ -694,3 +694,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, slot, anchor, provenance and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
 - XML parsing and preview rendering passed for all twelve.
 - These are outfit concepts, not rig-fitted garments. Avatar sizing, body-preset parity, clipping, layer order, occlusion, animation compatibility and in-game review remain outstanding.
+
+
+## 41. Specialized home upgrade sprite batch — 2026-12-10
+
+- Added twelve editable 512×512 SVG sprites: three visible tiers each for music studio, creator equipment, fitness equipment and business premises.
+- Registered stable IDs, family/tier order, anchors and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
+- XML parsing and preview rendering passed for all twelve.
+- Engine owns purchase, price, prerequisites and functional modifiers. Footprints, placement, depth order, installed-state changes and in-game validation remain outstanding.
