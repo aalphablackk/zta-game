@@ -624,3 +624,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added per-family manifests and registered all fourteen IDs in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all fourteen SVGs; QA report included.
 - These are static art overlays only. Runtime timing/animation, blend modes, layer ordering, reduced-motion behavior and scene compositing remain outstanding.
+
+
+## 33. Career scene prop starter pack — 2026-12-10
+
+- Created eleven editable 512×512 SVG scene props, one per documented archetype A1–A11: guitar, microphone stand, trophy, storefront, tool case, study books, microscope, megaphone, rank shield, market terminal and creator camera.
+- Added stable IDs, archetype mapping, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all eleven in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all eleven props.
+- These are starter scene props, not complete career visual kits. Additional role-specific props, scene layouts, animations, character actions, interaction hit areas and engine mappings remain outstanding.
