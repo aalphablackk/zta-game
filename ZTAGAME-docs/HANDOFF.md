@@ -867,3 +867,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Confirmed the package includes 26 visual mini-game props aligned to MG-01–MG-26, using the exact supplemental mechanic names in MINIGAMES.md Section 14.1.
 - Current automated validation: 82 PNG, 5 WebP, 325 SVG and 20 WAV files; 426 manifest sourceFile references resolve with zero missing paths; 538 package files total.
 - These 26 mechanic props are presentation assets only. They do not implement the seven shared family engines, accessible controls, deterministic scoring, outcomes or runtime behavior.
+
+
+## 56. Home wall and floor material tile batch — 2026-12-10
+
+- Added twelve editable 512×512 SVG surface tiles: six wall finishes (plaster, painted, brick, concrete, wallpaper, wood panel) and six floor finishes (hardwood, ceramic tile, carpet, concrete, marble, stone).
+- Registered stable IDs, category, anchors and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
+- XML parsing and preview rendering passed for all twelve.
+- Seamless repetition, multi-scale tiling, room lighting/shadows, perspective and material-to-upgrade mapping remain outstanding.
