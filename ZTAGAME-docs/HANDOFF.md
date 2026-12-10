@@ -481,3 +481,10 @@ The owner also shared a root directory listing with `public` and `docs` folders.
 - `docs\art\visual-reference-life-hub.webp`
 
 PixiJS remains selected but not installed or integrated. The current art background is not accepted until its exact path, browser rendering, fallback, responsive crop and visual quality are verified. Keep work on `feature/phase-2-core-engine`; continue documenting every visual change and test result.
+
+
+## 18. Whole-game art inventory — 2026-12-10
+
+Created the master asset catalogue at `ZTAGAME-docs/docs/ART_ASSET_CATALOG.md` and machine-readable planning manifest at `src/content/assets/manifest.json`. They cover player/NPC character layers and animations, wardrobe, furniture, housing, city/neighbourhood environments, 11 career/hustle archetypes, mini-game/event scene families, life-system visuals and shared UI. Stable IDs and reuse are mandatory.
+
+**Status:** catalogue and manifest are committed; whole-game binary artwork has not been generated. The existing starter-room background is the only separately prepared environment plate. Character and furniture artwork remain prototypes. PixiJS remains selected but not installed/integrated. Continue with a coherent foundation art pack and validate every file before marking it produced.
