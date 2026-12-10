@@ -308,3 +308,8 @@ The working package contains 82 PNG, 5 WebP, 395 SVG and 20 WAV files. All 557 m
 ## Home decor and life-system icon expansion — 2026-12-10
 
 Twelve home decor SVG objects and twelve life-system SVG indicators are prepared. A provisional placement catalogue indexes 61 home assets with footprints, anchors, rotation and collision hints; all dimensions need in-game calibration. Life-system values, thresholds, effects, accessibility labels and transitions remain engine/UI responsibilities.
+
+
+## Home decor and placement catalogue
+
+Twelve decor objects now have explicit placement zones. A provisional catalogue indexes 61 home assets with footprints, anchors, rotation and collision hints; these are not approved engine dimensions and require in-game calibration. Twelve life-system SVG indicators are also prepared; values, thresholds, effects, accessibility labels and transitions remain engine/UI-owned.
