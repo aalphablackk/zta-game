@@ -541,3 +541,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered the eight NPC portrait IDs and batch metadata in `src/content/assets/manifest.json`.
 - This is a starter portrait set, not the complete 20–30 important NPC cast. Full-body NPC sprites, identity/relationship data, expressions, role variants and in-game integration remain outstanding.
 - Working binary files are not yet committed to GitHub; do not mark these as production-approved.
+
+
+## 23. Environment scene and gameplay icon batch — 2026-12-10
+
+- Prepared four 16:9 environment plates: residential street, music studio, public library and modern gym. Each is a 1536×864 WebP background with a retained source sheet and per-family manifest.
+- Created 31 project-authored 256×256 SVG icons: twelve documented mini-game mechanic icons (MG-01 through MG-12), eleven career archetype icons (A1 through A11), and eight VFX/feedback icons.
+- Registered both batches in `src/content/assets/manifest.json`; detailed file lists and metadata are in the package manifests.
+- Automated image dimension/decode checks and SVG XML/viewBox checks passed.
+- All assets remain generated-unintegrated. Manual visual approval, runtime loading, scene/event mapping, fallbacks, accessibility and in-game QA remain outstanding. Binary files are in the working package, not yet committed to the repository.
