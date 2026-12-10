@@ -1136,5 +1136,26 @@
       "vfxFeedback": 8
     },
     "notes": "Project-authored 256x256 SVG icon assets aligned to documented MG-01..MG-12 and A1..A11 catalogues. Binary files remain in working package."
+  },
+  "careerPropIconBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 11,
+    "manifest": "public/assets/items/icons/manifest.json",
+    "notes": "Project-authored SVG prop icons mapped to the eleven documented career archetypes."
+  },
+  "inventoryIconBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 16,
+    "manifest": "public/assets/items/icons/manifest.json",
+    "notes": "Project-authored SVG inventory item icons for food, drink, health, learning, devices, currency, tools, gifts, collectibles and other common inventory objects."
+  },
+  "lifeSystemIconBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 6,
+    "manifest": "public/assets/items/icons/manifest.json",
+    "notes": "Relationship, friendship, mood, fatigue, sleep and focus icon family."
   }
 }
