@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 — Interior-first asset library batch prepared
+- Prepared 16 transparent furniture sprites across bed, sofa, desk/workstation and wardrobe upgrade families.
+- Prepared 20 additional transparent home-object sprites across kitchen, bathroom, entertainment, storage, lighting, plants, rugs and curtains.
+- Prepared a 16:9 empty starter-room environment plate and a generated-object manifest with stable IDs, dimensions, anchors, provenance, reuse and integration status.
+- Recorded the owner-approved interior-first priority and the supplied visual-direction PDF as the reference for this batch.
+- Art is generated and unintegrated; character/NPC production art, clothing layers, animation atlases, remaining environments, minigame assets and UI/effects atlases remain outstanding. No claim of full asset completion or runtime integration is made.
+- All GitHub work targets `feature/phase-2-core-engine`; `main` and `master` are untouched.
+
 ## 2026-12-09 — Canonical visual refresh and wealth progression
 - Replaced the previous seven-screen and interim expanded visual PDFs as active references with `ZTA Game Experience - Current Visual Direction.pdf`; the new PDF contains only the current illustrated gameplay and management direction.
 - Consolidated visual examples around rap battle, first work shift, relationship moment, racing opportunity, life hub, boxing, wardrobe, male/female character creation, money/career management and simulated investing.
