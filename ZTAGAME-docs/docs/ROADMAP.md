@@ -259,7 +259,7 @@ Implementation acceptance in the relevant later phases must include economy test
 - [ ] Run lint, typecheck, tests and production build locally; verify `out/`
 - [ ] Initialize Firebase CLI, deploy preview and verify URL/deep links within Spark/no-billing constraint
 
-**Phase 1 status:** scaffold/tooling implemented. Owner verified lint, typecheck, 27 tests and production build on the previous home-engine baseline. Firebase preview/deployment and latest-commit CI verification remain open.
+**Phase 1 status:** scaffold/tooling implemented. Owner verified lint, typecheck, 29 tests and production build after the latest save-migration increment. Firebase preview/deployment remains open.
 
 
 ### Phase 2 implementation progress — 2026-12-10
