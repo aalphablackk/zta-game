@@ -80,3 +80,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 
 
 - Derived eight transparent 256×256 portrait crops from the full-body player bases and registered the derivative IDs for selector/profile/social-list reuse. These are presentation crops, not separate identities.
+
+
+### 2026-12-10 — NPC portrait starter batch
+- Prepared eight distinct 384×384 transparent portrait PNGs for supporting NPC roles.
+- Added stable IDs, per-batch manifest, contact sheet and automated QA report; registered the NPC portrait batch in the canonical manifest.
+- Automated checks confirm canvas dimensions, non-empty alpha bounds and transparent corners. Manual edge review is pending, especially hair, shoulders and white clothing.
+- This is not the full named NPC cast and does not include full-body NPC sprites, expressions, animation or runtime integration. Binary files remain in the working package and are not committed.
