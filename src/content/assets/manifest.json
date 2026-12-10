@@ -4735,5 +4735,12 @@
     "preview": "npc-cast-contact-sheet.jpg",
     "qaReport": "docs/NPC_CAST_EXPANSION_QA.md",
     "notes": "Twelve additional distinct supporting NPC portrait illustrations. This does not complete full-body character sprites, relationship data or the entire named cast."
+  },
+  "npcRosterIndex": {
+    "id": "ztacity-important-npc-starter-roster",
+    "sourceFile": "public/assets/characters/npc-roster.json",
+    "count": 20,
+    "status": "portrait-starters-only",
+    "notes": "Indexes 20 NPC portrait assets against provisional role slots. Full NPC profiles, schedules, relationship links, memories, availability, story flags and full-body sprites are not yet authored."
   }
 }
