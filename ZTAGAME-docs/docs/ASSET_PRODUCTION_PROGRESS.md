@@ -68,3 +68,12 @@ All player-facing money is USD. Store amounts as integer cents. Prices belong to
 ## Session update template
 
 For every future session, record date, branch/commit, files changed, asset IDs/files created, integration state, exact test commands/results and remaining blockers. Mark an asset complete only when the file exists, is catalogued, loads in-game, is reused correctly and passes visual/functional checks.
+
+
+### 2026-12-10 — initial player base sprite batch
+- Isolated eight static full-body player base illustrations (four male-presenting, four female-presenting) from a shared source sheet.
+- Exported individual 512×768 transparent RGBA PNGs with bottom-centre anchors and stable semantic IDs.
+- Added a machine-readable character manifest, source sheet, contact sheet and automated QA report in the working asset package.
+- Rejected an earlier cutout pass due to visible background contamination; retained the refined mask pass after verifying transparent corners and dimensions.
+- Not complete: native-size manual edge review, wider skin-tone/face/hair customisation, separate wardrobe layers, NPC cast, rigging/animation, repository binary commit, renderer integration and in-game visual approval.
+- No final ZIP has been issued; this is an internal production batch, not the final library.
