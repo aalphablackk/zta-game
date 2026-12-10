@@ -797,3 +797,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered the batch in the canonical manifest and added per-family manifest, contact sheet and QA report.
 - Latest package validation: 82 PNG, 5 WebP, 272 SVG and 20 WAV; 373 manifest sourceFile references resolve with zero missing paths; 470 total package files.
 - Scene state, controls, accessibility and runtime integration remain application-owned.
+
+
+## 48. Home living furniture expansion — 2026-12-10
+
+- Added thirteen editable 512×512 SVG home objects: dining table/chair, bedside nightstand/lamp, ergonomic desk chair, laptop, desktop monitor, keyboard, mouse, bookshelf, coffee table, accent armchair and wall clock.
+- Registered stable IDs, anchors, reuse/provenance metadata in a per-family manifest and canonical asset manifest; added contact sheet and QA report.
+- XML parsing and PNG preview rendering passed for all thirteen.
+- These are modular object illustrations. Perspective consistency, footprints, scale/anchors, occlusion, hit areas, placement in all housing tiers and runtime review remain outstanding.
