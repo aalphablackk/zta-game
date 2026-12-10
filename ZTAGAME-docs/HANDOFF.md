@@ -500,3 +500,12 @@ The owner requested the whole ZTA game asset library be created once and reused 
 Generated two initial visual concept boards for art direction: a Male/Female paired character pose sheet and a whole-game visual inventory board. These are **concept references only**. They are not transparent, individually sliced, production-ready sprite assets; no runtime code references them. Their source/provenance must be retained if later included in the repository.
 
 **Current truth:** the whole-game catalogue is established, but the complete binary asset library has not been created. The foundation production pack still needs separately exported/cleaned character layers, matching animation atlases, wardrobe pieces, five independent furniture sprites, environment modules, metadata and renderer integration. Do not call the whole-game asset production complete. Keep all asset creation consistent with the canonical PDF and the catalogue.
+
+
+## 20. Visual PDF extension and upgrade catalogue — 2026-12-10
+
+- Preserved the original four-page canonical visual handoff and created a 14-page expanded PDF by appending the new interface concepts, whole-game UI/asset compendium, housing/furniture upgrade board and character pose reference.
+- The expanded PDF and concept bundle were uploaded to the user's Library under `/ZTA/`.
+- Extended `ART_ASSET_CATALOG.md` with explicit housing tiers, three-tier furniture upgrades, functional technology/career upgrades, visible upgrade states and stable ID examples.
+- Extended `src/content/assets/manifest.json` with 14 planned upgrade families and the upgrade asset contract.
+- **Not complete:** concept boards are flattened references, not finished independent sprite files or working screens. Full art extraction, clean alpha, production animation atlases, registry entries, renderer integration, engine-linked upgrade behaviour and visual QA remain outstanding.
