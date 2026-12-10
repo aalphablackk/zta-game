@@ -1,0 +1,48 @@
+# Asset Library Status — Phase 2
+
+**Branch:** `feature/phase-2-core-engine`  
+**Updated:** 2026-12-10  
+**Reference:** `ZTA-Game-Experience-Visual-Direction-Updated.pdf`
+
+## Current delivered source-art batch
+
+| Family | Count | State |
+|---|---:|---|
+| Beds | 4 | Generated, unintegrated |
+| Sofas | 4 | Generated, unintegrated |
+| Desks/workstations | 4 | Generated, unintegrated |
+| Wardrobes | 4 | Generated, unintegrated |
+| Kitchen and bathroom objects | 10 | Generated, unintegrated |
+| Entertainment, storage and decor objects | 10 | Generated, unintegrated |
+| Starter-room environment plate | 1 | Generated, unintegrated |
+| SVG UI icon starters | 10 | Generated, unintegrated |
+
+The 20 additional home objects are catalogued in the package's public/assets/home/generated-object-manifest.json; the UI icon starters are in public/assets/ui/icons/manifest.json.
+
+## Still outstanding for a complete whole-game art library
+
+- Player character male/female base sprites with matched visual quality.
+- NPC cast portraits and full-body sprites with stable identity references.
+- Character rigging/animation atlases, walk cycles, interaction poses and expressions.
+- Layered clothing, footwear, hair and accessories with wardrobe composition metadata.
+- Full environment plates for city, neighbourhood, work, gym, studio, venue, park, racing and other scenes.
+- Career/event props and complete minigame-specific backgrounds, sprites, states and feedback frames.
+- Production icon families, HUD components, effects, weather, lighting and celebration atlases.
+- Runtime loading, object mapping, responsive scene review, accessibility and performance validation.
+
+## Status rules
+
+Generated artwork is not considered production-complete until its file is in the repository, catalogued by stable ID, loaded by the application, mapped to the correct engine-owned interaction, reviewed in-game and covered by appropriate tests. A concept board or contact sheet is never counted as a set of independent production sprites. Do not infer asset counts from marketing mockups.
+
+## Integration checklist
+
+1. Extract the delivery ZIP at repository root and preserve the public/assets hierarchy.
+2. Merge generated manifests into src/content/assets/manifest.json by stable ID; retain existing planned entries and upgrade contracts.
+3. Add sprite footprints, depth order, placement compatibility and independent hit regions.
+4. Map each visual to existing engine object/action identifiers; the engine remains authoritative for money, time, needs and modifiers.
+5. Add missing-texture fallback and accessible keyboard/touch interactions.
+6. Verify 320, 390, 768, 1024 and 1440 CSS px, reduced motion, alpha quality and production build.
+
+## Economy guardrail
+
+Any prices shown in visual concepts or package examples are placeholders, not approved balance. Canonical currency remains USD with integer cents internally; tune prices and modifiers through game content and engine rules, never artwork.
