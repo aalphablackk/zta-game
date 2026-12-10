@@ -160,3 +160,8 @@ The package now indexes twenty NPC portrait assets against twenty provisional ro
 ## Career wardrobe gear batch — 2026-12-10
 
 Twelve editable SVG career outfit overlays are prepared for business, lab, chef, mechanic, fitness, stage, service, public service, graduation, creator, racing and healthcare roles. XML validation and preview rendering pass. These are not rig-fitted; avatar sizing, parity, clipping, layer order and in-game validation remain outstanding.
+
+
+## Specialized home upgrade batch — 2026-12-10
+
+Twelve editable SVG sprites provide three visual tiers for music studio, creator equipment, fitness equipment and business premises. XML validation and preview rendering pass. Footprints, placement, installed-state mapping, engine-owned effects and runtime integration remain outstanding.
