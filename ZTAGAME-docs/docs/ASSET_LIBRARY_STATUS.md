@@ -73,3 +73,10 @@ Four 16:9 WebP scene plates are prepared for a residential street, music studio,
 ## Career props, inventory and life-system icon batch — 2026-12-10
 
 Thirty-three project-authored SVG icons are prepared: eleven career props, sixteen inventory objects and six life-system symbols. The batch is registered in the canonical manifest and has its own per-family manifest. These icons are generated-unintegrated; engine/item ID mapping, accessible contrast review, runtime loading and in-game approval remain outstanding.
+
+
+## Durable checkpoint v2 — 2026-12-10
+
+The working package is preserved as a 166-file ZIP checkpoint. It contains 16 furniture sprites, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player full-body bases, 8 derived player portraits and 8 NPC portrait starters, plus source sheets, manifests, QA notes and the visual-direction PDF. Automated checks passed for ZIP integrity, 61 PNG decodes, 5 WebP decodes and 74 SVG XML parses.
+
+This remains a partial generated library. Binary files are not committed to the repository, and the assets are not runtime-integrated or visually approved in-game. Major production families remain outstanding; see the package README and checkpoint manifest.
