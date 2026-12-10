@@ -379,3 +379,26 @@ This is a first engine increment, not yet a playable visual home. The room rende
 - Owner verified `npm run lint`, `npm run typecheck`, `npm test` (5 files, 29 tests) and `npm run build`; all passed. Static output currently contains `/` and `/_not-found`.
 - Confirmed the app route is still a product-development placeholder; no playable home UI, character renderer or browser-local save integration exists yet.
 - Next implementation increment is the first responsive, interactive starter-room presentation, built against the home engine and the approved 2D/2.5D direction.
+
+
+## 14. Starter-room verification findings — 2026-12-10
+
+The owner pulled commit `0924153` and tested the first playable room. The local results exposed issues that are now corrected in later commits on this same feature branch:
+
+- **Simulation test parse failure:** `tests/simulation.test.ts` had literal `\\n` sequences embedded in the source. The file has been rewritten with real line breaks and readable formatting; the intended clock-boundary and invalid-budget assertions are retained.
+- **React lint failures:** browser hydration and save-status updates were called synchronously inside effects. These state updates are now deferred through queued microtasks with an unmount guard on hydration. No ESLint rule has been disabled.
+- **Room composition defect:** the UI omitted the stable object instance ID from each rendered object's CSS class list. Positioning selectors therefore did not match, causing the furniture to overlap in the upper-left corner. The instance ID is now included; each object can match its own room placement rule.
+- Added restrained room lighting/depth and stronger selected-object treatment.
+
+The owner's screenshot is useful evidence of the positioning defect, not evidence that the room is accepted. The fixes have been committed to `feature/phase-2-core-engine`, but the owner must pull the latest tip and rerun all checks. No browser QA, responsive acceptance, CI success or Phase 2.5 completion is claimed yet.
+
+**Next owner verification:**
+```cmd
+git pull --ff-only origin feature/phase-2-core-engine
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npm run dev
+```
+Then inspect all five objects in the room, select each object, confirm an action, refresh to verify persistence, and check 320px, 390px, tablet and desktop widths. Use `http://localhost:3000`; the Next.js cross-origin HMR warning appears only when opening the LAN address and does not explain the test/build failures.
