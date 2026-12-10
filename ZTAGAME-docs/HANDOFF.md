@@ -1,7 +1,7 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-10 by ChatGPT (Phase 2 save migration and starter wardrobe hardening; Phase 1/2 status reconciled)
+> Last updated: 2026-12-10 — interior asset library expansion; generated assets remain unintegrated pending review.
 
 ## 0. Instructions for the next contributor
 
@@ -10,6 +10,15 @@
 3. Treat the latest accepted decision log entries as authoritative. Preserve old decisions as history; do not silently delete or reverse them.
 4. Work only on the active feature branch; never commit directly to `main` or `master`. The scaffold and initial engine already exist. Verify the current phase tracker and local checks before changing status.
 5. Update this handoff, `docs/CHANGELOG.md` and decision log before ending a session.
+
+## 0A. Asset production update — 2026-12-10
+
+- Owner direction: complete the reusable whole-game asset library, prioritising home interiors and in-room upgrade families, using the supplied `ZTA-Game-Experience-Visual-Direction-Updated.pdf` and the approved art-pipeline documents.
+- Work is confined to `feature/phase-2-core-engine`; never commit directly to `main` or `master`.
+- A generated home batch is prepared outside the repository: 16 independent furniture sprites (beds, sofas, desks/workstations, wardrobes), 20 additional home-object sprites (kitchen, bathroom, entertainment, storage, lighting, plants, rugs, curtains), and one empty 16:9 starter-room environment plate. Each sprite has stable IDs and metadata in the delivery manifest.
+- This artwork is **generated, unintegrated source art**, not proof that the runtime art pipeline is complete. It has not yet been reviewed in-game, connected to engine object IDs, or validated across responsive scene sizes.
+- Production character bases/rigs, NPC identity library, layered clothing, walk/use animation atlases, full environment set, and minigame/effect/UI production atlases remain outstanding. Do not mark these complete or create fake completion counts.
+- See `docs/ASSET_LIBRARY_STATUS.md`, `docs/ART_PIPELINE.md`, `docs/ASSET_PRODUCTION_PROGRESS.md` and `public/assets/home/generated-object-manifest.json` in the delivered asset package for the current batch.
 
 ## 1. Project purpose
 
