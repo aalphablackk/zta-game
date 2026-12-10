@@ -313,3 +313,8 @@ Twelve home decor SVG objects and twelve life-system SVG indicators are prepared
 ## Home decor and placement catalogue
 
 Twelve decor objects now have explicit placement zones. A provisional catalogue indexes 61 home assets with footprints, anchors, rotation and collision hints; these are not approved engine dimensions and require in-game calibration. Twelve life-system SVG indicators are also prepared; values, thresholds, effects, accessibility labels and transitions remain engine/UI-owned.
+
+
+## Character animation status
+
+The 25-entry shared animation vocabulary is now tracked in a dedicated manifest, but all entries remain `not-produced`. No production sprite frames or rig atlases are included. Frame counts/views/anchors remain unspecified pending art direction and rig authoring.
