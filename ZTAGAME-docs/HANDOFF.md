@@ -402,3 +402,28 @@ npm run build
 npm run dev
 ```
 Then inspect all five objects in the room, select each object, confirm an action, refresh to verify persistence, and check 320px, 390px, tablet and desktop widths. Use `http://localhost:3000`; the Next.js cross-origin HMR warning appears only when opening the LAN address and does not explain the test/build failures.
+
+
+## 15. Illustrated starter-home life-hub redesign — 2026-12-10
+
+The owner clarified that ZTA must begin in the starter room, while the interface and visual language must follow the canonical four-page visual PDF. The room is the first playable location inside the life hub; it is not a separate minimalist dashboard design.
+
+Implemented on `feature/phase-2-core-engine`:
+- Reframed the shell with a compact day/time/energy/fatigue/wallet HUD and a clearer life-hub heading.
+- Applied the approved navy/charcoal foundation with teal active/success states, violet secondary accents and amber highlights.
+- Added layered room-scene decoration and lighting while retaining selectable furniture, the avatar and contextual action preview/confirmation.
+- Added desktop navigation rail and responsive mobile bottom navigation. Home is the only enabled destination; future destinations are visibly disabled until backed by real screens and systems.
+- Kept all five room object interactions connected to the pure engine via `interactWithHome`; local versioned browser save/load remains the persistence mechanism.
+
+**Important limitations:** current room furniture and avatar are still CSS/SVG prototype artwork. This update improves composition and interface direction but does not supply final production illustration assets, character animation, walk-to-object behaviour, a functioning day planner, career/people/inventory screens, or full PDF screen coverage. Do not claim these are complete.
+
+**Owner verification required:** pull the latest feature branch and run:
+```cmd
+git pull --ff-only origin feature/phase-2-core-engine
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npm run dev
+```
+Inspect the room and contextual panel at 320, 390, 768, 1024 and 1440 CSS px. Confirm object selection, action preview, engine-dispatched action, clock/needs changes and local save recovery. The navigation destinations other than Home must remain disabled until implemented.
