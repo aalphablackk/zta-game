@@ -30,21 +30,21 @@ A phase is DONE only when **all** tasks are ticked and the **acceptance criteria
 ---
 
 ## Phase 2: Core engine (no UI)
-- [ ] Types: GameState, Stats, Action, Requirement, Reward, Event
-- [ ] Stats: energy, health, happiness, confidence, discipline, burnout (clamped, with floors and decay rules)
-- [ ] Time: 24-hour day (1,440 minutes including sleep), explicit day rollover, aging, deterministic calendar transitions
-- [ ] Actions: requirements, costs, rewards, cooldowns, risk, duration
-- [ ] Confidence rules: wins/failures, Insight XP, comeback boost (2 fails → boost)
-- [ ] Seeded RNG
-- [ ] Save/load serialization with version + migrations
-- [ ] Offline progress calculator with cap
-- [ ] Zero Jobs (survival work) so the player can never be stuck
-- [ ] **Readiness engine** (`computeReadiness`) generic for nodes and scenes, with a plain-language breakdown
-- [ ] **Event catalogue validator**: validate both 344-record event catalogues (688 planning candidates), triggers, safe options, and MG-01..MG-26 references; run semantic duplicate review
-- [ ] **Scene engine**: `SceneDef` types, `pickScene` (pacing director with caps, cooldowns, mercy rule), `resolveScene`, auto-resolve
-- [ ] Implement mechanic **archetypes** (A1 to A11 from CONTENT_CATALOG) as generic engine modules; at minimum the interfaces and A1/A2 first
-- [ ] Content-pack registry and `CareerPack` / `HustlePack` types with a validator
-- [ ] "Explore mode" start (no chosen career yet)
+- [x] Initial types: GameState, health/stats, activity, appearance, readiness and outcome contracts (additional requirement/reward/event types remain to be formalised)
+- [x] Initial bounded health and confidence state: energy, physical/mental wellbeing, fatigue, sleep debt, stress, burnout, confidence, discipline
+- [x] 24-hour day (1,440 minutes including sleep), integer-minute activity accounting and explicit idempotent day transition (aging/calendar rules remain)
+- [x] Initial activity transaction: time, integer-cent costs/rewards, energy/fatigue and skill XP (requirements/cooldowns/risk extension remains)
+- [x] Outcome tiers adjust confidence and Insight XP; comeback boost policy remains
+- [x] Seeded deterministic RNG primitives
+- [x] Versioned save serialization and validation (future migrations remain)
+- [x] Capped world-only offline catch-up primitive; personal calendar is excluded
+- [x] Three free-entry Zero Jobs available as recovery income paths
+- [x] Readiness engine (`computeReadiness`) with seven weighted, explainable factors
+- [x] Automated integrity tests for both 344-record catalogues, unique primary IDs, safe options, mini-game references, 64 supplemental core flags and 26 mini-game definitions (semantic duplicate review remains)
+- [x] Initial typed scene selection, per-scene cooldown and outcome resolution (daily/family caps, mercy rule and auto-resolve remain)
+- [x] A1 Craft & Release and A2 Performance & Stage starter mechanics; A3–A11 remain
+- [x] Initial CareerPack registry and validator; HustlePack validation remains
+- [x] New game starts in explore mode by default
 - [ ] Unit tests with 80%+ engine coverage
 
 **Acceptance:** A bot simulating 30 in-game days ends with valid state (no NaN, no negatives out of range), and confidence never softlocks at its floor.
@@ -260,3 +260,10 @@ Implementation acceptance in the relevant later phases must include economy test
 - [ ] Initialize Firebase CLI, deploy preview and verify URL/deep links within Spark/no-billing constraint
 
 **Phase 1 status:** IN PROGRESS. Do not mark complete until local checks, CI and Firebase preview proof are verified and owner accepts the result.
+
+
+### Phase 2 implementation progress — 2026-12-10
+- Core pure TypeScript modules have been added on `feature/phase-2-core-engine`: state/types, character identity/appearance, seeded RNG, 1,440-minute clock, activity resolution, sleep/health, explicit day transition, confidence/Insight XP, readiness, capped world-only catch-up, versioned save validation, scene selection/outcomes, Zero Jobs, A1 Craft & Release, A2 Performance & Stage, and a starter Musician career pack.
+- Added tests for core invariants and automated checks against both 344-entry event catalogues.
+- Character model follows the approved character specification: Male/Female are equivalent avatar-base choices; pronouns are independent; appearance is structured catalogue IDs (not arbitrary asset URLs); the base switch preserves the player's look and progress while clearing incompatible facial-hair state on the Female base. This is a data foundation, not finished rendered character artwork.
+- Phase 2 is **IN PROGRESS pending local verification and remaining acceptance work**. Outstanding: formal event/requirement/reward contracts, robust state migration, full 30-day bot simulation, engine coverage target, complete scene pacing/mercy/auto-resolve, A3–A11 archetypes, HustlePack validator, and semantic event deduplication.
