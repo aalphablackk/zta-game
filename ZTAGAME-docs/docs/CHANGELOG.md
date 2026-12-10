@@ -200,3 +200,10 @@
 - Generated initial character-pose and whole-game visual-inventory concept boards to establish the art direction.
 - These boards are concept references only; they are not transparent production sprites, sliced atlases, final environment modules or runtime-integrated assets.
 - Full binary art production, metadata, PixiJS integration and visual approval remain outstanding.
+
+
+## 2026-12-10 — Expanded visual handoff and upgrade asset families
+- Created a 14-page expanded visual direction PDF, retaining the original four canonical pages and adding the new interface boards, whole-game UI/asset overview, housing/furniture upgrades and character pose direction.
+- Uploaded the PDF and concept asset bundle to the user's Library under `/ZTA/`.
+- Expanded the master asset catalogue and machine-readable manifest with housing progression, furniture quality tiers, workstation/computer upgrades, kitchen/bathroom, entertainment, lighting/decor, music/creator/fitness equipment and business-premises upgrade families.
+- Concept boards remain references only; production-ready sprites, metadata, runtime integration and owner QA are not yet complete.
