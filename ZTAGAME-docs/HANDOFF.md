@@ -860,3 +860,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs in the canonical manifest; added expanded prop manifest, contact sheet and QA report.
 - Latest structural validation: 77 PNG, 5 WebP, 325 SVG and 20 WAV; 450 manifest source-file references resolve with zero missing paths; 538 package files total.
 - These are visual assets only. Shared family engines, controls, accessibility alternatives, deterministic scoring, outcome handling and runtime integration remain outstanding.
+
+
+## 55. Current package verification and mini-game prop reconciliation — 2026-12-10
+
+- Confirmed the package includes 26 visual mini-game props aligned to MG-01–MG-26, using the exact supplemental mechanic names in MINIGAMES.md Section 14.1.
+- Current automated validation: 82 PNG, 5 WebP, 325 SVG and 20 WAV files; 426 manifest sourceFile references resolve with zero missing paths; 538 package files total.
+- These 26 mechanic props are presentation assets only. They do not implement the seven shared family engines, accessible controls, deterministic scoring, outcomes or runtime behavior.
