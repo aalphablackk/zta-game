@@ -288,3 +288,8 @@ Twelve editable SVG accessory overlays are prepared for earrings, necklaces, wri
 ## Mini-game background and prop coverage — MG-01–MG-26
 
 The package now includes 26 background plates and 26 foreground prop visuals for the 26 documented mini-game mechanics. MG-13–MG-26 use the exact names/settings in MINIGAMES.md Section 14.1. These are visual assets only; playable family engines, controls, accessible alternatives, scoring, outcomes and runtime integration remain outstanding.
+
+
+## Latest validated mini-game asset coverage
+
+All 26 documented mini-game mechanics now have a background plate and foreground prop visual. Expanded manifest paths resolve correctly. The working package validation is 82 PNG, 5 WebP, 395 SVG and 20 WAV; 557 manifest sourceFile references resolve with zero missing paths; 626 package files. Playable mechanics and runtime behavior remain separate outstanding work.
