@@ -963,3 +963,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered the tracker in the canonical asset manifest and added `CHARACTER_ANIMATION_GAP_REPORT.md`.
 - All 25 animations are explicitly marked `not-produced`; frame counts, views and anchors are intentionally unspecified. No sprite frames or rig atlases are claimed to exist.
 - Production requires consistent player/NPC rigs, directional/interaction loops, frame metadata, parity, renderer integration and in-game visual review.
+
+
+## 68. Male player pose atlas milestone — 2026-12-10
+
+- Added one 4×4 player pose atlas (1256×1256) with 16 RGBA frame PNGs at 314×314 each.
+- Frame metadata maps four idle-front poses, four side-walk poses, four front-walk poses and four interaction poses; the animation production manifest and canonical asset manifest now reference the atlas.
+- Automated PNG decode and frame-reference checks pass.
+- This is male-only and generated-unintegrated. Walk loops are illustrative, not yet seamless; female parity, remaining animation vocabulary, native-scale visual review, pivot/occlusion QA and runtime loading remain outstanding.
