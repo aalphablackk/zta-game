@@ -377,3 +377,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: avatar fit, clipping, occlusion, body/hair compatibility, parity and animation behavior.
+
+
+### 2026-12-10 — mini-game background expansion to MG-26
+- Added fourteen 1600×900 SVG background plates for MG-13–MG-26.
+- Fixed expanded background manifest source paths/count and registered the new stable IDs in the canonical manifest.
+- Combined visual coverage now includes 26 mini-game backgrounds and 26 foreground props.
+- Not complete: playable family engines, accessible controls, deterministic scoring, result/aftermath behavior and runtime integration.
