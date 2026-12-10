@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogueVersion": "1.0.0",
+  "catalogueVersion": "1.1.0",
   "status": "planned-catalogue",
   "policy": "Create each reusable asset once; reference it by stable ID. Saves store catalogue IDs, never URLs or file paths.",
   "renderer": {
@@ -285,5 +285,153 @@
     "reuse",
     "status",
     "fallback"
-  ]
+  ],
+  "upgradeFamilies": [
+    {
+      "id": "housing-tier",
+      "tiers": [
+        "couch",
+        "shared-room",
+        "rented-room",
+        "apartment",
+        "improved-apartment",
+        "house",
+        "mansion"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "bed-quality",
+      "tiers": [
+        "starter",
+        "improved",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "desk-workstation",
+      "tiers": [
+        "basic",
+        "improved",
+        "creative-workstation"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "computer-setup",
+      "tiers": [
+        "basic-laptop",
+        "desktop",
+        "high-performance-workstation"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "wardrobe-storage",
+      "tiers": [
+        "starter",
+        "expanded",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "sofa-seating",
+      "tiers": [
+        "starter",
+        "improved",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "kitchen",
+      "tiers": [
+        "starter",
+        "improved",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "bathroom",
+      "tiers": [
+        "basic",
+        "improved",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "entertainment",
+      "tiers": [
+        "basic-tv",
+        "large-display",
+        "premium-media"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "lighting-decor",
+      "tiers": [
+        "basic",
+        "coordinated",
+        "premium"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "music-studio",
+      "tiers": [
+        "entry-gear",
+        "home-recording",
+        "treated-studio"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "creator-equipment",
+      "tiers": [
+        "phone-kit",
+        "creator-kit",
+        "studio-kit"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "fitness-equipment",
+      "tiers": [
+        "basic",
+        "home-gym",
+        "specialist"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "business-premises",
+      "tiers": [
+        "stall",
+        "shop",
+        "multi-site"
+      ],
+      "status": "planned"
+    }
+  ],
+  "upgradeAssetContract": {
+    "fields": [
+      "baseAssetId",
+      "upgradeAssetId",
+      "tierOrder",
+      "previewAssetId",
+      "installedAssetId",
+      "footprint",
+      "anchor",
+      "depthOrder",
+      "placementCompatibility",
+      "functionalModifierId",
+      "fallbackAssetId"
+    ],
+    "rule": "Engine owns price, ownership, prerequisites and effects; artwork only communicates visible appearance. Upgrades must visibly change the scene."
+  }
 }
