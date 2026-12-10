@@ -175,3 +175,8 @@ The current working package contains 82 PNG, 5 WebP, 216 SVG and 16 WAV files. A
 ## Player male animation batch — checkpoint v4
 
 Eight transparent 512×512 frames are prepared for player-male-casual-01 (four idle, four walk), with two 4×1 atlases and a per-frame manifest. The v4 checkpoint is stored in the ChatGPT Library. These are static generated poses, not a rigged animation system; visual motion QA, female/directional animation sets and runtime playback remain outstanding.
+
+
+## City environment prop batch — 2026-12-10
+
+Twenty editable SVG modular props are prepared for streets, parks, transport, schools, hospitals, business and venues. XML validation and preview rendering pass. Scene scale, anchors, occlusion, local IDs, hit areas and runtime placement remain outstanding.
