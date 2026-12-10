@@ -297,3 +297,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: dynamic state/text, accessible controls, responsive scaling, reduced motion and application integration.
+
+
+### 2026-12-10 — scene-flow UI and validation refresh
+- Added eight scene-flow UI skins and registered stable IDs in the canonical manifest.
+- Latest automated validation: 82 PNG, 5 WebP, 272 SVG, 20 WAV; 373 sourceFile references resolve with zero missing paths; 470 package files.
+- Dynamic UI state, accessibility and runtime integration remain outstanding.
