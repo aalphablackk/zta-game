@@ -145,3 +145,8 @@ Fifteen editable SVG sprites provide three visual tiers for computer setup, kitc
 ## UI frame starter batch — 2026-12-10
 
 Twelve editable SVG UI frame skins are prepared for panels, modals, buttons, tabs, inventory slots, progress meters, dialogue bubbles, notifications, achievements and item cards. XML validation and preview rendering pass. Scalable rendering, responsive layout, interactive/accessibility states and application integration remain outstanding.
+
+
+## NPC cast portrait expansion — 2026-12-10
+
+Twelve additional editable SVG NPC portrait illustrations are prepared for supporting roles. Combined with the earlier eight raster NPC portraits, the working library contains twenty portrait assets, not twenty complete NPC characters. Style normalization, named identity/relationship data, full-body art, expressions/animations and runtime integration remain outstanding.
