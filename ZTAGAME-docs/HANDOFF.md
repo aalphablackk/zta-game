@@ -584,3 +584,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, mechanic-family mapping, provenance, reuse and fallback metadata in `public/assets/minigames/backgrounds/manifest.json`; registered all twelve in the canonical manifest.
 - XML parsing passed for all twelve SVGs, and all twelve rendered successfully to PNG previews. A contact sheet and QA report are included.
 - These are background plates only. Foreground actors, props, targets, HUD, result states, accessibility and animation remain separate. Mobile safe-zone/crop checks and in-game integration are outstanding. Binary vector assets remain in the working package, not committed to GitHub.
+
+
+## 28. Housing progression room shell batch — 2026-12-10
+
+- Created seven editable 1600×900 SVG room shells for couch/temporary, shared room, rented room, starter apartment, improved apartment, house and mansion tiers.
+- Shells vary window scale, wall/floor finish, trim and room proportions; furniture is intentionally separate so the same bed, sofa, desk and storage assets can be reused across properties.
+- Added stable IDs, tier ordering, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all seven in the canonical asset manifest.
+- All seven SVGs parse as XML and declare 1600×900 viewBoxes. These are empty environment shells, not fully furnished scenes or functional upgrade states. Furniture footprints, object placement, renderer mapping, responsive crop and in-game review remain outstanding.
