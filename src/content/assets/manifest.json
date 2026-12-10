@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogueVersion": "1.1.0",
-  "status": "planned-catalogue",
+  "catalogueVersion": "1.2.0",
+  "status": "partial-generated-library",
   "policy": "Create each reusable asset once; reference it by stable ID. Saves store catalogue IDs, never URLs or file paths.",
   "renderer": {
     "name": "PixiJS",
@@ -48,7 +48,7 @@
     },
     {
       "id": "furniture",
-      "status": "prototype-only",
+      "status": "partial-generated-unintegrated",
       "subgroups": [
         "sleep",
         "seating",
@@ -433,5 +433,56 @@
       "fallbackAssetId"
     ],
     "rule": "Engine owns price, ownership, prerequisites and effects; artwork only communicates visible appearance. Upgrades must visibly change the scene."
+  },
+  "generatedBatch": {
+    "date": "2026-12-10",
+    "branch": "feature/phase-2-core-engine",
+    "referencePdf": "ZTA-Game-Experience-Visual-Direction-Updated.pdf",
+    "status": "generated-unintegrated",
+    "counts": {
+      "furnitureSprites": 16,
+      "additionalHomeObjectSprites": 20,
+      "environmentPlates": 1
+    },
+    "deliveryManifest": "public/assets/home/generated-object-manifest.json",
+    "notes": "Generated art is prepared for review; not runtime-integrated. Character/NPC production art, clothing layers, animation atlases, remaining environments, minigame atlases, UI and effects remain outstanding.",
+    "assetIds": [
+      "furniture-bed-starter",
+      "furniture-bed-improved",
+      "furniture-bed-premium",
+      "furniture-bed-luxury",
+      "furniture-sofa-starter",
+      "furniture-sofa-improved",
+      "furniture-sofa-premium",
+      "furniture-sofa-luxury",
+      "furniture-desk-starter",
+      "furniture-desk-study",
+      "furniture-desk-executive",
+      "furniture-desk-creative-workstation",
+      "furniture-wardrobe-starter",
+      "furniture-wardrobe-expanded",
+      "furniture-wardrobe-premium",
+      "furniture-wardrobe-walk-in",
+      "appliance-refrigerator-single",
+      "appliance-refrigerator-double",
+      "appliance-cooker-oven",
+      "appliance-microwave",
+      "appliance-air-fryer",
+      "kitchen-sink-counter",
+      "kitchen-cabinet-set",
+      "bathroom-vanity-sink",
+      "bathroom-glass-shower",
+      "bathroom-lit-mirror",
+      "bathroom-toilet",
+      "bathroom-bathtub",
+      "appliance-washing-machine",
+      "entertainment-media-console-tv",
+      "entertainment-speaker-system",
+      "decor-bookcase",
+      "decor-floor-lamp",
+      "decor-potted-plant",
+      "decor-area-rug",
+      "decor-window-curtains"
+    ]
   }
 }
