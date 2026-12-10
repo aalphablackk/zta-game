@@ -734,3 +734,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Ran a structural audit across all package JSON manifests: 26 JSON files parsed, 312 asset/document references checked and zero missing references after correcting the new idle/walk atlas paths.
 - Added `docs/ASSET_PACKAGE_REFERENCE_AUDIT.md` to the package.
 - ZIP integrity passed. This is a path/schema check only; visual, audio and runtime acceptance remain separate gates.
+
+
+## 44. Modular building facade starter batch — 2026-12-10
+
+- Added twelve editable 512×512 SVG facade modules: residential house, apartment block, office tower, university hall, hospital/clinic, gym, music venue, cafe, market hall, bank branch, garage/workshop and community center.
+- Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- XML parsing and preview rendering passed for all twelve.
+- These are facade modules only. Interiors, wall/door/window components, collision geometry, signage, location IDs and responsive scene composition remain outstanding.
