@@ -280,10 +280,7 @@ This milestone is the next experience proof after the existing engine foundation
 - [ ] Add responsive and accessibility checks for 320px, 390px, tablet and desktop.
 - [ ] Verify a complete home-only session in browser without requiring career progression or AI.
 - [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
-- [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
 - [ ] Add a small upgrade/furnishing progression design hook without implementing a full building editor.
-
-**Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.
 
 **Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.
 
