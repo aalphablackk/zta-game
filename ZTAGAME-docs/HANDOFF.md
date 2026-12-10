@@ -900,3 +900,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, equipment slots, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report in the canonical manifest/package.
 - XML parsing and preview rendering passed for all twelve.
 - Fit, anchor, occlusion, body/hair compatibility, clipping, parity and animation behavior remain outstanding.
+
+
+## 60. Mini-game background expansion — MG-13–MG-26 — 2026-12-10
+
+- Added fourteen 1600×900 SVG background plates for MG-13–MG-26 using the exact mechanic names and settings from MINIGAMES.md Section 14.1.
+- Fixed the expanded background manifest paths to resolve under `public/assets`, updated its count to 26, and registered all fourteen new IDs in the canonical asset manifest.
+- Combined mini-game visual coverage now includes 26 backgrounds and 26 foreground props.
+- XML parsing and preview rendering pass. These are visual assets only; the seven family engines, controls, accessible alternatives, deterministic scoring, outcomes and runtime behavior remain separate implementation work.
