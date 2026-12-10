@@ -1,94 +1,93 @@
 import Link from "next/link";
 
-const lifeAreas = [
-  { number: "01", title: "Find your rhythm", copy: "Build a day around your energy, priorities and the people who matter.", tone: "teal" },
-  { number: "02", title: "Take your chances", copy: "Step into work, creative moments and unexpected opportunities.", tone: "amber" },
-  { number: "03", title: "Become through living", copy: "Let choices shape your skills, relationships and the story ahead.", tone: "violet" },
+const moments = [
+  { time: "08:15", type: "THE EVERYDAY", title: "A morning to yourself", detail: "Rest, get ready, decide what deserves your energy.", mark: "01" },
+  { time: "13:40", type: "AN OPENING", title: "A chance worth taking", detail: "A new shift. A creative opportunity. A different route.", mark: "02" },
+  { time: "21:10", type: "THE PEOPLE", title: "A conversation that stays", detail: "Show up, listen, set a boundary or let someone in.", mark: "03" },
+];
+
+const paths = [
+  ["MAKE", "Find work that means something. Build a craft. Start again."],
+  ["CONNECT", "Meet people. Earn trust. Make room for the unexpected."],
+  ["BECOME", "Learn from the days that go right—and the ones that don't."],
 ];
 
 export default function HomePage() {
   return (
-    <main className="zta-site">
-      <header className="site-header">
-        <Link href="/" className="brand" aria-label="ZTA home">ZTA<span>.</span></Link>
-        <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#experience">The experience</a>
-          <a href="#possibilities">Possibilities</a>
-          <a href="#principles">Our approach</a>
+    <main className="game-site">
+      <header className="topbar">
+        <Link href="/" className="wordmark" aria-label="ZTA home">ZTA<span>®</span></Link>
+        <nav aria-label="Main navigation">
+          <a href="#world">THE WORLD</a>
+          <a href="#your-life">YOUR LIFE</a>
+          <a href="#about">ABOUT ZTA</a>
         </nav>
-        <span className="development-pill"><i /> IN DEVELOPMENT</span>
+        <span className="status">A GAME IN DEVELOPMENT</span>
       </header>
 
-      <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-copy">
-          <p className="eyebrow"><span>ZERO TO ALPHA</span> · A LIFE SIMULATION</p>
-          <h1 id="hero-title">Your life.<br /><em>Your next move.</em></h1>
-          <p className="hero-description">A world of people, possibilities and turning points. Shape your days, discover what matters and build a life that feels like yours.</p>
-          <div className="hero-actions">
-            <a className="primary-action" href="#experience">Explore the experience <span aria-hidden="true">↗</span></a>
-            <span className="quiet-note">A different kind of life sim.</span>
-          </div>
-          <div className="hero-footnote"><span className="pulse-dot" /> YOUR STORY HAS ROOM TO GROW</div>
+      <section className="opening" aria-labelledby="opening-title">
+        <div className="opening-meta"><span>AN OPEN-ENDED LIFE SIMULATION</span><span>EST. 2026&nbsp; / &nbsp;BUILD 001</span></div>
+        <div className="opening-title-wrap">
+          <p className="overline">THERE'S MORE THAN ONE WAY TO LIVE IT.</p>
+          <h1 id="opening-title">ZERO<br /><span>TO</span> ALPHA<span className="period">.</span></h1>
         </div>
-
-        <div className="world-stage" aria-label="Illustrated preview of a character looking out over a city at sunrise">
-          <div className="stage-topline"><span>01 / A WORLD OF POSSIBILITY</span><span>YOUR STORY, IN MOTION</span></div>
-          <div className="sun-glow" />
-          <div className="stage-window">
-            <div className="skyline skyline-back"><i /><i /><i /><i /><i /></div>
-            <div className="skyline skyline-front"><i /><i /><i /><i /><i /><i /></div>
-            <div className="window-light" />
-            <div className="character-shadow" />
-            <svg className="hero-character" viewBox="0 0 360 470" role="img" aria-label="Stylised character seen from behind, looking toward the city">
-              <defs>
-                <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3b9b91"/><stop offset="1" stopColor="#173f48"/></linearGradient>
-                <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#bd8060"/><stop offset="1" stopColor="#714535"/></linearGradient>
-              </defs>
-              <path d="M118 164 C99 188 71 223 54 283 L22 470 H340 L304 284 C290 223 261 187 232 164Z" fill="url(#jacket)" />
-              <path d="M122 160 C131 190 148 211 178 226 C207 211 225 188 234 160 L217 137 H139Z" fill="#1b4e55"/>
-              <path d="M139 116 C139 72 151 42 181 42 C214 42 230 73 225 121 L218 168 C212 194 195 211 179 211 C161 211 144 191 139 165Z" fill="url(#skin)"/>
-              <path d="M133 115 C126 71 144 23 184 22 C228 22 245 60 229 119 L216 98 C199 91 179 77 167 61 C160 84 148 100 133 115Z" fill="#171b27"/>
-              <path d="M151 157 C166 175 194 177 211 157" fill="none" stroke="#56372f" strokeWidth="5" strokeLinecap="round"/>
-              <path d="M180 225 L179 470 M107 252 L160 310 M253 250 L199 310" stroke="#9be2c8" strokeOpacity=".3" strokeWidth="3" fill="none"/>
-              <path d="M142 222 L180 258 L216 222" fill="none" stroke="#d7b18a" strokeOpacity=".55" strokeWidth="3"/>
-            </svg>
-            <div className="stage-caption"><span className="caption-mark" /> A NEW DAY IS WAITING</div>
-          </div>
-          <div className="floating-note note-time"><span className="note-icon">◷</span><span><small>MAKE IT YOURS</small><strong>One day at a time</strong></span></div>
-          <div className="floating-note note-choice"><span className="note-icon amber-icon">↗</span><span><small>THE NEXT CHAPTER</small><strong>More than one way forward</strong></span></div>
-          <div className="stage-index">ZTA <span>—</span> 001</div>
+        <div className="opening-bottom">
+          <p className="opening-description">Make a life, not just a character sheet. Find your people, take your chances and see where your choices lead.</p>
+          <a href="#world" className="discover-link"><span>DISCOVER THE WORLD</span><b>↓</b></a>
+          <div className="edition-note"><span className="edition-line" /> <span>YOUR STORY IS STILL BEING WRITTEN</span></div>
         </div>
+        <div className="side-index" aria-hidden="true">Z / 001</div>
       </section>
 
-      <section className="experience-strip" id="experience">
-        <div className="strip-intro"><span className="section-kicker">THE EXPERIENCE</span><h2>Life doesn't happen<br />in a menu.</h2></div>
-        <p>It happens in the moments between plans. The shift that tests you. The conversation that changes things. The chance you almost let pass.</p>
-        <div className="strip-stats"><span>CHOICES <b>→</b></span><span>CONSEQUENCES <b>→</b></span><span>GROWTH <b>↗</b></span></div>
+      <section className="world-section" id="world">
+        <div className="section-topline"><span>01 — THE WORLD</span><span>EVERY DAY OPENS A NEW DOOR</span></div>
+        <div className="world-intro">
+          <h2>Life doesn't<br /><i>follow a script.</i></h2>
+          <p>Some days are about getting somewhere. Others are about who you meet along the way. In ZTA, the small moments matter as much as the big ones.</p>
+        </div>
+        <div className="dayline" aria-label="Examples of moments in a day">
+          {moments.map((moment) => (
+            <article className="day-moment" key={moment.mark}>
+              <div className="moment-top"><span>{moment.mark}</span><span>{moment.time}</span></div>
+              <div className="moment-rule" />
+              <p className="moment-type">{moment.type}</p>
+              <h3>{moment.title}</h3>
+              <p className="moment-detail">{moment.detail}</p>
+            </article>
+          ))}
+        </div>
+        <p className="section-footnote">A DAY ISN'T A CHECKLIST. IT'S A SERIES OF CHOICES.</p>
       </section>
 
-      <section className="possibilities-section" id="possibilities">
-        <div className="section-heading">
-          <div><span className="section-kicker">A LIFE WITH MANY DIRECTIONS</span><h2>There is no single<br /><em>way to become.</em></h2></div>
-          <p>Work, create, connect, recover, take a chance. Your life is made from all of it—not one score or one destination.</p>
-        </div>
-        <div className="possibility-list">
-          {lifeAreas.map((area) => (
-            <article className={`possibility-row ${area.tone}`} key={area.number}>
-              <span className="row-number">{area.number}</span>
-              <h3>{area.title}</h3>
-              <p>{area.copy}</p>
-              <span className="row-arrow" aria-hidden="true">↗</span>
+      <section className="life-section" id="your-life">
+        <div className="section-topline"><span>02 — YOUR LIFE</span><span>NO FIXED DESTINATION</span></div>
+        <div className="life-heading"><h2>Choose what<br />comes <i>next.</i></h2><p>Build a career, make something, grow closer to someone, or take a step back. Your direction can change as you do.</p></div>
+        <div className="path-list">
+          {paths.map(([label, description], index) => (
+            <article className="path-item" key={label}>
+              <span className="path-number">0{index + 1}</span>
+              <h3>{label}</h3>
+              <p>{description}</p>
+              <span className="path-symbol" aria-hidden="true">↗</span>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="principles-section" id="principles">
-        <div className="principle-orbit"><span className="orbit-core">ZTA</span><i /><i /><i /></div>
-        <div className="principle-copy"><span className="section-kicker">BUILT AROUND YOU</span><h2>Progress without<br /><em>pressure.</em></h2><p>There is space to pause, change direction and begin again. Setbacks are part of the story—not the end of it. Your path should build confidence, not demand perfection.</p></div>
+      <section className="manifesto" id="about">
+        <div className="manifesto-mark">ZTA<span>®</span></div>
+        <div className="manifesto-copy">
+          <p className="overline">03 — WHAT WE BELIEVE</p>
+          <h2>There is no<br />perfect run.<br /><i>Just your life.</i></h2>
+          <p>Progress isn't always a promotion or a bigger number. Sometimes it's showing up. Sometimes it's knowing when to stop. ZTA is being built around the freedom to find your own measure of a life well lived.</p>
+        </div>
       </section>
 
-      <footer className="site-footer"><Link href="/" className="brand">ZTA<span>.</span></Link><span>ZERO TO ALPHA · YOUR LIFE, YOUR WAY</span><span className="footer-status"><i /> THE WORLD IS TAKING SHAPE</span></footer>
+      <footer className="bottom">
+        <Link href="/" className="wordmark">ZTA<span>®</span></Link>
+        <span>ZERO TO ALPHA — A LIFE SIMULATION</span>
+        <span className="bottom-status">IN DEVELOPMENT · 2026</span>
+      </footer>
     </main>
   );
 }
