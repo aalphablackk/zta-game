@@ -473,3 +473,9 @@
 - Added twelve editable SVG surface tiles (six wall finishes and six floor finishes).
 - Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Seamless tiling and in-room visual review remain outstanding.
+
+
+## 2026-12-10 — Home interior architecture modules
+- Added eight editable SVG door, window, staircase and room-divider modules.
+- Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
+- XML and preview checks passed. Room fit and navigation validation remain outstanding.
