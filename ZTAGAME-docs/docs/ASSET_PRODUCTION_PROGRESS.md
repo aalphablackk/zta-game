@@ -238,3 +238,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added source sheet, per-frame manifest, contact sheet and QA report.
 - Verified all frame and atlas PNGs decode and preserve alpha; refreshed ZIP v4 and verified archive integrity.
 - Not complete: visual gait/foot-contact review, female character animation, run/sit/work/interact/sleep/talk states, rig mapping and runtime integration.
+
+
+### 2026-12-10 — city environment prop starter batch
+- Added twenty editable 512×512 SVG modular props for public spaces, transport, education, healthcare, business and venues.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered all twenty in the canonical manifest.
+- XML parsing and preview rendering passed for all twenty.
+- Not complete: scene scale/anchors, occlusion, local IDs, hit areas, placement and runtime integration.
