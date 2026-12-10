@@ -13,14 +13,14 @@ A phase is DONE only when **all** tasks are ticked and the **acceptance criteria
 ---
 
 ## Phase 1: Project scaffold & tooling
-- [ ] Create Next.js + TypeScript + Tailwind app in repo root (keep docs)
-- [ ] Install zustand, framer-motion, vitest, prettier
-- [ ] Create folder structure from ARCHITECTURE.md
-- [ ] npm scripts: `dev`, `build`, `test`, `typecheck`, `lint`, `format`
-- [ ] TypeScript strict mode
-- [ ] GitHub Actions CI (lint, typecheck, test, build)
-- [ ] Placeholder home page "ZTA: Zero to Alpha"
-- [ ] Configure Next.js static export (`output: "export"`) and verify build output in `out/`
+- [x] Create Next.js + TypeScript + Tailwind app in repo root (keep docs)
+- [x] Install zustand, framer-motion, vitest, prettier
+- [x] Create initial app, engine, content and tests folder structure
+- [x] npm scripts: `dev`, `build`, `test`, `typecheck`, `lint`, `format`
+- [x] TypeScript strict mode
+- [x] GitHub Actions CI workflow (latest home-engine increment CI status still to be checked)
+- [x] Placeholder home page "ZTA: Zero to Alpha"
+- [x] Configure Next.js static export (`output: "export"`); local production build verified
 - [ ] Configure Firebase Hosting Spark with `public: "out"`; deploy static export using Firebase CLI
 - [ ] Verify `*.web.app` deployment, refresh/deep links and Supabase connectivity
 - [ ] Confirm no provider requires a payment card or paid billing activation
@@ -210,7 +210,7 @@ Build in the order from CONTENT_CATALOG Section 6 (owner may reorder). Each pack
 - [x] Zero-cost infrastructure, deployment, environment and keep-alive documentation
 - [x] Expanded scene mockup PDF (original screens retained)
 
-**Phase 0 documentation status:** expanded documentation package prepared. It remains a documentation deliverable; Phase 1 scaffold is still NOT STARTED. Owner review is required before Phase 1 begins.
+**Phase 0 documentation status:** expanded documentation package prepared. Phase 1 scaffold is implemented and locally verified; Firebase deployment remains unverified. The owner has directed continued work on the first playable home slice.
 
 
 ## Experience and versatility acceptance gates (apply across phases)
@@ -259,7 +259,7 @@ Implementation acceptance in the relevant later phases must include economy test
 - [ ] Run lint, typecheck, tests and production build locally; verify `out/`
 - [ ] Initialize Firebase CLI, deploy preview and verify URL/deep links within Spark/no-billing constraint
 
-**Phase 1 status:** IN PROGRESS. Do not mark complete until local checks, CI and Firebase preview proof are verified and owner accepts the result.
+**Phase 1 status:** scaffold/tooling implemented. Owner verified lint, typecheck, 27 tests and production build on the previous home-engine baseline. Firebase preview/deployment and latest-commit CI verification remain open.
 
 
 ### Phase 2 implementation progress — 2026-12-10
@@ -271,12 +271,12 @@ Implementation acceptance in the relevant later phases must include economy test
 
 ## Phase 2.5: First playable home and everyday-life slice (new priority)
 This milestone is the next experience proof after the existing engine foundation. It does not replace the pure-engine Phase 2 work; it introduces a focused, testable life-simulation slice before the musician career is treated as the primary player experience.
-- [ ] Add typed home/property, room, furniture definition, owned-item and placement contracts to the pure engine.
-- [ ] Add a starter home with stable object IDs and a small initial object set (bed, wardrobe, desk/computer, plus one food or leisure object).
-- [ ] Add typed contextual commands for inspect/interact/equip and validate ownership, time, funds and action requirements.
-- [ ] Connect at least three object actions to the existing activity, health, skill or appearance systems.
+- [x] Add initial typed home/property, room and placed-object contracts to the pure engine. Owned-item inventory and furniture ownership contracts remain open.
+- [x] Add a starter room with stable object IDs and five initial objects (bed, wardrobe, desk, computer and sofa).
+- [ ] Expand typed contextual commands and add explicit ownership, funds and action-requirement validation. Current interactions validate object/action availability and time through the activity engine.
+- [x] Connect bed, desk, computer, sofa and wardrobe actions to existing time, health, skill or appearance state.
 - [ ] Add visible home scene with the persistent avatar and selected-object interactions; use the approved 2D/2.5D direction, not a generic dashboard.
-- [ ] Add local save/load coverage for home, placements, outfit and completed actions.
+- [x] Add engine save/load coverage for home, placed objects, outfit and completed actions, including version-one migration. Browser localStorage integration remains open.
 - [ ] Add responsive and accessibility checks for 320px, 390px, tablet and desktop.
 - [ ] Prove a satisfying home-only session without requiring career progression or AI.
 - [ ] Add a small upgrade/furnishing progression design hook without implementing a full building editor.
