@@ -26,3 +26,8 @@ Status: generated-unintegrated; not runtime-integrated.
 - Binary PNGs are prepared in the working asset package and are not yet committed to this repository.
 
 Do not mark these assets production-approved until the manual visual review, repository placement, runtime loading, fallback and responsive scene checks pass.
+
+## Derived portraits
+- Eight 256×256 transparent portrait crops were created from the eight full-body bases for character-selector, profile-card and social-list reuse.
+- Each portrait records its source base through `derivedFrom` in the canonical asset manifest. These crops are not additional identities.
+- Automated checks also confirmed the expected portrait dimensions, non-empty alpha bounds and fully transparent canvas corners.
