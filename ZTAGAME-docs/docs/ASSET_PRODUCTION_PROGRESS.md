@@ -207,3 +207,8 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, role labels, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - Automated XML parsing and PNG preview rendering passed.
 - The library now contains 20 NPC portrait assets counting the earlier raster batch; this is not 20 completed NPC characters. Style normalization, identity data, full-body sprites and runtime integration remain outstanding.
+
+
+### 2026-12-10 — NPC roster completeness index
+- Added a 20-slot role-based NPC portrait index and canonical manifest pointer.
+- Added an explicit status report listing the missing profile fields and art/runtime requirements. Portrait files alone do not qualify an NPC as complete.
