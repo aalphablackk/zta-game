@@ -231,3 +231,10 @@
 - Prepared eight transparent 384×384 NPC portrait assets with stable IDs, a batch manifest, contact sheet and QA report.
 - Registered the batch in the canonical asset manifest for dialogue, relationships, career scenes and events.
 - These are supporting-cast portrait starters only; the full named NPC cast, full-body sprites, expression sets, runtime integration and manual visual approval remain outstanding.
+
+
+## 2026-12-10 — Environment plates and gameplay icon families
+- Added four 1536×864 WebP scene plates for a residential street, music studio, public library and modern gym.
+- Added 31 project-authored SVG icons covering the twelve documented minigame mechanics, eleven career archetypes and eight VFX/feedback states.
+- Registered batch metadata in the canonical manifest and added per-family manifests plus automated QA documentation.
+- Binary assets remain generated-unintegrated; manual visual review, renderer loading and in-game acceptance are outstanding.
