@@ -190,3 +190,8 @@ All 26 package JSON files parse successfully. A total of 312 asset/document refe
 ## Modular building facade batch — 2026-12-10
 
 Twelve editable SVG building-front modules are prepared for residential, apartment, office, university, hospital, gym, music venue, cafe, market, bank, garage and community locations. XML validation and preview rendering pass. Interiors, modular architecture parts, collision geometry, signage, location IDs and runtime composition remain outstanding.
+
+
+## UI state indicator batch — 2026-12-10
+
+Eight editable SVG indicators are prepared for owned, equipped, locked, disabled, error, success, warning and loading states. XML validation and preview rendering pass. Contrast, semantic labels, non-color cues, focus/reduced-motion behavior and application integration remain outstanding.
