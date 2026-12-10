@@ -343,3 +343,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, expanded per-family manifest, contact sheet and QA report; registered all fourteen in the canonical manifest.
 - Automated XML parsing and preview rendering passed.
 - Not complete: shared family engines, accessible controls, deterministic scoring, scene/outcome mapping and runtime integration.
+
+
+### 2026-12-10 — mini-game prop catalogue reconciliation
+- Confirmed and registered visual prop assets for all 26 documented mini-game mechanics (MG-01–MG-26), using exact names from MINIGAMES.md.
+- Current validation: 82 PNG, 5 WebP, 325 SVG, 20 WAV; 426 sourceFile references resolve with zero missing paths; 538 package files.
+- Not complete: playable family engines, accessible controls, deterministic scoring, outcomes and runtime integration.
