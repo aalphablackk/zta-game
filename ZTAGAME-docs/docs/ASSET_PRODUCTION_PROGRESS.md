@@ -95,3 +95,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifests and an automated QA report; registered both batches in the canonical manifest.
 - Automated checks: all environment images decode at the expected dimensions; all SVGs parse and expose the expected viewBox.
 - Not complete: visual design review, renderer integration, game data/event mapping, fallbacks, accessibility and responsive in-game QA. Binary files remain in the working package.
+
+
+### 2026-12-10 — career props, inventory and life-system icon batch
+- Added 33 project-authored 256×256 SVGs: 11 career props, 16 inventory objects and 6 life-system symbols.
+- Registered stable IDs and batch metadata in the canonical manifest; added a per-family manifest.
+- XML parsing succeeded for all 74 SVG assets in the working package; the new batch uses a 256×256 viewBox.
+- Not complete: UI integration, engine/content ID mapping, contrast/accessibility review, responsive use and in-game visual acceptance.
