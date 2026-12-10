@@ -317,3 +317,10 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - Local lint, typecheck, Vitest, build and 30-day simulation have **not** yet been run on this branch. No completion or coverage claim is made.
 - Phase 2 remains IN PROGRESS. Remaining acceptance work includes formal event/requirement/reward contracts, save migrations, 30-day bot simulation, coverage target, full scene pacing/mercy/auto-resolve, A3–A11 archetypes, HustlePack validation and semantic duplicate review.
 - Next action: owner checks out this branch and runs the full local validation commands; fix any failures before continuing the Phase 2 acceptance gates.
+
+
+### Canonical avatar reference alignment — 2026-12-10
+- Re-opened pages 2–4 of the canonical four-page visual PDF before finalising the starter avatar defaults.
+- The concept art depicts young-adult, stylised characters in expressive streetwear: male avatar with dark curly/afro hair and charcoal hoodie; female avatar with long braids and violet hoodie; both with dark/medium-deep skin presentation. The same visual language carries into home, performance, work, relationship and wardrobe scenes.
+- Updated the starter appearance IDs to use an afro for the Male base, braids for the Female base, medium-deep skin default, and distinct charcoal/violet hoodie starter tops with shared joggers and sneakers. This matches the approved concept direction while keeping all appearance choices cosmetic.
+- These are stable content IDs and appearance defaults, not finished image assets. Do not draw a generic avatar or claim the PDF art has been wired into the renderer. The next character presentation work must create/import matching layered avatar assets for both bases and keep them consistent across scenes and wardrobe.
