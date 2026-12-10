@@ -774,3 +774,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; added all eight to the canonical manifest.
 - XML parsing and preview rendering passed for all eight.
 - Face geometry, anchor/scale, skin-tone fit, parity, occlusion and animation compatibility remain outstanding.
+
+
+## 49. Facial-hair and validation refresh — 2026-12-10
+
+- Added eight facial-hair SVG customization overlays and registered stable IDs in the canonical manifest.
+- Latest working package validation: 82 PNG, 5 WebP, 264 SVG and 20 WAV files; 365 manifest sourceFile references resolve with zero missing paths; 459 total package files.
+- Automated checks pass. Face/rig fit and manual art acceptance remain outstanding.
