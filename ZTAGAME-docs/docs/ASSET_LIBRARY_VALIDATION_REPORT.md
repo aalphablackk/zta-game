@@ -77,3 +77,13 @@ The 26 mini-game prop assets now cover MG-01–MG-26, using the exact supplement
 - 564 files total, including assets, source sheets, previews, manifests and QA documentation.
 
 This snapshot includes the 26 mini-game prop visuals, eight location interiors, thirteen home living props, twelve wall/floor materials and eight home architecture modules. Automated checks are not manual art approval or runtime acceptance.
+
+
+## Latest full package validation — 2026-12-10
+
+- 82 PNG decoded; 5 WebP decoded; 395 SVG files parsed as XML; 20 WAV files passed header/sample checks.
+- 557 manifest sourceFile references checked; zero missing.
+- 626 package files total.
+- Mini-game visual coverage includes all 26 documented mechanics: 26 background plates and 26 foreground props.
+
+The expanded MG-13–MG-26 background manifest paths were corrected to resolve beneath `public/assets`. All are visual assets only; playable mechanics and runtime behavior remain engine-owned.
