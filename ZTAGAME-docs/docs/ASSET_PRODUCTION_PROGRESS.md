@@ -303,3 +303,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added eight scene-flow UI skins and registered stable IDs in the canonical manifest.
 - Latest automated validation: 82 PNG, 5 WebP, 272 SVG, 20 WAV; 373 sourceFile references resolve with zero missing paths; 470 package files.
 - Dynamic UI state, accessibility and runtime integration remain outstanding.
+
+
+### 2026-12-10 — home living furniture expansion
+- Added thirteen editable 512×512 SVG home objects across dining, bedside, desk/computing, storage and living-room families.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered all thirteen in the canonical manifest.
+- XML parsing and PNG preview rendering passed.
+- Not complete: perspective normalization, footprints, scale/anchors, occlusion, hit areas, housing-tier placement and runtime review.
