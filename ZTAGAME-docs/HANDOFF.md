@@ -115,6 +115,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 | 0 | Foundation, game design and documentation | 🟦 Expanded package prepared; owner review/acceptance pending |
 | 1 | Project scaffold and tooling | 🟨 Implemented locally; Firebase deployment verification open |
 | 2 | Core pure TypeScript simulation engine | 🟨 In progress; local baseline verified, acceptance work open |
+| 2.5 | First playable home and everyday-life slice | 🟨 First room UI and local save wiring implemented; owner verification pending |
 | 3 | Path Line system | ⬜ NOT STARTED |
 | 4 | Musician vertical slice and first scenes | ⬜ NOT STARTED |
 | 5 | Musician full career and career pivot | ⬜ NOT STARTED |
@@ -127,7 +128,8 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 | 12 | Social features | ⬜ NOT STARTED |
 | 13 | Balance, PWA, accessibility, analytics and launch | ⬜ NOT STARTED |
 
-| 2.5 | First playable home and everyday-life slice | 🟨 Engine foundation in progress; playable UI not started |\n\nThe roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
+
+The roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
 
 ## 6. Documentation deliverables in this package
 
@@ -150,12 +152,12 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 
 ## 7. Next actions
 
-1. Owner reviews the 688-record planning inventory (two separate 344-record catalogues), the 26-type mini-game library, and the canonical four-page visual PDF before Phase 1.
-2. Resolve the remaining owner questions in Section 8 or explicitly accept the documented defaults.
-3. Run the documentation/content validation checklist in Section 9; correct any contradictions discovered.
-4. Confirm the zero-cost signup constraints against the owner's actual Firebase, Supabase and Cloudflare account onboarding screens before creating any resources.
-5. Only after owner approval, begin Phase 1 scaffold in a new Git branch, preserving all docs and the `src/content/event_catalog.json` catalogue.
-6. Keep the engine independently testable without cloud credentials; do not delay the first local prototype for the heartbeat service.
+1. Pull the latest feature/phase-2-core-engine branch and run the full local verification suite before accepting the starter-room increment.
+2. Exercise new-game creation, Male/Female avatar selection, all five room objects, action preview and confirmation, save/reload, corrupted-save recovery and reset behaviour in a real browser.
+3. Verify the room at 320, 360, 390, 768, 1024 and 1440 CSS px; test keyboard and touch, and check reduced-motion behaviour.
+4. Fix every lint, type, test, build, runtime and UX issue before expanding the room or adding more life systems.
+5. Continue hardening save validation and the home interaction contract; keep the engine independently testable without cloud credentials.
+6. Do not create cloud resources, deploy or merge as part of this milestone.
 
 ## 8. Remaining owner decisions
 
@@ -361,4 +363,19 @@ The first home-engine increment has now been added on `feature/phase-2-core-engi
 This is a first engine increment, not yet a playable visual home. The room renderer, object selection UI, local browser storage integration, food/hunger system, furniture placement and upgrade loop remain outstanding. Do not describe the home slice as complete until those parts and the acceptance criteria in `docs/HOME_SIMULATION.md` are met.
 
 **Next:** run local lint/typecheck/tests/build. If green, implement the responsive starter-room scene and wire its object selection/actions to this engine module. Expand tests before adding more objects.
-\n\n### Session 12: 2026-12-10, ChatGPT\n- Owner pulled commit `6aad80e` on `feature/phase-2-core-engine`; local ESLint, TypeScript, 27 tests and Next.js production build all passed.\n- Reviewed the home engine, persistence specification and character customization requirements. Identified that pre-home schema-version-1 saves would be rejected because the loader required `home`.\n- Added schema version 2 migration for version-1 saves, preserving existing progress and existing home data; legacy saves without home receive the canonical starter home.\n- Centralized starter-home creation and made both starter hoodie options available to either avatar base, preserving wardrobe parity. Added migration and both-avatar wardrobe tests.\n- Latest save-migration changes are committed on `feature/phase-2-core-engine`; owner must pull and run the full local verification suite before these changes are considered verified.\n- Next: reconcile roadmap checkboxes against verified implementation, then build the illustrated interactive starter room and local persistence UI.\n\n\n### Session 13: 2026-12-10, ChatGPT\n- Owner pulled the save-migration/wardrobe hardening commit `6f0ffd6` on `feature/phase-2-core-engine`.\n- Owner verified `npm run lint`, `npm run typecheck`, `npm test` (5 files, 29 tests) and `npm run build`; all passed. Static output currently contains `/` and `/_not-found`.\n- Confirmed the app route is still a product-development placeholder; no playable home UI, character renderer or browser-local save integration exists yet.\n- Next implementation increment is the first responsive, interactive starter-room presentation, built against the home engine and the approved 2D/2.5D direction.\n
+
+
+### Session 12: 2026-12-10, ChatGPT
+- Owner pulled commit `6aad80e` on `feature/phase-2-core-engine`; local ESLint, TypeScript, 27 tests and Next.js production build all passed.
+- Reviewed the home engine, persistence specification and character customization requirements. Identified that pre-home schema-version-1 saves would be rejected because the loader required `home`.
+- Added schema version 2 migration for version-1 saves, preserving existing progress and existing home data; legacy saves without home receive the canonical starter home.
+- Centralized starter-home creation and made both starter hoodie options available to either avatar base, preserving wardrobe parity. Added migration and both-avatar wardrobe tests.
+- Latest save-migration changes are committed on `feature/phase-2-core-engine`; owner must pull and run the full local verification suite before these changes are considered verified.
+- Next: reconcile roadmap checkboxes against verified implementation, then build the illustrated interactive starter room and local persistence UI.
+
+
+### Session 13: 2026-12-10, ChatGPT
+- Owner pulled the save-migration/wardrobe hardening commit `6f0ffd6` on `feature/phase-2-core-engine`.
+- Owner verified `npm run lint`, `npm run typecheck`, `npm test` (5 files, 29 tests) and `npm run build`; all passed. Static output currently contains `/` and `/_not-found`.
+- Confirmed the app route is still a product-development placeholder; no playable home UI, character renderer or browser-local save integration exists yet.
+- Next implementation increment is the first responsive, interactive starter-room presentation, built against the home engine and the approved 2D/2.5D direction.
