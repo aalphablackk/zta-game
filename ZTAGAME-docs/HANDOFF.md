@@ -464,3 +464,20 @@ A first original empty starter-room background plate has been generated at 1600Ã
 The CSS scene references the room plate path and hides the previous fake CSS wall/window/poster/plant/floor/rug decoration. The asset ZIP still needs to be extracted into the repository root by the owner; it has not been committed as a binary asset. Current avatar and furniture are still prototypes. PixiJS dependency/lockfile and runtime integration are outstanding; do not claim PixiJS is installed or rendering.
 
 Next: owner extracts the art pack, then integrate PixiJS with a responsive scene container, independent furniture sprites and hit regions, character sprite assets and engine-dispatched selection. Verify asset load/fallback, reduced motion, touch/keyboard, saves, all tests and build. Do not expand other gameplay systems before owner visual approval.
+
+
+## 17. Owner verification and lint correction â€” 2026-12-10
+
+After pulling `eb54548`, the owner reported:
+- `npm run typecheck`: passed.
+- `npm test`: passed, 5 files / 30 tests.
+- `npm run build`: passed; static routes `/` and `/_not-found`.
+- `npm run lint`: failed on one `react/no-unescaped-entities` apostrophe in the introductory life-hub paragraph at `src/app/game-client.tsx:188`.
+
+The apostrophe is now escaped as `&rsquo;` in commit `f160c61b81357d1f9da742e5e851d9b1c8235038`. Owner must pull and rerun lint. The other three checks were reported passing on the preceding commit; they have not yet been rerun against this one-line correction.
+
+The owner also shared a root directory listing with `public` and `docs` folders. That listing alone does not prove the art pack was extracted correctly. Confirm the exact files exist:
+- `public\assets\world\starter-room-background.webp`
+- `docs\art\visual-reference-life-hub.webp`
+
+PixiJS remains selected but not installed or integrated. The current art background is not accepted until its exact path, browser rendering, fallback, responsive crop and visual quality are verified. Keep work on `feature/phase-2-core-engine`; continue documenting every visual change and test result.
