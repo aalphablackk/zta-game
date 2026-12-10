@@ -347,3 +347,16 @@ This section supersedes stale status statements earlier in this handoff that say
 6. Reassess remaining Phase 2 engine acceptance work; do not claim a phase complete based only on passing starter tests.
 
 Update this handoff, `docs/CHANGELOG.md` and `docs/DECISIONS.md` before ending each substantial work session.
+
+
+## 13. Home engine implementation update — 2026-12-10
+
+The first home-engine increment has now been added on `feature/phase-2-core-engine`:
+- `GameState` includes a typed `home` model with a starter property, one room and five stable object instances.
+- `src/engine/home.ts` defines contextual actions for bed, wardrobe, desk, computer and sofa. Timed actions delegate to `performActivity`; wardrobe outfit changes do not consume time.
+- `src/engine/save.ts` rejects saves missing valid home structure.
+- `tests/home.test.ts` covers initial home, rest, learning, creative activity, outfit changes, invalid interactions and save round-trip.
+
+This is a first engine increment, not yet a playable visual home. The room renderer, object selection UI, local browser storage integration, food/hunger system, furniture placement and upgrade loop remain outstanding. Do not describe the home slice as complete until those parts and the acceptance criteria in `docs/HOME_SIMULATION.md` are met.
+
+**Next:** run local lint/typecheck/tests/build. If green, implement the responsive starter-room scene and wire its object selection/actions to this engine module. Expand tests before adding more objects.
