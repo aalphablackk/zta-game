@@ -820,3 +820,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, family mapping, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all eight.
 - These are environment plates, not complete interactive locations. Modular furniture/props, NPCs, entry points, collision/navigation, lighting/time variants, responsive safe zones and runtime integration remain outstanding.
+
+
+## 53. Character face feature layer batch — 2026-12-10
+
+- Added eighteen editable 512×512 SVG facial feature layers: eight eye/brow styles, four nose shapes and six mouth styles.
+- Added per-group manifests, contact sheet and QA report; registered all eighteen stable IDs in the canonical manifest.
+- XML parsing and preview rendering passed for all eighteen.
+- These are feature concepts, not fitted face-rig parts. Canonical face geometry, skin-tone shading, anchor/scale, parity, occlusion and animation compatibility remain outstanding.
