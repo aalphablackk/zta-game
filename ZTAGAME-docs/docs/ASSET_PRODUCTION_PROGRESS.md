@@ -336,3 +336,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered all thirteen in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: footprints, anchors, depth order, hit areas, collision/placement compatibility and runtime integration.
+
+
+### 2026-12-10 — expanded mini-game prop coverage (MG-13–MG-26)
+- Added fourteen editable SVG mechanic props based on the exact supplemental type names in MINIGAMES.md.
+- Added stable IDs, expanded per-family manifest, contact sheet and QA report; registered all fourteen in the canonical manifest.
+- Automated XML parsing and preview rendering passed.
+- Not complete: shared family engines, accessible controls, deterministic scoring, scene/outcome mapping and runtime integration.
