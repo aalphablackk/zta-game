@@ -766,3 +766,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Updated the canonical asset manifest and per-family manifests; added QA reports and preview sheets for the new visual families.
 - Latest package validation: 82 PNG, 5 WebP, 256 SVG and 20 WAV files; 357 manifest sourceFile references resolve with zero missing paths; 448 package files total.
 - Automated file checks pass. All assets remain generated-unintegrated pending manual art/audio review and runtime acceptance.
+
+
+## 48. Facial hair customization layer batch — 2026-12-10
+
+- Added eight editable 512×512 SVG facial-hair overlays: short beard, full beard, goatee, stubble, classic/curl moustache, chin strap and sideburns.
+- Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; added all eight to the canonical manifest.
+- XML parsing and preview rendering passed for all eight.
+- Face geometry, anchor/scale, skin-tone fit, parity, occlusion and animation compatibility remain outstanding.
