@@ -304,3 +304,11 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - `npm run build` passed and statically prerendered `/` and `/_not-found`.
 - `npm run lint` found one Next.js rule violation from a plain anchor on the home route. Replaced it with `next/link`; re-run lint to confirm.
 - `package-lock.json` should now exist locally after npm install. Owner must commit and push it to this feature branch after pulling latest changes; do not overwrite the branch with a stale local checkout.
+
+
+### Landing page visual redesign — 2026-12-10
+- Replaced the initial text-and-card placeholder with a more expressive, responsive ZTA introduction: illustrated city-at-dawn character scene, clear experience narrative, life-direction themes and progress-without-pressure positioning.
+- Added responsive scene composition, distinct teal/amber/violet accents, anchor navigation, focus-visible styling and reduced-motion handling.
+- The illustration is an original inline SVG/CSS composition, not a production character asset. Gameplay systems remain unimplemented; the page labels the project as in development.
+- Work is isolated on `feature/landing-page-experience-redesign`; it does not modify `main` or the Phase 1 foundation branch.
+- Owner must pull this branch and run lint, typecheck, tests and static build before updating the Firebase preview.
