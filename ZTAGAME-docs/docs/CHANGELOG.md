@@ -379,3 +379,9 @@
 - Added twelve editable SVG building-front modules for residential, office, education, healthcare, gym, entertainment, retail, financial, workshop and community locations.
 - Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
 - XML and preview checks passed. Interiors and scene composition remain outstanding.
+
+
+## 2026-12-10 — UI state indicator starters
+- Added eight editable SVG state indicators for owned, equipped, locked, disabled, error, success, warning and loading.
+- Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Accessibility and app integration remain outstanding.
