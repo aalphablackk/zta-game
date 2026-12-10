@@ -1,0 +1,262 @@
+{
+  "batch": "career-scene-props-11",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 11,
+  "assets": [
+    {
+      "id": "career-prop-guitar",
+      "archetype": "Craft & Release",
+      "sourceFile": "public/assets/careers/props/career-prop-guitar.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-microphone-stand",
+      "archetype": "Performance & Stage",
+      "sourceFile": "public/assets/careers/props/career-prop-microphone-stand.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-trophy",
+      "archetype": "Competition Ladder",
+      "sourceFile": "public/assets/careers/props/career-prop-trophy.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-storefront",
+      "archetype": "Enterprise",
+      "sourceFile": "public/assets/careers/props/career-prop-storefront.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-tool-case",
+      "archetype": "Client & Service",
+      "sourceFile": "public/assets/careers/props/career-prop-tool-case.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-study-books",
+      "archetype": "Study & Certification",
+      "sourceFile": "public/assets/careers/props/career-prop-study-books.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-microscope",
+      "archetype": "Research & Discovery",
+      "sourceFile": "public/assets/careers/props/career-prop-microscope.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-megaphone",
+      "archetype": "Campaign & Influence",
+      "sourceFile": "public/assets/careers/props/career-prop-megaphone.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-rank-shield",
+      "archetype": "Rank & Mission",
+      "sourceFile": "public/assets/careers/props/career-prop-rank-shield.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-market-terminal",
+      "archetype": "Market & Portfolio",
+      "sourceFile": "public/assets/careers/props/career-prop-market-terminal.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    },
+    {
+      "id": "career-prop-creator-camera",
+      "archetype": "Audience & Platform",
+      "sourceFile": "public/assets/careers/props/career-prop-creator-camera.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "career-scene-prop",
+      "provenance": "Project-authored original SVG career prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "career-scenes",
+        "career-minigames",
+        "inventory-previews"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-prop"
+    }
+  ],
+  "notes": "One larger scene prop per documented career archetype. Additional career-specific prop variations and functional scene interactions remain outstanding."
+}

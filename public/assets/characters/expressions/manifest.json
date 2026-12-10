@@ -1,0 +1,193 @@
+{
+  "batch": "character-expression-layers-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "expression-neutral",
+      "title": "Neutral",
+      "sourceFile": "public/assets/characters/expressions/expression-neutral.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-happy",
+      "title": "Happy",
+      "sourceFile": "public/assets/characters/expressions/expression-happy.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-sad",
+      "title": "Sad",
+      "sourceFile": "public/assets/characters/expressions/expression-sad.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-angry",
+      "title": "Angry",
+      "sourceFile": "public/assets/characters/expressions/expression-angry.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-surprised",
+      "title": "Surprised",
+      "sourceFile": "public/assets/characters/expressions/expression-surprised.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-thinking",
+      "title": "Thinking",
+      "sourceFile": "public/assets/characters/expressions/expression-thinking.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-tired",
+      "title": "Tired",
+      "sourceFile": "public/assets/characters/expressions/expression-tired.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    },
+    {
+      "id": "expression-excited",
+      "title": "Excited",
+      "sourceFile": "public/assets/characters/expressions/expression-excited.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-expression-overlay",
+      "provenance": "Project-authored original SVG character layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-expression"
+    }
+  ],
+  "notes": "Layer assets require avatar face geometry, anchor, scale and occlusion calibration before use."
+}

@@ -1,0 +1,200 @@
+{
+  "id": "character.player.male.pose-atlas.v01",
+  "version": 1,
+  "status": "generated-unintegrated",
+  "source": "generated pose sheet, manually sliced into 16 cells; pale background flood-filled to alpha",
+  "sourceArt": "/mnt/data/a_clean_sprite_sheet_style_image_on_a_transparent.png",
+  "atlasFile": "player-male-pose-atlas-v01.png",
+  "frameWidth": 314,
+  "frameHeight": 314,
+  "columns": 4,
+  "rows": 4,
+  "origin": "top-left",
+  "anchor": {
+    "x": 157,
+    "y": 302
+  },
+  "scaleClass": "character-full-body",
+  "directions": [
+    "front",
+    "side"
+  ],
+  "animations": {
+    "idle_front": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "loop": true,
+      "fps": 4
+    },
+    "walk_side": {
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "loop": true,
+      "fps": 6
+    },
+    "walk_front": {
+      "frames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "loop": true,
+      "fps": 6
+    },
+    "interaction_poses": {
+      "frames": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "loop": false,
+      "fps": 4
+    }
+  },
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/00-idle_front.png",
+      "action": "idle_front",
+      "row": 0,
+      "column": 0,
+      "durationMs": 260
+    },
+    {
+      "index": 1,
+      "file": "frames/01-idle_front.png",
+      "action": "idle_front",
+      "row": 0,
+      "column": 1,
+      "durationMs": 260
+    },
+    {
+      "index": 2,
+      "file": "frames/02-idle_front.png",
+      "action": "idle_front",
+      "row": 0,
+      "column": 2,
+      "durationMs": 260
+    },
+    {
+      "index": 3,
+      "file": "frames/03-idle_front.png",
+      "action": "idle_front",
+      "row": 0,
+      "column": 3,
+      "durationMs": 260
+    },
+    {
+      "index": 4,
+      "file": "frames/04-walk_side.png",
+      "action": "walk_side",
+      "row": 1,
+      "column": 0,
+      "durationMs": 180
+    },
+    {
+      "index": 5,
+      "file": "frames/05-walk_side.png",
+      "action": "walk_side",
+      "row": 1,
+      "column": 1,
+      "durationMs": 180
+    },
+    {
+      "index": 6,
+      "file": "frames/06-walk_side.png",
+      "action": "walk_side",
+      "row": 1,
+      "column": 2,
+      "durationMs": 180
+    },
+    {
+      "index": 7,
+      "file": "frames/07-walk_side.png",
+      "action": "walk_side",
+      "row": 1,
+      "column": 3,
+      "durationMs": 180
+    },
+    {
+      "index": 8,
+      "file": "frames/08-walk_front.png",
+      "action": "walk_front",
+      "row": 2,
+      "column": 0,
+      "durationMs": 180
+    },
+    {
+      "index": 9,
+      "file": "frames/09-walk_front.png",
+      "action": "walk_front",
+      "row": 2,
+      "column": 1,
+      "durationMs": 180
+    },
+    {
+      "index": 10,
+      "file": "frames/10-walk_front.png",
+      "action": "walk_front",
+      "row": 2,
+      "column": 2,
+      "durationMs": 180
+    },
+    {
+      "index": 11,
+      "file": "frames/11-walk_front.png",
+      "action": "walk_front",
+      "row": 2,
+      "column": 3,
+      "durationMs": 180
+    },
+    {
+      "index": 12,
+      "file": "frames/12-interact.png",
+      "action": "interact",
+      "row": 3,
+      "column": 0,
+      "durationMs": 260
+    },
+    {
+      "index": 13,
+      "file": "frames/13-use_tablet.png",
+      "action": "use_tablet",
+      "row": 3,
+      "column": 1,
+      "durationMs": 260
+    },
+    {
+      "index": 14,
+      "file": "frames/14-listen.png",
+      "action": "listen",
+      "row": 3,
+      "column": 2,
+      "durationMs": 260
+    },
+    {
+      "index": 15,
+      "file": "frames/15-talk_gesture.png",
+      "action": "talk_gesture",
+      "row": 3,
+      "column": 3,
+      "durationMs": 260
+    }
+  ],
+  "limitations": [
+    "Pose set only; walk cycles are illustrative and require manual animation QA.",
+    "Does not include back-facing walk, sit/stand, sleep, work/study loops, celebration, injury recovery or rig-compatible wardrobe layers.",
+    "Generated character likeness is similar in style to the existing player base but is not pixel-identical; do not mix without art review.",
+    "No runtime integration or approval claimed."
+  ]
+}

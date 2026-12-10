@@ -1,0 +1,147 @@
+{
+  "batch": "character-mouths-features-6",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 6,
+  "assets": [
+    {
+      "id": "mouth-neutral",
+      "title": "Neutral Mouth",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-neutral.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    },
+    {
+      "id": "mouth-smile",
+      "title": "Smile",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-smile.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    },
+    {
+      "id": "mouth-grin",
+      "title": "Wide Grin",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-grin.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    },
+    {
+      "id": "mouth-frown",
+      "title": "Frown",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-frown.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    },
+    {
+      "id": "mouth-open",
+      "title": "Open Mouth",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-open.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    },
+    {
+      "id": "mouth-smirk",
+      "title": "Smirk",
+      "sourceFile": "public/assets/characters/face-features/mouths/mouth-smirk.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-mouths-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-mouths"
+    }
+  ],
+  "notes": "Facial feature overlays require calibration to the canonical face geometry and avatar rig."
+}

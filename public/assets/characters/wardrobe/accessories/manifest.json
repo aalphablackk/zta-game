@@ -1,0 +1,309 @@
+{
+  "batch": "wardrobe-accessory-expansion-12",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "accessory-earrings-hoop-gold",
+      "title": "Gold Hoop Earrings",
+      "category": "accessories",
+      "slot": "ear-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-earrings-hoop-gold.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-earrings-stud-silver",
+      "title": "Silver Stud Earrings",
+      "category": "accessories",
+      "slot": "ear-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-earrings-stud-silver.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-necklace-layered",
+      "title": "Layered Necklace",
+      "category": "accessories",
+      "slot": "neck-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-necklace-layered.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-wristwatch",
+      "title": "Wristwatch",
+      "category": "accessories",
+      "slot": "wrist-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-wristwatch.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-crossbody-bag",
+      "title": "Crossbody Bag",
+      "category": "accessories",
+      "slot": "bag",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-crossbody-bag.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-backpack",
+      "title": "Backpack",
+      "category": "accessories",
+      "slot": "bag",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-backpack.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-headphones",
+      "title": "Over-ear Headphones",
+      "category": "accessories",
+      "slot": "head-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-headphones.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-sunglasses",
+      "title": "Sunglasses",
+      "category": "accessories",
+      "slot": "face-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-sunglasses.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-scarf",
+      "title": "Patterned Scarf",
+      "category": "accessories",
+      "slot": "neck-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-scarf.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-hairband",
+      "title": "Hairband",
+      "category": "accessories",
+      "slot": "head-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-hairband.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-wristband",
+      "title": "Sports Wristband",
+      "category": "accessories",
+      "slot": "wrist-accessory",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-wristband.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    },
+    {
+      "id": "accessory-tote-bag",
+      "title": "Canvas Tote Bag",
+      "category": "accessories",
+      "slot": "bag",
+      "sourceFile": "public/assets/characters/wardrobe/accessories/accessory-tote-bag.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-accessory-overlay",
+      "provenance": "Project-authored original SVG wardrobe accessory",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-accessory"
+    }
+  ],
+  "notes": "Additional independent accessory overlays; fit, anchor, occlusion and body/hair compatibility require validation."
+}

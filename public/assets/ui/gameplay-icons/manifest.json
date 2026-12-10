@@ -1,0 +1,719 @@
+{
+  "version": "1.0.0",
+  "status": "generated-unintegrated",
+  "assets": [
+    {
+      "id": "minigame-tap-dodge",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-tap-dodge-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-rhythm-timing",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-rhythm-timing-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-sweet-spot-meter",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-sweet-spot-meter-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-sequence-memory",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-sequence-memory-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-dialogue-duel",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-dialogue-duel-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-lane-steering",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-lane-steering-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-swipe-parry",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-swipe-parry-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-rush-management",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-rush-management-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-repair-puzzle",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-repair-puzzle-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-hold-release",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-hold-release-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-spot-pick",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-spot-pick-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "minigame-choice-scene",
+      "category": "minigame-mechanic",
+      "sourceFile": "public/assets/ui/gameplay-icons/minigame-choice-scene-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-craft-release",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-craft-release-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-performance-stage",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-performance-stage-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-competition-ladder",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-competition-ladder-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-enterprise",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-enterprise-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-client-service",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-client-service-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-study-certification",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-study-certification-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-research-discovery",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-research-discovery-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-campaign-influence",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-campaign-influence-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-rank-mission",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-rank-mission-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-market-portfolio",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-market-portfolio-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "career-audience-platform",
+      "category": "career-archetype",
+      "sourceFile": "public/assets/ui/gameplay-icons/career-audience-platform-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-reward-star",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-reward-star-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-energy-bolt",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-energy-bolt-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-heart",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-heart-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-weather-cloud",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-weather-cloud-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-sparkle",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-sparkle-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-transition",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-transition-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-success-check",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-success-check-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "vfx-warning",
+      "category": "vfx-feedback",
+      "sourceFile": "public/assets/ui/gameplay-icons/vfx-warning-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "minigame-hud",
+        "career-selection",
+        "feedback-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    }
+  ]
+}

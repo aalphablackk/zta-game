@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "environment-interior-classroom-v01",
+      "title": "Classroom Interior",
+      "family": "education",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-classroom-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-clinic-v01",
+      "title": "Clinic Examination Room",
+      "family": "healthcare",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-clinic-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-cafe-v01",
+      "title": "Cafe Interior",
+      "family": "hospitality",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-cafe-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-workshop-v01",
+      "title": "Mechanic Workshop",
+      "family": "trade",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-workshop-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-office-v01",
+      "title": "Modern Office",
+      "family": "business",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-office-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-music-studio-v01",
+      "title": "Music Recording Studio",
+      "family": "creative",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-music-studio-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-gym-v01",
+      "title": "Fitness Gym Interior",
+      "family": "fitness",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-gym-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    },
+    {
+      "id": "environment-interior-bank-v01",
+      "title": "Banking Hall",
+      "family": "finance",
+      "sourceFile": "public/assets/environments/interiors/environment-interior-bank-v01.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "interior-environment-16x9",
+      "provenance": "Project-authored original SVG environment illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "location-scenes",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-scene"
+    }
+  ]
+}

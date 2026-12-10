@@ -1,0 +1,273 @@
+{
+  "batch": "minigame-props-12",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "prop-mg01-dodge-barrier",
+      "title": "Tap Dodge",
+      "sourceFile": "public/assets/minigames/props/prop-mg01-dodge-barrier.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg02-rhythm-note-lane",
+      "title": "Rhythm Timing",
+      "sourceFile": "public/assets/minigames/props/prop-mg02-rhythm-note-lane.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg03-sweet-spot-target",
+      "title": "Sweet-Spot Meter",
+      "sourceFile": "public/assets/minigames/props/prop-mg03-sweet-spot-target.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg04-memory-tile-board",
+      "title": "Sequence Memory",
+      "sourceFile": "public/assets/minigames/props/prop-mg04-memory-tile-board.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg05-dialogue-choice-cards",
+      "title": "Dialogue Duel",
+      "sourceFile": "public/assets/minigames/props/prop-mg05-dialogue-choice-cards.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg06-racing-kart",
+      "title": "Lane Steering",
+      "sourceFile": "public/assets/minigames/props/prop-mg06-racing-kart.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg07-boxing-gloves",
+      "title": "Swipe & Parry",
+      "sourceFile": "public/assets/minigames/props/prop-mg07-boxing-gloves.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg08-cooking-pan",
+      "title": "Rush Management",
+      "sourceFile": "public/assets/minigames/props/prop-mg08-cooking-pan.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg09-repair-toolkit",
+      "title": "Repair Puzzle",
+      "sourceFile": "public/assets/minigames/props/prop-mg09-repair-toolkit.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg10-tension-spring",
+      "title": "Hold & Release",
+      "sourceFile": "public/assets/minigames/props/prop-mg10-tension-spring.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg11-search-magnifier",
+      "title": "Spot & Pick",
+      "sourceFile": "public/assets/minigames/props/prop-mg11-search-magnifier.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg12-choice-signpost",
+      "title": "Choice Scene",
+      "sourceFile": "public/assets/minigames/props/prop-mg12-choice-signpost.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-prop",
+      "provenance": "Project-authored original SVG gameplay prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    }
+  ],
+  "notes": "One distinct foreground prop per documented MG-01..MG-12 mechanic; not complete mechanic scenes or gameplay controls."
+}

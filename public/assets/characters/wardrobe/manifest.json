@@ -1,0 +1,410 @@
+{
+  "batch": "wardrobe-starter-16",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 16,
+  "sourceSheet": "source-wardrobe-sheet.png",
+  "assets": [
+    {
+      "id": "wardrobe-top-hoodie-mustard",
+      "category": "tops",
+      "slot": "upper-body",
+      "label": "Mustard zip hoodie",
+      "sourceFile": "public/assets/characters/wardrobe/top-hoodie-mustard-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-outerwear-bomber-charcoal",
+      "category": "outerwear",
+      "slot": "upper-body",
+      "label": "Charcoal bomber jacket",
+      "sourceFile": "public/assets/characters/wardrobe/outerwear-bomber-charcoal-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-top-tee-cream",
+      "category": "tops",
+      "slot": "upper-body",
+      "label": "Cream oversized T-shirt",
+      "sourceFile": "public/assets/characters/wardrobe/top-tee-cream-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-outerwear-varsity-purple",
+      "category": "outerwear",
+      "slot": "upper-body",
+      "label": "Purple varsity jacket",
+      "sourceFile": "public/assets/characters/wardrobe/outerwear-varsity-purple-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-bottom-jeans-blue",
+      "category": "bottoms",
+      "slot": "lower-body",
+      "label": "Blue denim jeans",
+      "sourceFile": "public/assets/characters/wardrobe/bottom-jeans-blue-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-bottom-cargo-olive",
+      "category": "bottoms",
+      "slot": "lower-body",
+      "label": "Olive cargo trousers",
+      "sourceFile": "public/assets/characters/wardrobe/bottom-cargo-olive-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-bottom-joggers-black",
+      "category": "bottoms",
+      "slot": "lower-body",
+      "label": "Black stripe joggers",
+      "sourceFile": "public/assets/characters/wardrobe/bottom-joggers-black-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-bottom-skirt-burgundy",
+      "category": "bottoms",
+      "slot": "lower-body",
+      "label": "Burgundy pleated skirt",
+      "sourceFile": "public/assets/characters/wardrobe/bottom-skirt-burgundy-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-footwear-sneakers-white",
+      "category": "footwear",
+      "slot": "feet",
+      "label": "White low-top sneakers",
+      "sourceFile": "public/assets/characters/wardrobe/footwear-sneakers-white-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-footwear-high-tops-black",
+      "category": "footwear",
+      "slot": "feet",
+      "label": "Black high-top sneakers",
+      "sourceFile": "public/assets/characters/wardrobe/footwear-high-tops-black-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-footwear-boots-brown",
+      "category": "footwear",
+      "slot": "feet",
+      "label": "Brown work boots",
+      "sourceFile": "public/assets/characters/wardrobe/footwear-boots-brown-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-footwear-running-red",
+      "category": "footwear",
+      "slot": "feet",
+      "label": "Red running shoes",
+      "sourceFile": "public/assets/characters/wardrobe/footwear-running-red-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-accessory-cap-black",
+      "category": "accessories",
+      "slot": "head",
+      "label": "Black baseball cap",
+      "sourceFile": "public/assets/characters/wardrobe/accessory-cap-black-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-accessory-beanie-mustard",
+      "category": "accessories",
+      "slot": "head",
+      "label": "Mustard ribbed beanie",
+      "sourceFile": "public/assets/characters/wardrobe/accessory-beanie-mustard-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-accessory-glasses-black-gold",
+      "category": "accessories",
+      "slot": "face",
+      "label": "Black and gold glasses",
+      "sourceFile": "public/assets/characters/wardrobe/accessory-glasses-black-gold-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    },
+    {
+      "id": "wardrobe-accessory-chain-gold",
+      "category": "accessories",
+      "slot": "neck",
+      "label": "Gold chain",
+      "sourceFile": "public/assets/characters/wardrobe/accessory-chain-gold-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "wardrobe-item",
+      "provenance": "AI-generated original art; isolated from 4x4 source sheet with GrabCut foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-creator",
+        "wardrobe-inventory",
+        "outfit-presets"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-wardrobe-item"
+    }
+  ],
+  "notes": "Starter wardrobe layer library: tops, outerwear, bottoms, footwear and accessories. Not a complete outfit catalogue; fit compatibility and avatar rig alignment require runtime validation."
+}

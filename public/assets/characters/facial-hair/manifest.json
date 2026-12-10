@@ -1,0 +1,193 @@
+{
+  "batch": "facial-hair-layers-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "facial-hair-short-beard",
+      "title": "Short Beard",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-short-beard.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-full-beard",
+      "title": "Full Beard",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-full-beard.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-goatee",
+      "title": "Goatee",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-goatee.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-stubble",
+      "title": "Stubble",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-stubble.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-moustache",
+      "title": "Classic Moustache",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-moustache.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-curled-moustache",
+      "title": "Curled Moustache",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-curled-moustache.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-chin-strap",
+      "title": "Chin Strap",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-chin-strap.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    },
+    {
+      "id": "facial-hair-sideburns",
+      "title": "Sideburns",
+      "sourceFile": "public/assets/characters/facial-hair/facial-hair-sideburns.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "scaleClass": "character-facial-hair-overlay",
+      "provenance": "Project-authored original SVG facial-hair layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-facial-hair"
+    }
+  ],
+  "notes": "Facial-hair overlays require face geometry/anchor and skin-tone fit validation."
+}

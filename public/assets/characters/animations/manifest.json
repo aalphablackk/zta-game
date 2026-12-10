@@ -1,0 +1,299 @@
+{
+  "family": "character-animation-production-tracker",
+  "date": "2026-12-10",
+  "status": "not-produced",
+  "count": 25,
+  "sourceOfTruth": "ZTAGAME-docs/docs/ART_ASSET_CATALOG.md shared animation vocabulary",
+  "notes": "The male pose atlas is a partial milestone only. Five vocabulary entries have either partial pose references or single static poses; all other animation vocabulary entries remain not-produced. No complete animation system is claimed.",
+  "animations": [
+    {
+      "id": "idle-front",
+      "status": "partial-pose-atlas-available",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started",
+      "poseAtlas": "character.player.male.pose-atlas.v01"
+    },
+    {
+      "id": "idle-three-quarter",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "idle-side",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "walk-front",
+      "status": "partial-pose-atlas-available",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started",
+      "poseAtlas": "character.player.male.pose-atlas.v01"
+    },
+    {
+      "id": "walk-side",
+      "status": "partial-pose-atlas-available",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started",
+      "poseAtlas": "character.player.male.pose-atlas.v01"
+    },
+    {
+      "id": "walk-back",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "sit-down",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "sit-idle",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "stand-up",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "sleep-enter",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "sleep-idle",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "sleep-exit",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "interact-reach",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "interact-use",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "interact-finish",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "talk-idle",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "talk-gesture",
+      "status": "single-pose-available-not-animated",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started",
+      "poseAtlas": "character.player.male.pose-atlas.v01"
+    },
+    {
+      "id": "listen",
+      "status": "single-pose-available-not-animated",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started",
+      "poseAtlas": "character.player.male.pose-atlas.v01"
+    },
+    {
+      "id": "work-loop",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "study-loop",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "create-loop",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "celebrate",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "disappointed",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "tired",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    },
+    {
+      "id": "injured-recover",
+      "status": "not-produced",
+      "sourceFile": null,
+      "requiredOutput": "validated-sprite-sheet-or-rig-atlas",
+      "frameCount": null,
+      "anchorMetadata": null,
+      "views": null,
+      "qaStatus": "not-started"
+    }
+  ],
+  "poseAtlases": [
+    {
+      "id": "character.player.male.pose-atlas.v01",
+      "sourceFile": "public/assets/characters/animation/pose-atlas-male-v01/player-male-pose-atlas-v01.png",
+      "metadataFile": "public/assets/characters/animation/pose-atlas-male-v01/atlas.json",
+      "frameManifest": "public/assets/characters/animation/pose-atlas-male-v01/manifest.json",
+      "frameCount": 16,
+      "grid": {
+        "columns": 4,
+        "rows": 4,
+        "frameWidth": 314,
+        "frameHeight": 314
+      },
+      "genderPresentation": "male",
+      "directions": [
+        "front",
+        "side"
+      ],
+      "animations": [
+        "idle_front",
+        "walk_side",
+        "walk_front",
+        "interaction_poses"
+      ],
+      "status": "generated-unintegrated",
+      "limitations": [
+        "Male-only; no female counterpart yet.",
+        "Walk cycles are illustrative and require manual loop QA.",
+        "Does not cover back-facing walk, three-quarter idle, sit/stand, sleep, work/study/create, celebration, disappointed, tired or recovery.",
+        "Generated likeness is similar in style but not pixel-identical to the player base.",
+        "No runtime integration or approval claimed."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "batch": "vfx-sprite-starters-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "vfx-sparkle-burst",
+      "title": "Sparkle Burst",
+      "sourceFile": "public/assets/effects/vfx/vfx-sparkle-burst.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-reward-coin-burst",
+      "title": "Reward Coin Burst",
+      "sourceFile": "public/assets/effects/vfx/vfx-reward-coin-burst.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-xp-star",
+      "title": "XP Star",
+      "sourceFile": "public/assets/effects/vfx/vfx-xp-star.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-heart-pulse",
+      "title": "Heart Pulse",
+      "sourceFile": "public/assets/effects/vfx/vfx-heart-pulse.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-energy-lightning",
+      "title": "Energy Lightning",
+      "sourceFile": "public/assets/effects/vfx/vfx-energy-lightning.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-confetti-celebration",
+      "title": "Confetti Celebration",
+      "sourceFile": "public/assets/effects/vfx/vfx-confetti-celebration.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-smoke-puff",
+      "title": "Smoke Puff",
+      "sourceFile": "public/assets/effects/vfx/vfx-smoke-puff.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    },
+    {
+      "id": "vfx-success-ring",
+      "title": "Success Ring",
+      "sourceFile": "public/assets/effects/vfx/vfx-success-ring.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "vfx-overlay-sprite",
+      "provenance": "Project-authored original SVG effect sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-scenes",
+        "rewards",
+        "feedback"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-effect"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "batch": "career-wardrobe-gear-12",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "gear-business-blazer",
+      "title": "Business Blazer",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-business-blazer.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-lab-coat",
+      "title": "Laboratory Coat",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-lab-coat.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-chef-jacket",
+      "title": "Chef Jacket",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-chef-jacket.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-mechanic-coverall",
+      "title": "Mechanic Coverall",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-mechanic-coverall.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-fitness-jersey",
+      "title": "Fitness Jersey",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-fitness-jersey.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-stage-jacket",
+      "title": "Stage Performance Jacket",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-stage-jacket.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-service-apron",
+      "title": "Service Apron",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-service-apron.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-public-service-uniform",
+      "title": "Public Service Uniform",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-public-service-uniform.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-graduation-gown",
+      "title": "Graduation Gown",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-graduation-gown.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-creator-hoodie",
+      "title": "Creator Hoodie",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-creator-hoodie.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-racing-suit",
+      "title": "Racing Suit",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-racing-suit.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    },
+    {
+      "id": "gear-healthcare-scrubs",
+      "title": "Healthcare Scrubs",
+      "category": "career-gear",
+      "slot": "full-outfit-overlay",
+      "sourceFile": "public/assets/characters/wardrobe/career-gear/gear-healthcare-scrubs.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "career-outfit-overlay",
+      "provenance": "Project-authored original SVG career clothing layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "wardrobe",
+        "career-scenes",
+        "character-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-career-outfit"
+    }
+  ],
+  "notes": "Career-specific clothing starter set; avatar fit and layer composition require validation."
+}

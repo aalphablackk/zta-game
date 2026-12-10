@@ -1,0 +1,193 @@
+{
+  "batch": "home-architecture-modules-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "architecture-door-wood",
+      "title": "Wood Interior Door",
+      "sourceFile": "public/assets/home/architecture/architecture-door-wood.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-door-modern",
+      "title": "Modern Interior Door",
+      "sourceFile": "public/assets/home/architecture/architecture-door-modern.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-door-glass",
+      "title": "Glass Sliding Door",
+      "sourceFile": "public/assets/home/architecture/architecture-door-glass.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-window-single",
+      "title": "Single Window",
+      "sourceFile": "public/assets/home/architecture/architecture-window-single.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-window-double",
+      "title": "Double Window",
+      "sourceFile": "public/assets/home/architecture/architecture-window-double.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-window-sliding",
+      "title": "Sliding Balcony Window",
+      "sourceFile": "public/assets/home/architecture/architecture-window-sliding.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-stairs",
+      "title": "Interior Staircase",
+      "sourceFile": "public/assets/home/architecture/architecture-stairs.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    },
+    {
+      "id": "architecture-room-divider",
+      "title": "Room Divider",
+      "sourceFile": "public/assets/home/architecture/architecture-room-divider.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "home-architecture-module",
+      "provenance": "Project-authored original SVG interior architecture module",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-interiors",
+        "housing-upgrades"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-interior-architecture"
+    }
+  ],
+  "notes": "Reusable interior doors, windows, staircase and room divider. Room shell compatibility, scale, collision and placement require validation."
+}

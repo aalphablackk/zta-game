@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "status": "partial-generated-library",
+  "generatedAssets": [
+    {
+      "id": "appliance-refrigerator-single",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-refrigerator-single-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "appliance-refrigerator-double",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-refrigerator-double-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "appliance-cooker-oven",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-cooker-oven-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "appliance-microwave",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-microwave-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "appliance-air-fryer",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-air-fryer-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "kitchen-sink-counter",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/kitchen-sink-counter-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "kitchen-cabinet-set",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/kitchen-cabinet-set-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "bathroom-vanity-sink",
+      "category": "bathroom",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-vanity-sink-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "bathroom-glass-shower",
+      "category": "bathroom",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-glass-shower-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "bathroom-lit-mirror",
+      "category": "bathroom",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-lit-mirror-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "bathroom-toilet",
+      "category": "bathroom",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-toilet-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "bathroom-bathtub",
+      "category": "bathroom",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-bathtub-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "appliance-washing-machine",
+      "category": "kitchen",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-washing-machine-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "entertainment-media-console-tv",
+      "category": "entertainment",
+      "sourceFile": "public/assets/home/furniture/entertainment/entertainment-media-console-tv-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "entertainment-speaker-system",
+      "category": "entertainment",
+      "sourceFile": "public/assets/home/furniture/entertainment/entertainment-speaker-system-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "decor-bookcase",
+      "category": "storage",
+      "sourceFile": "public/assets/home/decor/storage/decor-bookcase-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "decor-floor-lamp",
+      "category": "lighting",
+      "sourceFile": "public/assets/home/decor/lighting/decor-floor-lamp-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "decor-potted-plant",
+      "category": "plants",
+      "sourceFile": "public/assets/home/decor/plants/decor-potted-plant-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "decor-area-rug",
+      "category": "rugs",
+      "sourceFile": "public/assets/home/decor/rugs/decor-area-rug-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    },
+    {
+      "id": "decor-window-curtains",
+      "category": "curtains",
+      "sourceFile": "public/assets/home/decor/curtains/decor-window-curtains-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-object",
+      "provenance": "Generated source sprite sheet; isolated and normalized into an independent sprite in this batch.",
+      "licence": "Original AI-generated artwork; retain project provenance.",
+      "reuse": [
+        "home",
+        "interior-upgrades",
+        "related-life-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": null
+    }
+  ]
+}

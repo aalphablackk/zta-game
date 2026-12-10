@@ -1,0 +1,193 @@
+{
+  "batch": "character-eyes-features-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "eyes-almond-neutral",
+      "title": "Almond Neutral Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-almond-neutral.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-round-open",
+      "title": "Round Open Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-round-open.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-narrow-confident",
+      "title": "Narrow Confident Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-narrow-confident.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-sleepy",
+      "title": "Sleepy Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-sleepy.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-wink",
+      "title": "Wink",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-wink.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-hooded",
+      "title": "Hooded Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-hooded.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-excited",
+      "title": "Excited Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-excited.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    },
+    {
+      "id": "eyes-serious",
+      "title": "Serious Eyes",
+      "sourceFile": "public/assets/characters/face-features/eyes/eyes-serious.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-eyes-overlay",
+      "provenance": "Project-authored original SVG facial feature layer",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "character-customization",
+        "player-avatar",
+        "npc-variants"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-eyes"
+    }
+  ],
+  "notes": "Facial feature overlays require calibration to the canonical face geometry and avatar rig."
+}

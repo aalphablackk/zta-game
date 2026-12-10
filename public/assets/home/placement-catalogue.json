@@ -1,0 +1,1595 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional-metadata-not-engine-integrated",
+  "gridUnit": "half-tile",
+  "coordinateConvention": "width/depth are footprint counts in half-tile units; origin is the floor-contact anchor",
+  "policy": "Engine owns placement validity, collision resolution, interactions and functional effects. These footprints are authoring estimates and must be calibrated against the final room grid.",
+  "assets": [
+    {
+      "assetId": "furniture-bed-starter-v01",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-starter-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 3
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-bed-improved-v01",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-improved-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 3
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-bed-premium-v01",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-premium-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 3
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-bed-luxury-v01",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-luxury-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 3
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-sofa-starter-v01",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-starter-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-sofa-improved-v01",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-improved-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-sofa-premium-v01",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-premium-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-sofa-luxury-v01",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-luxury-v01.png",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-desk-starter-v01",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-starter-v01.png",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-desk-study-v01",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-study-v01.png",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-desk-executive-v01",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-executive-v01.png",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-desk-creative-workstation-v01",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-creative-workstation-v01.png",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-wardrobe-starter-v01",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-starter-v01.png",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-wardrobe-expanded-v01",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-expanded-v01.png",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-wardrobe-premium-v01",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-premium-v01.png",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "furniture-wardrobe-walk-in-v01",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-walk-in-v01.png",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-dining-table-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-dining-table-v01.svg",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-dining-chair-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-dining-chair-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-nightstand-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-nightstand-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-bedside-lamp-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-bedside-lamp-v01.svg",
+      "footprintHalfTiles": {
+        "width": 4,
+        "depth": 3
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-desk-chair-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-desk-chair-v01.svg",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-laptop-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-laptop-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-desktop-monitor-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-desktop-monitor-v01.svg",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-keyboard-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-keyboard-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-mouse-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-mouse-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-bookshelf-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-bookshelf-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-coffee-table-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-coffee-table-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-armchair-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-armchair-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-wall-clock-v01",
+      "sourceFile": "public/assets/home/furniture/living/home-wall-clock-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-wall-art-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-art-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 1
+      },
+      "placementZone": "wall",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-wall-shelf-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-shelf-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 1
+      },
+      "placementZone": "wall",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-full-length-mirror-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-full-length-mirror-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-ceiling-pendant-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-ceiling-pendant-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "ceiling",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-floor-plant-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-floor-plant-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-table-plant-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-table-plant-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "table",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-area-rug-round-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-area-rug-round-v01.svg",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-window-curtains-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-window-curtains-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "wall",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-laundry-hamper-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-laundry-hamper-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-coat-rack-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-coat-rack-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-trash-bin-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-trash-bin-v01.svg",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "home-decor-shoe-rack-v01",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-shoe-rack-v01.svg",
+      "footprintHalfTiles": {
+        "width": 2,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-refrigerator-single",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-refrigerator-single-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-refrigerator-double",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-refrigerator-double-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-cooker-oven",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-cooker-oven-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-microwave",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-microwave-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-air-fryer",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-air-fryer-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "kitchen-sink-counter",
+      "sourceFile": "public/assets/home/furniture/kitchen/kitchen-sink-counter-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "kitchen-cabinet-set",
+      "sourceFile": "public/assets/home/furniture/kitchen/kitchen-cabinet-set-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "bathroom-vanity-sink",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-vanity-sink-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "bathroom-glass-shower",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-glass-shower-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "bathroom-lit-mirror",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-lit-mirror-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "bathroom-toilet",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-toilet-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "bathroom-bathtub",
+      "sourceFile": "public/assets/home/furniture/bathroom/bathroom-bathtub-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "appliance-washing-machine",
+      "sourceFile": "public/assets/home/furniture/kitchen/appliance-washing-machine-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "entertainment-media-console-tv",
+      "sourceFile": "public/assets/home/furniture/entertainment/entertainment-media-console-tv-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "entertainment-speaker-system",
+      "sourceFile": "public/assets/home/furniture/entertainment/entertainment-speaker-system-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "decor-bookcase",
+      "sourceFile": "public/assets/home/decor/storage/decor-bookcase-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "decor-floor-lamp",
+      "sourceFile": "public/assets/home/decor/lighting/decor-floor-lamp-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "decor-potted-plant",
+      "sourceFile": "public/assets/home/decor/plants/decor-potted-plant-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "decor-area-rug",
+      "sourceFile": "public/assets/home/decor/rugs/decor-area-rug-v01.png",
+      "footprintHalfTiles": {
+        "width": 3,
+        "depth": 2
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    },
+    {
+      "assetId": "decor-window-curtains",
+      "sourceFile": "public/assets/home/decor/curtains/decor-window-curtains-v01.png",
+      "footprintHalfTiles": {
+        "width": 1,
+        "depth": 1
+      },
+      "placementZone": "floor",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "interactionAnchor": {
+        "x": 0.5,
+        "y": 0.65
+      },
+      "collision": "rectangular-provisional",
+      "snap": "half-tile",
+      "rotationSteps": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "status": "provisional-needs-in-game-calibration"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "home-decor-wall-art-v01",
+      "title": "Framed Wall Art",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-art-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-wall-shelf-v01",
+      "title": "Floating Wall Shelf",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-shelf-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-full-length-mirror-v01",
+      "title": "Full-Length Mirror",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-full-length-mirror-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-ceiling-pendant-v01",
+      "title": "Ceiling Pendant Light",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-ceiling-pendant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "ceiling",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-floor-plant-v01",
+      "title": "Tall Floor Plant",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-floor-plant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-table-plant-v01",
+      "title": "Small Table Plant",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-table-plant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "table",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-area-rug-round-v01",
+      "title": "Round Area Rug",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-area-rug-round-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-window-curtains-v01",
+      "title": "Window Curtains",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-window-curtains-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-laundry-hamper-v01",
+      "title": "Laundry Hamper",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-laundry-hamper-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-coat-rack-v01",
+      "title": "Standing Coat Rack",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-coat-rack-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-trash-bin-v01",
+      "title": "Lidded Waste Bin",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-trash-bin-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-shoe-rack-v01",
+      "title": "Compact Shoe Rack",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-shoe-rack-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "batch": "city-location-scenes-6",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 6,
+  "assets": [
+    {
+      "id": "environment-city-center",
+      "title": "City Center",
+      "family": "city",
+      "sourceFile": "public/assets/environments/locations/environment-city-center.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-university-campus",
+      "title": "University Campus",
+      "family": "campus",
+      "sourceFile": "public/assets/environments/locations/environment-university-campus.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-market-district",
+      "title": "Market District",
+      "family": "market",
+      "sourceFile": "public/assets/environments/locations/environment-market-district.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-cafe-nightlife",
+      "title": "Cafe & Nightlife Strip",
+      "family": "nightlife",
+      "sourceFile": "public/assets/environments/locations/environment-cafe-nightlife.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-hospital-campus",
+      "title": "Hospital Campus",
+      "family": "healthcare",
+      "sourceFile": "public/assets/environments/locations/environment-hospital-campus.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-racing-circuit",
+      "title": "Racing Circuit",
+      "family": "racing",
+      "sourceFile": "public/assets/environments/locations/environment-racing-circuit.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    }
+  ],
+  "notes": "Six reusable location backdrops for city center, university, market, nightlife, hospital and racing circuit. Additional neighbourhood variants and building interiors remain required."
+}

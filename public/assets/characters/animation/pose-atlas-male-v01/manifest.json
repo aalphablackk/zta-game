@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "family": "character-animation-pose-atlas",
+  "status": "generated-unintegrated",
+  "assets": [
+    {
+      "id": "character.player.male.pose-atlas.v01",
+      "sourceFile": "public/assets/characters/animation/pose-atlas-male-v01/player-male-pose-atlas-v01.png",
+      "format": "png",
+      "width": 1256,
+      "height": 1256,
+      "alpha": true,
+      "anchor": {
+        "x": 157,
+        "y": 302
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated pose sheet; sliced into individual frames; background flood-fill cleanup",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar",
+        "home",
+        "career-scenes",
+        "social-scenes",
+        "events"
+      ],
+      "fallback": "existing-player-base-static",
+      "status": "generated-unintegrated",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "columns": 4,
+      "rows": 4,
+      "metadataFile": "public/assets/characters/animation/pose-atlas-male-v01/atlas.json"
+    }
+  ]
+}

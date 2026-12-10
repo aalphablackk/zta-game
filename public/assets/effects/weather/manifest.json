@@ -1,0 +1,140 @@
+{
+  "batch": "weather-lighting-overlays-6",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 6,
+  "assets": [
+    {
+      "id": "weather-rain-overlay",
+      "title": "Rain Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-rain-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    },
+    {
+      "id": "weather-snow-overlay",
+      "title": "Snow Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-snow-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    },
+    {
+      "id": "weather-fog-overlay",
+      "title": "Fog Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-fog-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    },
+    {
+      "id": "weather-sunbeam-overlay",
+      "title": "Sunbeam Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-sunbeam-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    },
+    {
+      "id": "weather-night-stars-overlay",
+      "title": "Night Stars Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-night-stars-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    },
+    {
+      "id": "weather-cloud-shadow-overlay",
+      "title": "Cloud Shadow Overlay",
+      "sourceFile": "public/assets/effects/weather/weather-cloud-shadow-overlay.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "weather-overlay-16x9",
+      "provenance": "Project-authored original SVG weather/lighting overlay",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-environments",
+        "time-weather-system"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "no-weather-overlay"
+    }
+  ]
+}

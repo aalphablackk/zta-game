@@ -1,0 +1,391 @@
+{
+  "batch": "home-functional-upgrades-15",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 15,
+  "assets": [
+    {
+      "id": "upgrade-computer-basic-laptop",
+      "family": "computer-setup",
+      "label": "Basic Laptop",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/upgrade-computer-basic-laptop.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-computer-desktop",
+      "family": "computer-setup",
+      "label": "Desktop Computer",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/upgrade-computer-desktop.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-computer-performance-workstation",
+      "family": "computer-setup",
+      "label": "High-performance Workstation",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/upgrade-computer-performance-workstation.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-kitchen-starter",
+      "family": "kitchen",
+      "label": "Starter Kitchen",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/upgrade-kitchen-starter.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-kitchen-improved",
+      "family": "kitchen",
+      "label": "Improved Kitchen",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/upgrade-kitchen-improved.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-kitchen-premium",
+      "family": "kitchen",
+      "label": "Premium Kitchen",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/upgrade-kitchen-premium.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-bathroom-basic",
+      "family": "bathroom",
+      "label": "Basic Bathroom",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/upgrade-bathroom-basic.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-bathroom-improved",
+      "family": "bathroom",
+      "label": "Improved Bathroom",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/upgrade-bathroom-improved.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-bathroom-premium",
+      "family": "bathroom",
+      "label": "Premium Bathroom",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/upgrade-bathroom-premium.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-entertainment-basic-tv",
+      "family": "entertainment",
+      "label": "Basic TV Setup",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/upgrade-entertainment-basic-tv.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-entertainment-large-display",
+      "family": "entertainment",
+      "label": "Large Display Setup",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/upgrade-entertainment-large-display.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-entertainment-premium-media",
+      "family": "entertainment",
+      "label": "Premium Media System",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/upgrade-entertainment-premium-media.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-lighting-basic",
+      "family": "lighting-decor",
+      "label": "Basic Lighting",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/upgrade-lighting-basic.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-lighting-coordinated",
+      "family": "lighting-decor",
+      "label": "Coordinated Lighting & Decor",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/upgrade-lighting-coordinated.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-lighting-premium",
+      "family": "lighting-decor",
+      "label": "Premium Lighting & Decor",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/upgrade-lighting-premium.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    }
+  ],
+  "upgradeFamilies": [
+    "computer-setup",
+    "kitchen",
+    "bathroom",
+    "entertainment",
+    "lighting-decor"
+  ],
+  "notes": "Three visible quality tiers per functional home upgrade family. Engine owns price, ownership, prerequisites and modifiers; these sprites only represent visual appearance."
+}

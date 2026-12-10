@@ -1,0 +1,330 @@
+{
+  "batch": "original-audio-starter-16",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 20,
+  "assets": [
+    {
+      "id": "audio-ui-click",
+      "sourceFile": "public/assets/audio/audio-ui-click.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.056,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ui-confirm",
+      "sourceFile": "public/assets/audio/audio-ui-confirm.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.281,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ui-reject",
+      "sourceFile": "public/assets/audio/audio-ui-reject.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.181,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-reward-coin",
+      "sourceFile": "public/assets/audio/audio-reward-coin.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.231,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-level-up",
+      "sourceFile": "public/assets/audio/audio-level-up.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.511,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-footstep",
+      "sourceFile": "public/assets/audio/audio-footstep.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.111,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-door-open",
+      "sourceFile": "public/assets/audio/audio-door-open.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.281,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-typing",
+      "sourceFile": "public/assets/audio/audio-typing.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.326,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-cooking-sizzle",
+      "sourceFile": "public/assets/audio/audio-cooking-sizzle.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.901,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-crowd-cheer",
+      "sourceFile": "public/assets/audio/audio-crowd-cheer.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 1.201,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-punch-swoosh",
+      "sourceFile": "public/assets/audio/audio-punch-swoosh.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.221,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-repair-success",
+      "sourceFile": "public/assets/audio/audio-repair-success.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.211,
+      "loop": false,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ambience-city-day",
+      "sourceFile": "public/assets/audio/audio-ambience-city-day.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 8.001,
+      "loop": true,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ambience-rain",
+      "sourceFile": "public/assets/audio/audio-ambience-rain.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 8.001,
+      "loop": true,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ambience-night",
+      "sourceFile": "public/assets/audio/audio-ambience-night.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 8.001,
+      "loop": true,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    },
+    {
+      "id": "audio-ambience-cafe",
+      "sourceFile": "public/assets/audio/audio-ambience-cafe.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 8.001,
+      "loop": true,
+      "provenance": "Procedurally synthesized original game audio using generated waveforms/noise; no sampled or third-party audio",
+      "licence": "project-authored-original-audio",
+      "reuse": [
+        "game-ui",
+        "home-simulation",
+        "minigames",
+        "world-ambience"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silent"
+    }
+  ],
+  "notes": "Sixteen procedural SFX/ambience assets plus four original 20-second stereo BGM loops. Listen-test, loop/mix QA and playback integration remain required.",
+  "musicManifest": "public/assets/audio/music/manifest.json"
+}

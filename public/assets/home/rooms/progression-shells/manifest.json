@@ -1,0 +1,184 @@
+{
+  "batch": "housing-progression-shells-7",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 7,
+  "assets": [
+    {
+      "id": "housing-couch-temporary",
+      "label": "Couch / Temporary",
+      "tierOrder": 1,
+      "description": "A cramped temporary corner with a single narrow window and exposed utility wall",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-couch-temporary.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-shared-room",
+      "label": "Shared Room",
+      "tierOrder": 2,
+      "description": "A modest shared bedroom shell with two window bays and simple door trim",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-shared-room.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-rented-room",
+      "label": "Rented Room",
+      "tierOrder": 3,
+      "description": "A private rented room with a wider window, painted walls and simple skirting",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-rented-room.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-starter-apartment",
+      "label": "Starter Apartment",
+      "tierOrder": 4,
+      "description": "A compact apartment shell with broad city window and kitchenette wall niche",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-starter-apartment.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-improved-apartment",
+      "label": "Improved Apartment",
+      "tierOrder": 5,
+      "description": "A brighter apartment with two broad windows, recessed lighting and upgraded flooring",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-improved-apartment.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-family-house",
+      "label": "House",
+      "tierOrder": 6,
+      "description": "A spacious house living-room shell with large garden-facing windows and architectural trim",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-family-house.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    },
+    {
+      "id": "housing-mansion",
+      "label": "Mansion",
+      "tierOrder": 7,
+      "description": "A grand mansion interior shell with tall windows, columns, high ceiling and premium floor inlay",
+      "sourceFile": "public/assets/home/rooms/progression-shells/housing-mansion.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "home-room-shell-16x9",
+      "provenance": "Project-authored original SVG room shell; furniture intentionally separate",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "housing-upgrade-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "starter-room-environment-plate"
+    }
+  ],
+  "notes": "Seven distinct empty room/environment shells for the documented housing progression. Furniture, wall decor and interactive objects remain independent reusable sprites."
+}

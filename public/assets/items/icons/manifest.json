@@ -1,0 +1,765 @@
+{
+  "version": "1.0.0",
+  "status": "generated-unintegrated",
+  "assets": [
+    {
+      "id": "prop-music-guitar",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-music-guitar-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-performance-microphone",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-performance-microphone-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-competition-trophy",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-competition-trophy-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-enterprise-storefront",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-enterprise-storefront-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-service-toolkit",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-service-toolkit-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-study-books",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-study-books-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-research-flask",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-research-flask-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-campaign-megaphone",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-campaign-megaphone-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-rank-shield",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-rank-shield-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-market-chart",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-market-chart-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "prop-audience-camera",
+      "category": "career-prop",
+      "sourceFile": "public/assets/items/icons/prop-audience-camera-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-food-meal",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-food-meal-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-drink-cup",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-drink-cup-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-health-medkit",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-health-medkit-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-book-notes",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-book-notes-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-laptop-device",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-laptop-device-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-phone-device",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-phone-device-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-currency-stack",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-currency-stack-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-tool-wrench",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-tool-wrench-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-gift-box",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-gift-box-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-collectible-gem",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-collectible-gem-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-camera-lens",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-camera-lens-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-headphones",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-headphones-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-backpack",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-backpack-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-plant-seedling",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-plant-seedling-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-water-bottle",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-water-bottle-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "item-pet-ball",
+      "category": "inventory-item",
+      "sourceFile": "public/assets/items/icons/item-pet-ball-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-relationship-heart",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-relationship-heart-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-relationship-friends",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-relationship-friends-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-mood-happy",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-mood-happy-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-mood-tired",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-mood-tired-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-sleep-moon",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-sleep-moon-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    },
+    {
+      "id": "ui-focus-target",
+      "category": "life-system-ui",
+      "sourceFile": "public/assets/items/icons/ui-focus-target-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-icon-square",
+      "provenance": "Project-authored vector artwork",
+      "licence": "project-original",
+      "reuse": [
+        "inventory",
+        "career-scenes",
+        "life-system-ui"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-ui-icon"
+    }
+  ]
+}

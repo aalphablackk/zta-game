@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "package": "ZTA whole-game asset library checkpoint",
+  "date": "2026-12-10",
+  "status": "partial-generated-unintegrated",
+  "assets": [
+    {
+      "id": "player-base-male-athletic-curly",
+      "file": "public/assets/characters/player-bases/player-base-male-athletic-curly-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "athletic",
+      "hairSilhouette": "curly",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-male-muscular-short",
+      "file": "public/assets/characters/player-bases/player-base-male-muscular-short-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "muscular",
+      "hairSilhouette": "short",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-male-slim-wavy",
+      "file": "public/assets/characters/player-bases/player-base-male-slim-wavy-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "slim",
+      "hairSilhouette": "wavy",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-male-average-short",
+      "file": "public/assets/characters/player-bases/player-base-male-average-short-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "average",
+      "hairSilhouette": "short",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-female-athletic-braids",
+      "file": "public/assets/characters/player-bases/player-base-female-athletic-braids-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "athletic",
+      "hairSilhouette": "braids",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-female-curvy-natural",
+      "file": "public/assets/characters/player-bases/player-base-female-curvy-natural-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "curvy",
+      "hairSilhouette": "natural",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-female-slim-wavy",
+      "file": "public/assets/characters/player-bases/player-base-female-slim-wavy-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "slim",
+      "hairSilhouette": "wavy",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "player-base-female-average-bun",
+      "file": "public/assets/characters/player-bases/player-base-female-average-bun-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "character-full-body",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "average",
+      "hairSilhouette": "bun",
+      "status": "generated-unintegrated",
+      "provenance": "AI-generated shared character sheet; individual silhouettes isolated with local foreground segmentation; manual edge review pending",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "animationReady": false,
+      "wardrobeLayersSeparate": false,
+      "qualityNotes": "Transparent corners and consistent canvas verified. Not rigged; outfit is baked into base artwork; inspect hair/hand/foot edges before production use."
+    },
+    {
+      "id": "character-portrait-male-athletic-curly",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-athletic-curly-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-male-athletic-curly"
+    },
+    {
+      "id": "character-portrait-male-muscular-short",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-muscular-short-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-male-muscular-short"
+    },
+    {
+      "id": "character-portrait-male-slim-wavy",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-slim-wavy-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-male-slim-wavy"
+    },
+    {
+      "id": "character-portrait-male-average-short",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-average-short-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-male-average-short"
+    },
+    {
+      "id": "character-portrait-female-athletic-braids",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-athletic-braids-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-female-athletic-braids"
+    },
+    {
+      "id": "character-portrait-female-curvy-natural",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-curvy-natural-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-female-curvy-natural"
+    },
+    {
+      "id": "character-portrait-female-slim-wavy",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-slim-wavy-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-female-slim-wavy"
+    },
+    {
+      "id": "character-portrait-female-average-bun",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-average-bun-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "status": "generated-unintegrated",
+      "derivedFrom": "player-base-female-average-bun"
+    },
+    {
+      "id": "npc-mentor-professional-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-mentor-professional-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-creative-partner-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-creative-partner-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-elder-craftsman-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-elder-craftsman-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-athlete-competitor-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-athlete-competitor-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-medical-professional-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-medical-professional-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-creator-musician-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-creator-musician-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-community-leader-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-community-leader-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-elder-community-mentor-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-elder-community-mentor-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; edge QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    }
+  ],
+  "notes": [
+    "This checkpoint is not the final whole-game library.",
+    "All character and NPC art remains generated-unintegrated until manual visual approval and runtime integration.",
+    "Promotional concept boards are intentionally excluded from production asset counts."
+  ]
+}

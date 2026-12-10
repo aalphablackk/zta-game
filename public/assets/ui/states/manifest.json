@@ -1,0 +1,208 @@
+{
+  "batch": "ui-state-indicators-8",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 8,
+  "assets": [
+    {
+      "id": "ui-state-owned",
+      "title": "Owned",
+      "sourceFile": "public/assets/ui/states/ui-state-owned.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-equipped",
+      "title": "Equipped",
+      "sourceFile": "public/assets/ui/states/ui-state-equipped.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-locked",
+      "title": "Locked",
+      "sourceFile": "public/assets/ui/states/ui-state-locked.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-disabled",
+      "title": "Disabled",
+      "sourceFile": "public/assets/ui/states/ui-state-disabled.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-error",
+      "title": "Error",
+      "sourceFile": "public/assets/ui/states/ui-state-error.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-success",
+      "title": "Success",
+      "sourceFile": "public/assets/ui/states/ui-state-success.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-warning",
+      "title": "Warning",
+      "sourceFile": "public/assets/ui/states/ui-state-warning.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    },
+    {
+      "id": "ui-state-loading",
+      "title": "Loading",
+      "sourceFile": "public/assets/ui/states/ui-state-loading.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-state-indicator",
+      "provenance": "Project-authored original SVG UI state artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "inventory",
+        "shop",
+        "upgrades",
+        "forms",
+        "all-ui-screens"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-state-indicator"
+    }
+  ]
+}

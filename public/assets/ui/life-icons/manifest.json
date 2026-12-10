@@ -1,0 +1,283 @@
+{
+  "family": "life-system-icons",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "life-hunger-v01",
+      "name": "Hunger",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-hunger-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-hygiene-v01",
+      "name": "Hygiene",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-hygiene-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-energy-v01",
+      "name": "Energy",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-energy-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-social-v01",
+      "name": "Social",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-social-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-fun-v01",
+      "name": "Fun",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-fun-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-health-v01",
+      "name": "Health",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-health-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-stress-v01",
+      "name": "Stress",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-stress-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-confidence-v01",
+      "name": "Confidence",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-confidence-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-knowledge-v01",
+      "name": "Knowledge",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-knowledge-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-creativity-v01",
+      "name": "Creativity",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-creativity-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-fitness-v01",
+      "name": "Fitness",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-fitness-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-reputation-v01",
+      "name": "Reputation",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-reputation-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    }
+  ]
+}

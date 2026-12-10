@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<title>ZTA City six-neighbourhood world map base</title>
+<defs>
+ <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#344e59"/><stop offset="1" stop-color="#243747"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#286178"/><stop offset="1" stop-color="#173c59"/></linearGradient>
+ <pattern id="blocks" width="64" height="64" patternUnits="userSpaceOnUse"><rect x="8" y="8" width="42" height="38" rx="5" fill="#f1d6a2" fill-opacity=".13"/><path d="M8 55 H50" stroke="#f1d6a2" stroke-opacity=".12" stroke-width="3"/></pattern>
+</defs>
+<rect width="1600" height="1000" fill="url(#water)"/>
+<path d="M0 0 H1600 V1000 H0Z" fill="url(#land)"/>
+<!-- river and coastline -->
+<path d="M-30 660 C220 570 280 780 510 710 S820 510 1030 600 S1320 820 1630 700 V1000 H-30Z" fill="url(#water)" stroke="#78b7c3" stroke-width="18"/>
+<!-- six districts -->
+<path d="M70 80 L620 70 L680 370 L480 520 L80 450Z" fill="#557b86" stroke="#d5c18e" stroke-width="12"/>
+<path d="M650 70 L1510 80 L1500 420 L1040 520 L680 370Z" fill="#6a6b78" stroke="#d5c18e" stroke-width="12"/>
+<path d="M80 470 L480 540 L650 800 L300 900 L40 760Z" fill="#587b5d" stroke="#d5c18e" stroke-width="12"/>
+<path d="M500 540 L1030 540 L1120 850 L650 900Z" fill="#8a765a" stroke="#d5c18e" stroke-width="12"/>
+<path d="M1050 530 L1510 440 L1570 720 L1160 850Z" fill="#785c75" stroke="#d5c18e" stroke-width="12"/>
+<path d="M700 90 L1050 100 L1040 500 L680 500Z" fill="#52728d" fill-opacity=".65" stroke="#d5c18e" stroke-width="12"/>
+<!-- street grids -->
+<g fill="none" stroke="#e9d8b7" stroke-opacity=".5" stroke-width="12" stroke-linecap="round"><path d="M120 250 L1450 260 M90 420 L1480 430 M260 110 L310 800 M520 100 L650 850 M850 100 L900 840 M1180 120 L1250 760 M1400 120 L1450 650"/><path d="M120 250 L1450 260 M90 420 L1480 430" stroke-width="22"/></g>
+<!-- parks and landmarks -->
+<g fill="#8bb47a" stroke="#d6c58e" stroke-width="8"><path d="M160 560 Q280 500 390 580 L350 730 L190 740Z"/><path d="M700 610 Q810 560 920 630 L900 760 L730 780Z"/><path d="M1260 560 Q1360 520 1450 590 L1420 690 L1290 710Z"/></g>
+<g fill="#e5c47c" stroke="#2c3e4d" stroke-width="8"><circle cx="340" cy="260" r="38"/><circle cx="1110" cy="250" r="38"/><circle cx="330" cy="650" r="38"/><circle cx="820" cy="690" r="38"/><circle cx="1370" cy="620" r="38"/><circle cx="850" cy="300" r="38"/></g>
+<g fill="#f8e8c8"><path d="M340 225 L360 260 L340 295 L320 260Z"/><path d="M1110 215 L1130 250 L1110 285 L1090 250Z"/><path d="M330 615 L350 650 L330 685 L310 650Z"/><path d="M820 655 L840 690 L820 725 L800 690Z"/><path d="M1370 585 L1390 620 L1370 655 L1350 620Z"/><path d="M850 265 L870 300 L850 335 L830 300Z"/></g>
+<rect width="1600" height="1000" fill="url(#blocks)"/>
+<rect x="18" y="18" width="1564" height="964" rx="26" fill="none" stroke="#e5c47c" stroke-opacity=".6" stroke-width="16"/>
+</svg>

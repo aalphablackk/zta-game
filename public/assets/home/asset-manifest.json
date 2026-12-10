@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": "2.0.0",
+  "status": "partial-generated-library",
+  "branchTarget": "feature/phase-2-core-engine",
+  "currency": "USD",
+  "currencyStorage": "integer-cents",
+  "policy": "Stable IDs; artwork is presentation-only; engine owns ownership, purchase validation, upgrade prerequisites and functional effects.",
+  "assets": [
+    {
+      "id": "furniture-bed-starter-v01",
+      "category": "home-furniture",
+      "family": "bed",
+      "tier": "starter",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-starter-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 0,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-bed-improved-v01",
+      "category": "home-furniture",
+      "family": "bed",
+      "tier": "improved",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-improved-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 600,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-bed-premium-v01",
+      "category": "home-furniture",
+      "family": "bed",
+      "tier": "premium",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-premium-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 1500,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-bed-luxury-v01",
+      "category": "home-furniture",
+      "family": "bed",
+      "tier": "luxury",
+      "sourceFile": "public/assets/home/furniture/beds/furniture-bed-luxury-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 3500,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-sofa-starter-v01",
+      "category": "home-furniture",
+      "family": "sofa",
+      "tier": "starter",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-starter-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 0,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-sofa-improved-v01",
+      "category": "home-furniture",
+      "family": "sofa",
+      "tier": "improved",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-improved-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 250,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-sofa-premium-v01",
+      "category": "home-furniture",
+      "family": "sofa",
+      "tier": "premium",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-premium-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 700,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-sofa-luxury-v01",
+      "category": "home-furniture",
+      "family": "sofa",
+      "tier": "luxury",
+      "sourceFile": "public/assets/home/furniture/sofas/furniture-sofa-luxury-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 1800,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-desk-starter-v01",
+      "category": "home-furniture",
+      "family": "desk",
+      "tier": "starter",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-starter-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 0,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-desk-study-v01",
+      "category": "home-furniture",
+      "family": "desk",
+      "tier": "study",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-study-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 350,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-desk-executive-v01",
+      "category": "home-furniture",
+      "family": "desk",
+      "tier": "executive",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-executive-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 900,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-desk-creative-workstation-v01",
+      "category": "home-furniture",
+      "family": "desk",
+      "tier": "creative-workstation",
+      "sourceFile": "public/assets/home/furniture/desks/furniture-desk-creative-workstation-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 2200,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-wardrobe-starter-v01",
+      "category": "home-furniture",
+      "family": "wardrobe",
+      "tier": "starter",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-starter-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 0,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-wardrobe-expanded-v01",
+      "category": "home-furniture",
+      "family": "wardrobe",
+      "tier": "expanded",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-expanded-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 400,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-wardrobe-premium-v01",
+      "category": "home-furniture",
+      "family": "wardrobe",
+      "tier": "premium",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-premium-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 950,
+      "priceStatus": "provisional-balance-placeholder"
+    },
+    {
+      "id": "furniture-wardrobe-walk-in-v01",
+      "category": "home-furniture",
+      "family": "wardrobe",
+      "tier": "walk-in",
+      "sourceFile": "public/assets/home/furniture/wardrobes/furniture-wardrobe-walk-in-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-prop-medium",
+      "provenance": "original AI-generated asset, cleaned and isolated from 4x4 source atlas",
+      "licence": "OpenAI-generated original artwork; review applicable terms before commercial distribution",
+      "reuse": [
+        "starter-home",
+        "home-upgrade-preview",
+        "future-housing-interiors"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "use corresponding family starter asset",
+      "priceUsdCents": 2400,
+      "priceStatus": "provisional-balance-placeholder"
+    }
+  ],
+  "environment": [
+    {
+      "id": "environment-starter-room-plate-v01",
+      "sourceFile": "public/assets/home/rooms/starter-room-environment-plate.webp",
+      "width": 1672,
+      "height": 941,
+      "format": "webp",
+      "alpha": false,
+      "status": "generated-unintegrated",
+      "note": "Empty room plate: left-side sunset city window, dark indigo walls, warm wood floor. Not a complete furnished scene."
+    }
+  ],
+  "upgradeFamilies": [
+    {
+      "id": "bed-quality",
+      "tiers": [
+        "starter",
+        "improved",
+        "premium",
+        "luxury"
+      ],
+      "assetIds": [
+        "furniture-bed-starter-v01",
+        "furniture-bed-improved-v01",
+        "furniture-bed-premium-v01",
+        "furniture-bed-luxury-v01"
+      ]
+    },
+    {
+      "id": "sofa-seating",
+      "tiers": [
+        "starter",
+        "improved",
+        "premium",
+        "luxury"
+      ],
+      "assetIds": [
+        "furniture-sofa-starter-v01",
+        "furniture-sofa-improved-v01",
+        "furniture-sofa-premium-v01",
+        "furniture-sofa-luxury-v01"
+      ]
+    },
+    {
+      "id": "desk-workstation",
+      "tiers": [
+        "starter",
+        "study",
+        "executive",
+        "creative-workstation"
+      ],
+      "assetIds": [
+        "furniture-desk-starter-v01",
+        "furniture-desk-study-v01",
+        "furniture-desk-executive-v01",
+        "furniture-desk-creative-workstation-v01"
+      ]
+    },
+    {
+      "id": "wardrobe-storage",
+      "tiers": [
+        "starter",
+        "expanded",
+        "premium",
+        "walk-in"
+      ],
+      "assetIds": [
+        "furniture-wardrobe-starter-v01",
+        "furniture-wardrobe-expanded-v01",
+        "furniture-wardrobe-premium-v01",
+        "furniture-wardrobe-walk-in-v01"
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a first production asset batch, not the complete whole-game asset catalogue.",
+    "The supplied starter room plate is an empty environment layer and is not itself the exact furnished reference composition.",
+    "Furniture sprite exports are generated from a 4x4 atlas; inspect and refine edges/anchors before final runtime approval.",
+    "Kitchen, bathroom, TV, storage, lighting, decor, character, exterior and city assets are not included in this batch.",
+    "No repository files have been committed or integrated by this ZIP."
+  ]
+}

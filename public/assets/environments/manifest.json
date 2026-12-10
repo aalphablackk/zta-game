@@ -1,0 +1,98 @@
+{
+  "version": "1.0.0",
+  "status": "generated-unintegrated",
+  "assets": [
+    {
+      "id": "environment-residential-street",
+      "category": "environment-plate",
+      "sourceFile": "public/assets/environments/city/environment-residential-street-v01.webp",
+      "format": "webp",
+      "width": 1536,
+      "height": 864,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "scene-background-16x9",
+      "provenance": "AI-generated 2x2 scene sheet; quadrant cropped and resized; manual visual QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "world-map-destination",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "environment-generic-background"
+    },
+    {
+      "id": "environment-music-studio",
+      "category": "environment-plate",
+      "sourceFile": "public/assets/environments/venues/environment-music-studio-v01.webp",
+      "format": "webp",
+      "width": 1536,
+      "height": 864,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "scene-background-16x9",
+      "provenance": "AI-generated 2x2 scene sheet; quadrant cropped and resized; manual visual QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "world-map-destination",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "environment-generic-background"
+    },
+    {
+      "id": "environment-public-library",
+      "category": "environment-plate",
+      "sourceFile": "public/assets/environments/venues/environment-public-library-v01.webp",
+      "format": "webp",
+      "width": 1536,
+      "height": 864,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "scene-background-16x9",
+      "provenance": "AI-generated 2x2 scene sheet; quadrant cropped and resized; manual visual QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "world-map-destination",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "environment-generic-background"
+    },
+    {
+      "id": "environment-modern-gym",
+      "category": "environment-plate",
+      "sourceFile": "public/assets/environments/venues/environment-modern-gym-v01.webp",
+      "format": "webp",
+      "width": 1536,
+      "height": 864,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "scaleClass": "scene-background-16x9",
+      "provenance": "AI-generated 2x2 scene sheet; quadrant cropped and resized; manual visual QA pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "world-map-destination",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "environment-generic-background"
+    }
+  ]
+}

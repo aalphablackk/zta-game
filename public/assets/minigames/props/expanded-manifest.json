@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 14,
+  "assets": [
+    {
+      "id": "prop-mg13-read-the-room",
+      "title": "MG-13 Read the Room",
+      "sourceFile": "public/assets/minigames/props/prop-mg13-read-the-room.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg14-quiz-sprint",
+      "title": "MG-14 Quiz Sprint",
+      "sourceFile": "public/assets/minigames/props/prop-mg14-quiz-sprint.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg15-trade-haggle",
+      "title": "MG-15 Trade & Haggle",
+      "sourceFile": "public/assets/minigames/props/prop-mg15-trade-haggle.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg16-budget-balancer",
+      "title": "MG-16 Budget Balancer",
+      "sourceFile": "public/assets/minigames/props/prop-mg16-budget-balancer.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg17-steady-trace",
+      "title": "MG-17 Steady Trace",
+      "sourceFile": "public/assets/minigames/props/prop-mg17-steady-trace.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg18-balance-stack",
+      "title": "MG-18 Balance Stack",
+      "sourceFile": "public/assets/minigames/props/prop-mg18-balance-stack.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg19-route-planner",
+      "title": "MG-19 Route Planner",
+      "sourceFile": "public/assets/minigames/props/prop-mg19-route-planner.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg20-mix-lab",
+      "title": "MG-20 Mix Lab",
+      "sourceFile": "public/assets/minigames/props/prop-mg20-mix-lab.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg21-clue-board",
+      "title": "MG-21 Clue Board",
+      "sourceFile": "public/assets/minigames/props/prop-mg21-clue-board.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg22-pace-meter",
+      "title": "MG-22 Pace Meter",
+      "sourceFile": "public/assets/minigames/props/prop-mg22-pace-meter.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg23-aim-shoot",
+      "title": "MG-23 Aim & Shoot",
+      "sourceFile": "public/assets/minigames/props/prop-mg23-aim-shoot.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg24-plate-spinner",
+      "title": "MG-24 Plate Spinner",
+      "sourceFile": "public/assets/minigames/props/prop-mg24-plate-spinner.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg25-tune-dial",
+      "title": "MG-25 Tune Dial",
+      "sourceFile": "public/assets/minigames/props/prop-mg25-tune-dial.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    },
+    {
+      "id": "prop-mg26-calm-reset",
+      "title": "MG-26 Calm Reset",
+      "sourceFile": "public/assets/minigames/props/prop-mg26-calm-reset.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-mechanic-prop",
+      "provenance": "Project-authored original SVG mechanic prop illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals",
+        "accessibility-preview"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-prop"
+    }
+  ]
+}

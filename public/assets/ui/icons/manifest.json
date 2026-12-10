@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "generated-vector-ui-starters-unintegrated",
+  "icons": [
+    {
+      "id": "ui-icon-home",
+      "sourceFile": "public/assets/ui/icons/home.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-career",
+      "sourceFile": "public/assets/ui/icons/career.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-people",
+      "sourceFile": "public/assets/ui/icons/people.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-money",
+      "sourceFile": "public/assets/ui/icons/money.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-inventory",
+      "sourceFile": "public/assets/ui/icons/inventory.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-health",
+      "sourceFile": "public/assets/ui/icons/health.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-education",
+      "sourceFile": "public/assets/ui/icons/education.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-calendar",
+      "sourceFile": "public/assets/ui/icons/calendar.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-car",
+      "sourceFile": "public/assets/ui/icons/car.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "ui-icon-music",
+      "sourceFile": "public/assets/ui/icons/music.svg",
+      "format": "svg",
+      "viewBox": "0 0 24 24",
+      "provenance": "Original simple vector glyph authored for ZTA UI starter library",
+      "licence": "Project-authored",
+      "status": "generated-unintegrated"
+    }
+  ]
+}

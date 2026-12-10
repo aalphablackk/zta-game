@@ -1,0 +1,297 @@
+{
+  "batch": "home-wall-floor-materials-12",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 12,
+  "assets": [
+    {
+      "id": "material-wall-plaster",
+      "category": "Wall",
+      "title": "Plaster Wall",
+      "sourceFile": "public/assets/home/materials/material-wall-plaster.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-wall-painted",
+      "category": "Wall",
+      "title": "Painted Wall",
+      "sourceFile": "public/assets/home/materials/material-wall-painted.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-wall-brick",
+      "category": "Wall",
+      "title": "Brick Wall",
+      "sourceFile": "public/assets/home/materials/material-wall-brick.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-wall-concrete",
+      "category": "Wall",
+      "title": "Concrete Wall",
+      "sourceFile": "public/assets/home/materials/material-wall-concrete.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-wall-wallpaper",
+      "category": "Wall",
+      "title": "Patterned Wallpaper",
+      "sourceFile": "public/assets/home/materials/material-wall-wallpaper.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-wall-wood-panel",
+      "category": "Wall",
+      "title": "Wood Panel Wall",
+      "sourceFile": "public/assets/home/materials/material-wall-wood-panel.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-hardwood",
+      "category": "Floor",
+      "title": "Hardwood Floor",
+      "sourceFile": "public/assets/home/materials/material-floor-hardwood.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-tile",
+      "category": "Floor",
+      "title": "Ceramic Tile",
+      "sourceFile": "public/assets/home/materials/material-floor-tile.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-carpet",
+      "category": "Floor",
+      "title": "Soft Carpet",
+      "sourceFile": "public/assets/home/materials/material-floor-carpet.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-concrete",
+      "category": "Floor",
+      "title": "Polished Concrete",
+      "sourceFile": "public/assets/home/materials/material-floor-concrete.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-marble",
+      "category": "Floor",
+      "title": "Premium Marble",
+      "sourceFile": "public/assets/home/materials/material-floor-marble.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    },
+    {
+      "id": "material-floor-stone",
+      "category": "Floor",
+      "title": "Stone Tile",
+      "sourceFile": "public/assets/home/materials/material-floor-stone.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "seamless-home-material-tile",
+      "provenance": "Project-authored original SVG material tile",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-room-shells",
+        "property-upgrades",
+        "interior-customization"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "default-wall-or-floor-material"
+    }
+  ],
+  "notes": "Six wall and six floor material tiles. Seamless tiling must be visually checked at multiple scales and under room lighting."
+}

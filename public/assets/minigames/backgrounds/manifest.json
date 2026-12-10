@@ -1,0 +1,570 @@
+{
+  "batch": "minigame-backgrounds-12",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 26,
+  "assets": [
+    {
+      "id": "mg01-tap-dodge-park",
+      "title": "Tap Dodge",
+      "family": "runner",
+      "sourceFile": "public/assets/minigames/backgrounds/mg01-tap-dodge-park.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg02-rhythm-stage",
+      "title": "Rhythm Timing",
+      "family": "rhythm",
+      "sourceFile": "public/assets/minigames/backgrounds/mg02-rhythm-stage.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg03-sweet-spot-arena",
+      "title": "Sweet-Spot Meter",
+      "family": "meter",
+      "sourceFile": "public/assets/minigames/backgrounds/mg03-sweet-spot-arena.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg04-sequence-memory-lab",
+      "title": "Sequence Memory",
+      "family": "memory",
+      "sourceFile": "public/assets/minigames/backgrounds/mg04-sequence-memory-lab.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg05-dialogue-cafe",
+      "title": "Dialogue Duel",
+      "family": "dialogue",
+      "sourceFile": "public/assets/minigames/backgrounds/mg05-dialogue-cafe.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg06-lane-steering-city",
+      "title": "Lane Steering",
+      "family": "racing",
+      "sourceFile": "public/assets/minigames/backgrounds/mg06-lane-steering-city.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg07-swipe-parry-gym",
+      "title": "Swipe & Parry",
+      "family": "combat",
+      "sourceFile": "public/assets/minigames/backgrounds/mg07-swipe-parry-gym.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg08-rush-management-kitchen",
+      "title": "Rush Management",
+      "family": "rush",
+      "sourceFile": "public/assets/minigames/backgrounds/mg08-rush-management-kitchen.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg09-repair-puzzle-workshop",
+      "title": "Repair Puzzle",
+      "family": "repair",
+      "sourceFile": "public/assets/minigames/backgrounds/mg09-repair-puzzle-workshop.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg10-hold-release-rooftop",
+      "title": "Hold & Release",
+      "family": "precision",
+      "sourceFile": "public/assets/minigames/backgrounds/mg10-hold-release-rooftop.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg11-spot-pick-market",
+      "title": "Spot & Pick",
+      "family": "search",
+      "sourceFile": "public/assets/minigames/backgrounds/mg11-spot-pick-market.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "mg12-choice-scene-crossroads",
+      "title": "Choice Scene",
+      "family": "choice",
+      "sourceFile": "public/assets/minigames/backgrounds/mg12-choice-scene-crossroads.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "minigame-background-16x9",
+      "provenance": "Project-authored original SVG vector illustration; generated from reusable scene primitives",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "minigame-family",
+        "event-visuals"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-minigame-background"
+    },
+    {
+      "id": "zta.minigame.background.mg13.read.the.room",
+      "name": "Read the Room background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg13-read-the-room.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG13-READ-THE-ROOM",
+      "setting": "community lounge"
+    },
+    {
+      "id": "zta.minigame.background.mg14.quiz.sprint",
+      "name": "Quiz Sprint background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg14-quiz-sprint.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG14-QUIZ-SPRINT",
+      "setting": "learning hall"
+    },
+    {
+      "id": "zta.minigame.background.mg15.trade.haggle",
+      "name": "Trade & Haggle background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg15-trade-haggle.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG15-TRADE-HAGGLE",
+      "setting": "street market"
+    },
+    {
+      "id": "zta.minigame.background.mg16.budget.balancer",
+      "name": "Budget Balancer background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg16-budget-balancer.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG16-BUDGET-BALANCER",
+      "setting": "home planning desk"
+    },
+    {
+      "id": "zta.minigame.background.mg17.steady.trace",
+      "name": "Steady Trace background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg17-steady-trace.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG17-STEADY-TRACE",
+      "setting": "maker lab"
+    },
+    {
+      "id": "zta.minigame.background.mg18.balance.stack",
+      "name": "Balance Stack background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg18-balance-stack.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG18-BALANCE-STACK",
+      "setting": "warehouse studio"
+    },
+    {
+      "id": "zta.minigame.background.mg19.route.planner",
+      "name": "Route Planner background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg19-route-planner.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG19-ROUTE-PLANNER",
+      "setting": "transit hub"
+    },
+    {
+      "id": "zta.minigame.background.mg20.mix.lab",
+      "name": "Mix Lab background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg20-mix-lab.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG20-MIX-LAB",
+      "setting": "creative sound lab"
+    },
+    {
+      "id": "zta.minigame.background.mg21.clue.board",
+      "name": "Clue Board background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg21-clue-board.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG21-CLUE-BOARD",
+      "setting": "investigation office"
+    },
+    {
+      "id": "zta.minigame.background.mg22.pace.meter",
+      "name": "Pace Meter background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg22-pace-meter.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG22-PACE-METER",
+      "setting": "training track"
+    },
+    {
+      "id": "zta.minigame.background.mg23.aim.shoot",
+      "name": "Aim & Shoot background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg23-aim-shoot.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG23-AIM-SHOOT",
+      "setting": "target practice hall"
+    },
+    {
+      "id": "zta.minigame.background.mg24.plate.spinner",
+      "name": "Plate Spinner background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg24-plate-spinner.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG24-PLATE-SPINNER",
+      "setting": "restaurant kitchen"
+    },
+    {
+      "id": "zta.minigame.background.mg25.tune.dial",
+      "name": "Tune Dial background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg25-tune-dial.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG25-TUNE-DIAL",
+      "setting": "radio booth"
+    },
+    {
+      "id": "zta.minigame.background.mg26.calm.reset",
+      "name": "Calm Reset background plate",
+      "sourceFile": "public/assets/minigames/backgrounds/mg26-calm-reset.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-background",
+      "animation": null,
+      "provenance": "original-authored-vector",
+      "license": "project-owned-original",
+      "reuse": "single-minigame-scene",
+      "status": "generated-unintegrated",
+      "minigame": "MG26-CALM-RESET",
+      "setting": "quiet garden room"
+    }
+  ],
+  "notes": "26 documented mini-game background plates (MG-01\u2013MG-26), with MG-13\u2013MG-26 added in the expanded set. Visual backgrounds only; scene controls, mechanics and outcomes remain engine-owned.",
+  "family": "minigame-backgrounds",
+  "canvas": {
+    "width": 1600,
+    "height": 900
+  }
+}

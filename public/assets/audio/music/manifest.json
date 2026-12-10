@@ -1,0 +1,89 @@
+{
+  "batch": "original-bgm-loops-4",
+  "date": "2026-12-10",
+  "status": "generated-unintegrated",
+  "count": 4,
+  "assets": [
+    {
+      "id": "bgm-home-calm",
+      "sourceFile": "public/assets/audio/music/bgm-home-calm.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 2,
+      "bitDepth": 16,
+      "durationSeconds": 20.0,
+      "loop": true,
+      "provenance": "Original procedurally composed and synthesized game background music; no samples or third-party compositions",
+      "licence": "project-authored-original-music",
+      "reuse": [
+        "home",
+        "city",
+        "career",
+        "minigames"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silence"
+    },
+    {
+      "id": "bgm-city-day",
+      "sourceFile": "public/assets/audio/music/bgm-city-day.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 2,
+      "bitDepth": 16,
+      "durationSeconds": 20.0,
+      "loop": true,
+      "provenance": "Original procedurally composed and synthesized game background music; no samples or third-party compositions",
+      "licence": "project-authored-original-music",
+      "reuse": [
+        "home",
+        "city",
+        "career",
+        "minigames"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silence"
+    },
+    {
+      "id": "bgm-career-focus",
+      "sourceFile": "public/assets/audio/music/bgm-career-focus.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 2,
+      "bitDepth": 16,
+      "durationSeconds": 20.0,
+      "loop": true,
+      "provenance": "Original procedurally composed and synthesized game background music; no samples or third-party compositions",
+      "licence": "project-authored-original-music",
+      "reuse": [
+        "home",
+        "city",
+        "career",
+        "minigames"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silence"
+    },
+    {
+      "id": "bgm-minigame-energy",
+      "sourceFile": "public/assets/audio/music/bgm-minigame-energy.wav",
+      "format": "wav",
+      "sampleRate": 22050,
+      "channels": 2,
+      "bitDepth": 16,
+      "durationSeconds": 20.0,
+      "loop": true,
+      "provenance": "Original procedurally composed and synthesized game background music; no samples or third-party compositions",
+      "licence": "project-authored-original-music",
+      "reuse": [
+        "home",
+        "city",
+        "career",
+        "minigames"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "silence"
+    }
+  ],
+  "notes": "Four original 32-second stereo loop tracks generated from synthesized chords, melody, bass and percussion. Listen-test and loop QA required."
+}
