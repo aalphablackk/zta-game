@@ -100,3 +100,8 @@ Seven editable 1600×900 SVG room shells are prepared for couch/temporary, share
 ## Mini-game foreground prop batch — 2026-12-10
 
 Twelve editable SVG foreground props are prepared and registered for MG-01 through MG-12. The batch includes a contact sheet and QA report; XML parsing and preview rendering pass. These props do not complete the mini-games: controls, hit regions, characters, animation, HUD, results and engine mappings remain separate work.
+
+
+## Original audio starter batch — 2026-12-10
+
+Sixteen original procedural WAV files are prepared: twelve UI/gameplay effects and four ambient beds. They are registered in the canonical manifest with durations, loop flags and provenance. WAV header/sample checks pass. They remain generated-unintegrated pending listening review, mix/loop QA, playback integration and accessibility validation.
