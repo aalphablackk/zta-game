@@ -450,3 +450,17 @@ The owner supplied a browser screenshot after the illustrated life-hub redesign.
 These corrections improve the current implementation but do not establish parity with the PDF. The avatar and furniture are still interim SVG/CSS artwork. The next work must focus on proper original illustrated assets (character base models and room/furniture art), consistent character proportions, clear object hit areas, and visual composition that is reviewed at the target desktop and phone widths. Do not move to additional gameplay systems until the owner accepts the visual direction.
 
 **Documentation policy:** update this handoff, docs/CHANGELOG.md, and the relevant design specification for each substantial visual implementation/review. Keep the current PDF as the only visual authority; do not silently substitute a new art direction.
+
+
+## 16. Art pipeline decision and first environment asset — 2026-12-10
+
+The owner explicitly requested a substantially better visual result and approved a zero-cost rendering/art toolchain. Decision D-049 records PixiJS 8.23.x (MIT) with the existing Next.js/React shell and pure TypeScript engine; Krita is the free 2D authoring/cleanup tool and Blender is optional for 2.5D production. See `docs/ART_PIPELINE.md`.
+
+A first original empty starter-room background plate has been generated at 1600×900 and optimized to WebP. A downloadable ZIP was prepared with the exact repository folder structure:
+- `public/assets/world/starter-room-background.webp`
+- `docs/art/visual-reference-life-hub.webp`
+- `ZTA-ART-PACK-README.md`
+
+The CSS scene references the room plate path and hides the previous fake CSS wall/window/poster/plant/floor/rug decoration. The asset ZIP still needs to be extracted into the repository root by the owner; it has not been committed as a binary asset. Current avatar and furniture are still prototypes. PixiJS dependency/lockfile and runtime integration are outstanding; do not claim PixiJS is installed or rendering.
+
+Next: owner extracts the art pack, then integrate PixiJS with a responsive scene container, independent furniture sprites and hit regions, character sprite assets and engine-dispatched selection. Verify asset load/fallback, reduced motion, touch/keyboard, saves, all tests and build. Do not expand other gameplay systems before owner visual approval.
