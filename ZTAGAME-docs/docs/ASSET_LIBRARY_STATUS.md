@@ -230,3 +230,7 @@ The working package contains 82 PNG, 5 WebP, 272 SVG and 20 WAV files. All 373 m
 ## Home living furniture expansion — 2026-12-10
 
 Thirteen editable SVG home objects are prepared: dining table/chair, bedside nightstand/lamp, desk chair, laptop, monitor, keyboard, mouse, bookshelf, coffee table, accent armchair and wall clock. XML validation and preview rendering pass. Perspective, footprints, anchors, occlusion, placement and runtime integration remain outstanding.
+
+
+## Provenance and licensing
+A provenance register now documents supplied reference material, generated raster assets, authored SVG assets and procedural audio. Source sheets and per-family manifests are retained. External commercial release still requires review of applicable generated-art and platform terms; no legal clearance or exclusive copyright guarantee is claimed.
