@@ -1,0 +1,30 @@
+# ZTA Asset Library — Automated Validation Report
+
+Date: 2026-12-10
+Branch: `feature/phase-2-core-engine`
+Status: partial generated library; not final; not runtime-integrated.
+
+## Current working package inventory
+- 82 PNG files decoded successfully.
+- 5 WebP files decoded successfully.
+- 216 SVG files parsed as XML successfully.
+- 16 WAV files passed header/sample checks (mono, 22.05 kHz, 16-bit PCM, non-empty).
+- 313 manifest `sourceFile` references checked; zero missing files.
+- 392 files in the working package, including artwork, source sheets, previews, manifests, documentation and QA notes.
+
+## Qualification
+These are automated file/structure checks only. They do not prove artistic quality, clean edges at native size, character rig fit, correct in-game scale, placement compatibility, accessibility, audio mix quality, runtime loading or engine behavior. Generated assets remain `generated-unintegrated` until manual and runtime acceptance gates pass.
+
+## Outstanding major production/integration work
+- Character base parity and manual edge review; full-body NPC art; approved named NPC profiles, schedules, relationships and story data.
+- Character animation atlases for the documented shared animation vocabulary.
+- Avatar fit, occlusion and compatibility for hair, expressions, casual wardrobe and career gear.
+- Additional city/neighbourhood interiors, local props, NPC placement, weather/time variants and navigation mapping.
+- Complete scene-specific foreground actors/props, controls, result states and accessibility for all mini-game families.
+- Home object footprints, placement/depth rules, upgrade installation states and engine-owned functional modifier mapping.
+- UI scalable/nine-slice behavior, responsive states, focus/hover/disabled variants and accessibility.
+- Audio listening review, mix/loop QA, playback integration and volume/mute controls.
+- PixiJS loader, fallback handling, caching/performance, responsive scene QA and owner visual sign-off.
+
+## Source of truth
+Canonical stable IDs and planned catalogue remain in `src/content/assets/manifest.json`. The working package contains generated files and per-family manifests. The game engine remains authoritative for prices, ownership, prerequisites, outcomes, schedules, travel and functional modifiers.
