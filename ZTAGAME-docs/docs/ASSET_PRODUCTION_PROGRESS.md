@@ -137,3 +137,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - Automated checks passed: XML parsing and preview rendering for all twelve props.
 - Not complete: interactive controls/hit regions, animations, HUD, result states, accessibility and engine mapping.
+
+
+### 2026-12-10 — original procedural audio starter batch
+- Created 16 mono 22.05 kHz 16-bit PCM WAV files: 12 UI/gameplay effects and 4 ambient beds.
+- Added stable IDs, duration/loop metadata, per-family manifest and QA report; registered audio assets in the canonical manifest.
+- Automated WAV header and sample-data checks passed for all 16 files.
+- Not complete: listening review, mix/loop quality, playback integration, device testing, mute/volume controls and accessibility.
