@@ -949,3 +949,9 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added twelve life-system SVG indicators for hunger, hygiene, energy, social, fun, health, stress, confidence, knowledge, creativity, fitness and reputation.
 - Registered all three families in the canonical manifest; added per-family manifests, contact sheets and QA reports.
 - XML parsing and preview rendering pass. Placement/collision and life-system values, thresholds, accessibility labels and transitions remain engine/UI responsibilities.
+
+
+## 66. Whole-library navigation index — 2026-12-10
+
+- Added `ZTAGAME-docs/docs/ASSET_INDEX.md` to link the asset families, manifests and QA reports by system.
+- The index distinguishes visual starters from runtime-complete assets and points to the canonical manifest and provenance/validation records.
