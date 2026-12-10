@@ -238,3 +238,9 @@
 - Added 31 project-authored SVG icons covering the twelve documented minigame mechanics, eleven career archetypes and eight VFX/feedback states.
 - Registered batch metadata in the canonical manifest and added per-family manifests plus automated QA documentation.
 - Binary assets remain generated-unintegrated; manual visual review, renderer loading and in-game acceptance are outstanding.
+
+
+## 2026-12-10 — Career props, inventory and life-system icons
+- Added 33 project-authored SVG icons: 11 career props, 16 inventory objects and 6 life-system UI symbols.
+- Registered stable IDs and batch metadata in the canonical manifest and created a per-family manifest.
+- All 74 SVG files in the working package passed XML parsing; the new icon family uses a 256×256 viewBox. Runtime integration and visual/accessibility approval remain outstanding.
