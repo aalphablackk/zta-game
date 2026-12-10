@@ -679,3 +679,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, role labels, anchors and reuse/provenance metadata in a per-family manifest and the canonical asset manifest; added contact sheet and QA report.
 - XML parsing and PNG preview rendering passed for all twelve.
 - Together with the earlier eight NPC raster portraits, the package now contains twenty NPC portrait assets, not twenty complete NPC characters. Style normalization, identity/relationship data, expressions/animations, full-body sprites and runtime integration remain outstanding.
+
+
+## 39. NPC roster index and completeness guardrail — 2026-12-10
+
+- Added `public/assets/characters/npc-roster.json`, indexing twenty portrait assets against twenty provisional role slots.
+- Registered the roster pointer in the canonical manifest and added `NPC_ROSTER_STATUS.md`.
+- Explicitly tracked missing profile data, full-body sprites and expression/animation work per entry. This is not a claim of twenty completed NPCs: names, age bands, personality, goals, schedules, locations, skills, relationships, memories, availability and story flags remain to be authored as required by WORLD_SYSTEMS.md.
