@@ -105,3 +105,8 @@ Twelve editable SVG foreground props are prepared and registered for MG-01 throu
 ## Original audio starter batch — 2026-12-10
 
 Sixteen original procedural WAV files are prepared: twelve UI/gameplay effects and four ambient beds. They are registered in the canonical manifest with durations, loop flags and provenance. WAV header/sample checks pass. They remain generated-unintegrated pending listening review, mix/loop QA, playback integration and accessibility validation.
+
+
+## City location scene batch — 2026-12-10
+
+Six editable SVG location backdrops are prepared for city center, university campus, market district, cafe/nightlife strip, hospital campus and racing circuit. XML validation and preview rendering pass. These are scene backdrops only; complete neighbourhood maps, NPCs, vehicles, local props, weather/time variants and runtime integration remain outstanding.
