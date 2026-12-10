@@ -89,3 +89,10 @@
 - Configured static export to `out/` and Firebase Hosting configuration targeting that directory; Firebase CLI initialization and deployment remain pending.
 - Added GitHub Actions CI for lint, typecheck, tests and production build, plus root agent instructions.
 - Local dependency installation, lockfile generation and validation are pending; no Supabase, Cloudflare, billing or production deployment was created.
+
+
+## 2026-12-10 — Local verification feedback and lint fix
+- Owner ran npm install successfully (404 packages added, 0 reported vulnerabilities), typecheck, tests (2 passed) and production build (static routes generated) successfully.
+- Lint identified a plain anchor for internal home navigation; replaced it with Next.js `Link`.
+- Renamed Vitest configuration to `.mts` to address the ESM config-loader warning. Confirmation rerun remains pending.
+- ESLint package deprecation warning was observed during installation and is recorded for dependency review.
