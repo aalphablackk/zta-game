@@ -608,3 +608,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - All audio is procedurally synthesized from generated waveforms/noise; no third-party recordings or copyrighted music are used.
 - Added stable IDs, durations, loop flags and provenance in `public/assets/audio/manifest.json`; registered the family in the canonical manifest.
 - WAV header/sample-data checks passed for all sixteen files. Listening review, mix/loop QA, playback integration, volume/mute controls and accessibility validation remain outstanding.
+
+
+## 31. City location scene starter pack — 2026-12-10
+
+- Created six editable 1600×900 SVG location backdrops: city center, university campus, market district, cafe/nightlife strip, hospital campus and racing circuit.
+- Added stable IDs, location family, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all six in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all six scenes.
+- These are location backdrops only, not complete neighbourhood maps or furnished interiors. Signage, NPCs, vehicles, local props, weather/time variants, navigation points, responsive safe zones and runtime integration remain outstanding.
