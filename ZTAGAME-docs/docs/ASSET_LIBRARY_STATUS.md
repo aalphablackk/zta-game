@@ -239,3 +239,8 @@ A provenance register now documents supplied reference material, generated raste
 ## Location interior environment batch — 2026-12-10
 
 Eight editable 1600×900 SVG interior plates are prepared for classroom, clinic, cafe, mechanic workshop, office, music studio, gym and banking hall locations. XML validation and preview rendering pass. Modular props, NPCs, navigation/collision, variants and runtime integration remain outstanding.
+
+
+## Latest working package — 2026-12-10
+
+Added 13 home living furniture objects and 8 location interior plates. Current working package verification: 77 PNG, 5 WebP, 311 SVG and 20 WAV; 436 manifest source-file references resolve with zero missing paths; 520 package files total. Structural checks pass. The package is not final or runtime-integrated; see the validation report for outstanding character, minigame, scene, accessibility, and runtime work.
