@@ -1154,9 +1154,11 @@
   "lifeSystemIconBatch": {
     "date": "2026-12-10",
     "status": "generated-unintegrated",
-    "count": 6,
-    "manifest": "public/assets/items/icons/manifest.json",
-    "notes": "Relationship, friendship, mood, fatigue, sleep and focus icon family."
+    "count": 12,
+    "manifest": "public/assets/ui/life-icons/manifest.json",
+    "preview": "life-system-icons-contact-sheet.jpg",
+    "qaReport": "docs/LIFE_SYSTEM_ICON_QA.md",
+    "notes": "Twelve life-system indicators; values and transitions remain engine/UI responsibilities."
   },
   "wardrobeAssets": [
     {
@@ -10422,5 +10424,600 @@
       "setting": "quiet room",
       "fallback": "generic-minigame-background"
     }
-  ]
+  ],
+  "homeDecorAssets": [
+    {
+      "id": "home-decor-wall-art-v01",
+      "title": "Framed Wall Art",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-art-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-wall-shelf-v01",
+      "title": "Floating Wall Shelf",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-wall-shelf-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-full-length-mirror-v01",
+      "title": "Full-Length Mirror",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-full-length-mirror-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-ceiling-pendant-v01",
+      "title": "Ceiling Pendant Light",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-ceiling-pendant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "ceiling",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-floor-plant-v01",
+      "title": "Tall Floor Plant",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-floor-plant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-table-plant-v01",
+      "title": "Small Table Plant",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-table-plant-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "table",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-area-rug-round-v01",
+      "title": "Round Area Rug",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-area-rug-round-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-window-curtains-v01",
+      "title": "Window Curtains",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-window-curtains-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "wall",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-laundry-hamper-v01",
+      "title": "Laundry Hamper",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-laundry-hamper-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-coat-rack-v01",
+      "title": "Standing Coat Rack",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-coat-rack-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-trash-bin-v01",
+      "title": "Lidded Waste Bin",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-trash-bin-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    },
+    {
+      "id": "home-decor-shoe-rack-v01",
+      "title": "Compact Shoe Rack",
+      "category": "home-decor",
+      "sourceFile": "public/assets/home/decor/interactive/home-decor-shoe-rack-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "placementZone": "floor",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-decor"
+    }
+  ],
+  "lifeSystemIcons": [
+    {
+      "id": "life-hunger-v01",
+      "name": "Hunger",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-hunger-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-hygiene-v01",
+      "name": "Hygiene",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-hygiene-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-energy-v01",
+      "name": "Energy",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-energy-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-social-v01",
+      "name": "Social",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-social-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-fun-v01",
+      "name": "Fun",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-fun-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-health-v01",
+      "name": "Health",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-health-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-stress-v01",
+      "name": "Stress",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-stress-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-confidence-v01",
+      "name": "Confidence",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-confidence-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-knowledge-v01",
+      "name": "Knowledge",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-knowledge-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-creativity-v01",
+      "name": "Creativity",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-creativity-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-fitness-v01",
+      "name": "Fitness",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-fitness-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    },
+    {
+      "id": "life-reputation-v01",
+      "name": "Reputation",
+      "category": "life-system",
+      "sourceFile": "public/assets/ui/life-icons/life-reputation-v01.svg",
+      "format": "svg",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-life-indicator",
+      "provenance": "Project-authored original SVG vector icon",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "life-status",
+        "character-needs",
+        "dashboard-summary",
+        "accessibility-labels"
+      ],
+      "status": "generated-unintegrated"
+    }
+  ],
+  "homeDecorBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 12,
+    "manifest": "public/assets/home/decor/interactive/manifest.json",
+    "preview": "home-decor-expansion-contact-sheet.jpg",
+    "qaReport": "docs/HOME_DECOR_AND_PLACEMENT_QA.md",
+    "notes": "Interactive home decor objects with provisional placement zones."
+  },
+  "homePlacementCatalogue": {
+    "sourceFile": "public/assets/home/placement-catalogue.json",
+    "status": "provisional-metadata-not-engine-integrated",
+    "count": 61,
+    "notes": "Half-tile footprints, floor-contact/interaction anchors, rotation steps and provisional collision hints; all dimensions require in-game calibration."
+  }
 }
