@@ -992,6 +992,8 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added a typed presentation registry that maps stable starter-home instance IDs and Male/Female avatar bases to existing public asset paths; save data and pure engine types remain URL-independent.
 - Replaced the temporary inline SVG player placeholder with the approved player-base sprites for both avatar choices.
 - Replaced CSS-drawn bed, wardrobe, desk and sofa placeholders with their reusable transparent furniture sprites; the computer remains a CSS illustration because no dedicated computer sprite is mapped in this first room slice.
-- Applied the existing starter-room environment plate as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Applied the existing starter-room environment plate through the typed scene registry as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Clarification: this is a first DOM-based integration step only. It does not change the accepted PixiJS renderer decision (D-049); PixiJS installation/runtime integration remains a separate unverified task.
+
 - Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
 - Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.

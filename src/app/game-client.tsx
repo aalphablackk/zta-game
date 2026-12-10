@@ -6,7 +6,7 @@ import { formatGameTime } from "../engine/calendar";
 import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
 import { loadGame, serializeGame } from "../engine/save";
 import type { AvatarBase, GameState } from "../engine/types";
-import { HOME_OBJECT_ASSET_BY_INSTANCE, PLAYER_BASE_ASSETS } from "../content/assets";
+import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../content/assets";
 
 const SAVE_KEY = "zta.local-save.v2";
 const OBJECT_ART: Record<string, string> = {
@@ -165,7 +165,7 @@ export default function GameClient() {
       </aside>
 
       <div className="life-hub-main">
-        <div className="room-stage illustrated-room" aria-label="Your starter room">
+        <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
           <div className="scene-glow" />
           <div className="scene-window"><span className="window-sky" /><span className="window-sun" /><span className="window-city" /><span className="window-frame" /></div>
           <div className="scene-poster poster-one"><span>MAKE<br/>IT<br/>HAPPEN</span></div>

@@ -561,3 +561,5 @@
 - Applied the existing starter-room environment plate as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
 - Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
 - Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
+
+- Clarification: this is a first DOM-based integration step only. It does not change the accepted PixiJS renderer decision (D-049); PixiJS installation/runtime integration remains a separate unverified task.
