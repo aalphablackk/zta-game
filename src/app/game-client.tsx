@@ -62,7 +62,7 @@ export default function GameClient() {
       const saved = window.localStorage.getItem(SAVE_KEY);
       if (saved) setGame(loadGame(saved));
     } catch {
-      setError("Your local save could not be loaded. Your original data has been left untouched; you can start a new game or keep a copy of the save before continuing.");
+      setError("Your local save could not be loaded and has not been overwritten. Starting a new game will replace this saved data.");
     }
     setHydrated(true);
   }, []);
@@ -174,6 +174,6 @@ export default function GameClient() {
         <div className="panel-footer"><span className={"save-indicator" + (saveStatus === "error" ? " save-error" : "")}><i /> {saveStatus === "saved" ? "SAVED ON THIS DEVICE" : "SAVE ERROR"}</span><span>DAY {game.clock.day} · {game.clock.remainingMinutes} MIN LEFT</span></div>
       </aside>
     </section>
-    <footer className="game-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { window.localStorage.removeItem(SAVE_KEY); setGame(null); setMessage(""); setError(""); } }}>Reset local game</button></footer>
+    <footer className="game-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setMessage(""); setError(""); setSaveStatus("saved"); } catch { setError("The browser would not let ZTA clear this local save. Your current game has not been reset."); } } }}>Reset local game</button></footer>
   </main>;
 }
