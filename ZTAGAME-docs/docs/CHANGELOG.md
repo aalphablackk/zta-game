@@ -419,3 +419,9 @@
 ## 2026-12-10 — Scene-flow UI and validation refresh
 - Added eight scene-flow UI SVG skins.
 - Latest validation: 82 PNG, 5 WebP, 272 SVG, 20 WAV; 373 source-file references resolve with zero missing paths; 470 package files.
+
+
+## 2026-12-10 — Home living furniture expansion
+- Added thirteen editable SVG home objects across dining, bedside, desk/computing, storage and living-room families.
+- Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Scene placement and runtime validation remain outstanding.
