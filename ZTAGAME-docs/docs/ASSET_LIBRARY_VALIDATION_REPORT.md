@@ -7,9 +7,9 @@ Status: partial generated library; not final; not runtime-integrated.
 ## Current working package inventory
 - 82 PNG files decoded successfully.
 - 5 WebP files decoded successfully.
-- 256 SVG files parsed as XML successfully.
+- 264 SVG files parsed as XML successfully.
 - 20 WAV files passed header/sample checks (mono, 22.05 kHz, 16-bit PCM, non-empty).
-- 357 manifest `sourceFile` references checked; zero missing files.
+- 365 manifest `sourceFile` references checked; zero missing files.
 - 448 files in the working package, including artwork, source sheets, previews, manifests, documentation and QA notes.
 
 ## Qualification
@@ -31,4 +31,7 @@ Canonical stable IDs and planned catalogue remain in `src/content/assets/manifes
 
 
 ## Latest additions
-The current package also includes 20 city environment props, 12 modular building facades, 8 UI state indicators and 4 original background-music loops. The full validation now reports 82 PNG, 5 WebP, 256 SVG and 20 WAV files; 357 manifest source-file references resolve with zero missing paths; 448 total package files.
+The current package also includes 20 city environment props, 12 modular building facades, 8 UI state indicators and 4 original background-music loops. The full validation now reports 82 PNG, 5 WebP, 264 SVG and 20 WAV files; 357 manifest source-file references resolve with zero missing paths; 459 total package files.
+
+
+Latest refresh also includes eight facial-hair customization overlays; current validated totals are 82 PNG, 5 WebP, 264 SVG and 20 WAV, with 365 manifest sourceFile references resolving and zero missing files across 459 package files.
