@@ -278,3 +278,8 @@ Eight editable SVG interior modules are prepared for doors, windows, stairs and 
 ## Latest home/environment coverage — 2026-12-10
 
 The working package includes 13 home living props, 12 wall/floor material tiles, 8 interior architecture modules and 8 location interior plates. Mini-game visual props cover all 26 documented mechanics. Latest validation is 82 PNG, 5 WebP, 345 SVG and 20 WAV; 446 manifest sourceFile references resolve with zero missing paths; 564 package files. All remain generated-unintegrated pending manual review and runtime acceptance.
+
+
+## Wardrobe accessory expansion — 2026-12-10
+
+Twelve editable SVG accessory overlays are prepared for earrings, necklaces, wristwear, bags, headphones, sunglasses, scarves and hair accessories. XML validation and preview rendering pass. Avatar fit, clipping, occlusion, parity and animation compatibility remain outstanding.
