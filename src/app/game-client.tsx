@@ -52,6 +52,8 @@ export default function GameClient() {
   const [displayName, setDisplayName] = useState("Alex");
   const [avatarBase, setAvatarBase] = useState<AvatarBase>("male");
   const [selectedId, setSelectedId] = useState("bed-01");
+  const [selectedActionId, setSelectedActionId] = useState<string | null>(null);
+  const [saveStatus, setSaveStatus] = useState<"saved" | "error">("saved");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
@@ -69,7 +71,9 @@ export default function GameClient() {
     if (!hydrated || !game) return;
     try {
       window.localStorage.setItem(SAVE_KEY, serializeGame(game));
+      setSaveStatus("saved");
     } catch {
+      setSaveStatus("error");
       setError("Autosave is unavailable in this browser. Your current session is still playable, but progress may not survive a refresh.");
     }
   }, [game, hydrated]);
@@ -85,6 +89,7 @@ export default function GameClient() {
       const next = createInitialState({ displayName, avatarBase, seed: Math.floor(Math.random() * 2_147_483_647) });
       setGame(next);
       setSelectedId("bed-01");
+      setSelectedActionId(null);
       setError("");
       setMessage("Welcome home. Your day begins here.");
     } catch (reason) {
@@ -99,6 +104,7 @@ export default function GameClient() {
       setGame(next);
       setError("");
       const action = selected?.definition.actions.find((item) => item.id === actionId);
+      setSelectedActionId(null);
       setMessage(action ? action.label + " completed." : "Action completed.");
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "That action could not be completed.");
@@ -148,7 +154,7 @@ export default function GameClient() {
         <div className="room-furniture">
           {game.home.objects.map((object) => {
             const definition = HOME_OBJECTS[object.definitionId];
-            return <button key={object.id} className={"room-object " + OBJECT_ART[object.id] + (selectedId === object.id ? " selected" : "")} onClick={() => { setSelectedId(object.id); setError(""); setMessage(""); }} aria-pressed={selectedId === object.id} aria-label={"Select " + (definition?.name ?? "object")}>
+            return <button key={object.id} className={"room-object " + OBJECT_ART[object.id] + (selectedId === object.id ? " selected" : "")} onClick={() => { setSelectedId(object.id); setSelectedActionId(null); setError(""); setMessage(""); }} aria-pressed={selectedId === object.id} aria-label={"Select " + (definition?.name ?? "object")}>
               <ObjectIllustration id={object.id} /><span className="object-label">{definition?.name ?? "Object"}</span>
             </button>;
           })}
@@ -160,11 +166,12 @@ export default function GameClient() {
         <div className="panel-kicker">INTERACTION</div>
         {selected ? <><div className="selected-object-title"><span className="selected-object-icon"><ObjectIllustration id={selectedId}/></span><div><h2>{selected.definition.name}</h2><p>At home · Available now</p></div></div>
           <p className="panel-description">{selectedId === "bed-01" ? "Rest and recover before taking on more of the day." : selectedId === "wardrobe-01" ? "Choose how you want to show up today." : selectedId === "desk-01" ? "Make space for learning, planning and creative work." : selectedId === "computer-01" ? "Build useful skills or spend time making music." : "Slow down and give yourself a moment."}</p>
-          <div className="action-list">{selected.definition.actions.map((action) => <button key={action.id} className="action-button" onClick={() => performAction(action.id)}><span><strong>{action.label}</strong><small>{action.durationMinutes === 0 ? "No time cost" : action.durationMinutes + " min"}{action.skillXp ? " · +" + action.skillXp + " skill XP" : ""}</small></span><span className="action-arrow">↗</span></button>)}</div>
+          <div className="action-list">{selected.definition.actions.map((action) => <button key={action.id} type="button" className={"action-button" + (selectedActionId === action.id ? " action-selected" : "")} aria-pressed={selectedActionId === action.id} onClick={() => { setSelectedActionId(action.id); setError(""); setMessage(""); }}><span><strong>{action.label}</strong><small>{action.durationMinutes === 0 ? "No time cost" : action.durationMinutes + " min"}{action.skillXp ? " · +" + action.skillXp + " skill XP" : ""}</small></span><span className="action-arrow">›</span></button>)}</div>
+          {selectedActionId && (() => { const action = selected.definition.actions.find((item) => item.id === selectedActionId); if (!action) return null; return <div className="action-preview"><span className="preview-title">BEFORE YOU BEGIN</span><div><span>Time</span><strong>{action.durationMinutes === 0 ? "No time" : action.durationMinutes + " minutes"}</strong></div><div><span>Energy</span><strong>{action.energyCost < 0 ? "+" + Math.abs(action.energyCost) + "%" : action.energyCost + "% used"}</strong></div><div><span>Fatigue</span><strong>{action.fatigueGain < 0 ? "-" + Math.abs(action.fatigueGain) + "%" : "+" + action.fatigueGain + "%"}</strong></div>{action.skillXp ? <div><span>Skill progress</span><strong>+{action.skillXp} XP · {action.skillId}</strong></div> : null}<button type="button" className="confirm-action" onClick={() => performAction(action.id)}>Confirm action <span>↗</span></button></div>; })()}
         </> : <p>Select an object in your room to see what you can do.</p>}
         {message && <p className="success-message" role="status">{message}</p>}
         {error && <p className="error-message" role="alert">{error}</p>}
-        <div className="panel-footer"><span className="save-indicator"><i /> SAVED ON THIS DEVICE</span><span>DAY {game.clock.day} · {game.clock.remainingMinutes} MIN LEFT</span></div>
+        <div className="panel-footer"><span className={"save-indicator" + (saveStatus === "error" ? " save-error" : "")}><i /> {saveStatus === "saved" ? "SAVED ON THIS DEVICE" : "SAVE ERROR"}</span><span>DAY {game.clock.day} · {game.clock.remainingMinutes} MIN LEFT</span></div>
       </aside>
     </section>
     <footer className="game-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { window.localStorage.removeItem(SAVE_KEY); setGame(null); setMessage(""); setError(""); } }}>Reset local game</button></footer>
