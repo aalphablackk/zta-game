@@ -318,3 +318,8 @@ Twelve decor objects now have explicit placement zones. A provisional catalogue 
 ## Character animation status
 
 The 25-entry shared animation vocabulary is now tracked in a dedicated manifest, but all entries remain `not-produced`. No production sprite frames or rig atlases are included. Frame counts/views/anchors remain unspecified pending art direction and rig authoring.
+
+
+## Character animation milestone — male pose atlas
+
+A 4×4 male pose atlas and 16 transparent frames are now prepared for idle-front, side-walk, front-walk and interaction pose groups. This is a partial, male-only generated-unintegrated set; it is not a complete animation system. Female parity, remaining vocabulary, seamless loop review, pivots/occlusion and runtime integration remain outstanding.
