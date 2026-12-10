@@ -46,3 +46,12 @@ Generated artwork is not considered production-complete until its file is in the
 ## Economy guardrail
 
 Any prices shown in visual concepts or package examples are placeholders, not approved balance. Canonical currency remains USD with integer cents internally; tune prices and modifiers through game content and engine rules, never artwork.
+
+
+## Latest production batch — 2026-12-10
+
+Eight static player base illustrations have been isolated as individual transparent 512×768 PNGs in the working asset package. The batch includes four male-presenting and four female-presenting presets, a stable-ID manifest, source sheet, contact sheet and QA report.
+
+**Status:** generated-unintegrated. Transparent corner pixels and canvas dimensions pass the automated check. Manual edge review is still required, particularly around hair, hands, shoes and clothing. The outfits are baked into the sprites; they are not modular wardrobe layers, rigs or animation atlases. The files are not yet committed to the repository or loaded by the renderer.
+
+Do not count promotional concept boards as assets, and do not infer completion from the number of entries in a planning manifest.
