@@ -11023,8 +11023,34 @@
   "characterAnimationProduction": {
     "sourceFile": "public/assets/characters/animations/manifest.json",
     "count": 25,
-    "status": "not-produced",
-    "qaReport": "docs/CHARACTER_ANIMATION_GAP_REPORT.md",
-    "notes": "Tracks the exact shared animation vocabulary; no production sprite frames or rig atlases are included yet."
+    "status": "partial-generated-unintegrated",
+    "poseAtlases": [
+      {
+        "id": "character.player.male.pose-atlas.v01",
+        "sourceFile": "public/assets/characters/animation/pose-atlas-male-v01/player-male-pose-atlas-v01.png",
+        "metadataFile": "public/assets/characters/animation/pose-atlas-male-v01/atlas.json",
+        "frameCount": 16,
+        "grid": {
+          "columns": 4,
+          "rows": 4,
+          "frameWidth": 314,
+          "frameHeight": 314
+        },
+        "presentation": "male",
+        "directions": [
+          "front",
+          "side"
+        ],
+        "animationGroups": [
+          "idle_front",
+          "walk_side",
+          "walk_front",
+          "interaction_poses"
+        ],
+        "status": "generated-unintegrated"
+      }
+    ],
+    "qaReport": "docs/MALE_PLAYER_POSE_ATLAS_QA.md",
+    "notes": "One male-only 16-frame pose atlas is prepared. It is not a complete animation system; female parity, remaining vocabulary, loop QA and runtime integration remain outstanding."
   }
 }
