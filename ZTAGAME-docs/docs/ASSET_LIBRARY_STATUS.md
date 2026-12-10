@@ -303,3 +303,8 @@ All 20 WAV files passed automated format/sample checks with zero full-scale clip
 ## Latest package validation — 2026-12-10
 
 The working package contains 82 PNG, 5 WebP, 395 SVG and 20 WAV files. All 557 manifest sourceFile references resolve with zero missing paths; package total is 629 files. Automated audio scan found zero full-scale clipped samples. Manual visual/audio review, runtime integration and owner acceptance remain outstanding.
+
+
+## Home decor and life-system icon expansion — 2026-12-10
+
+Twelve home decor SVG objects and twelve life-system SVG indicators are prepared. A provisional placement catalogue indexes 61 home assets with footprints, anchors, rotation and collision hints; all dimensions need in-game calibration. Life-system values, thresholds, effects, accessibility labels and transitions remain engine/UI responsibilities.
