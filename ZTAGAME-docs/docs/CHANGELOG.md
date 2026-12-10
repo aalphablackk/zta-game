@@ -442,3 +442,10 @@
 - Added eight editable 16:9 SVG interior plates for education, healthcare, hospitality, trade, business, creative, fitness and finance.
 - Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Interactive props, navigation and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Home living furniture and location interiors
+- Added 13 home living objects and 8 reusable location interior plates.
+- Updated canonical/per-family manifests and QA documentation.
+- Structural verification: 77 PNG, 5 WebP, 311 SVG, 20 WAV; 436 manifest references resolve with zero missing paths; 520 package files.
+- Manual art review and runtime integration remain outstanding.
