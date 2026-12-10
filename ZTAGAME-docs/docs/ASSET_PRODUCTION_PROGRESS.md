@@ -226,3 +226,8 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, family/tier metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: footprints, placement, depth order, installed-state mapping, engine effects and in-game validation.
+
+
+### 2026-12-10 — consolidated working-package validation
+- Added an automated validation report: 82 PNG, 5 WebP, 216 SVG, 16 WAV; 313 manifest source-file references checked with zero missing paths.
+- Automated checks pass, but no manual visual sign-off or runtime integration is claimed. Outstanding work is listed in the validation report.
