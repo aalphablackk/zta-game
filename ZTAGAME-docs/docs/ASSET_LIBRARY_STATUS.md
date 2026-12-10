@@ -195,3 +195,8 @@ Twelve editable SVG building-front modules are prepared for residential, apartme
 ## UI state indicator batch — 2026-12-10
 
 Eight editable SVG indicators are prepared for owned, equipped, locked, disabled, error, success, warning and loading states. XML validation and preview rendering pass. Contrast, semantic labels, non-color cues, focus/reduced-motion behavior and application integration remain outstanding.
+
+
+## Original BGM starter batch — 2026-12-10
+
+Four original 20-second stereo BGM loops are prepared for home, city, career and mini-game contexts. Combined audio catalogue contains 20 WAV assets including SFX and ambience. Format checks pass; listening review, loop/mix QA, playback integration and accessibility remain outstanding.
