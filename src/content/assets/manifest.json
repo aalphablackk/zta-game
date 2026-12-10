@@ -3747,5 +3747,38 @@
     ],
     "qaReport": "docs/CHARACTER_PARTS_QA.md",
     "notes": "Eight hair/headwear silhouettes and eight facial expression overlays. Face/rig anchor calibration remains required."
+  },
+  "worldMapAssets": [
+    {
+      "id": "environment-ztacity-world-map",
+      "title": "ZTA City — Six Neighbourhood Map",
+      "sourceFile": "public/assets/environments/world-map/ztacity-world-map.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 1000,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "world-map-overview",
+      "provenance": "Project-authored original SVG map illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map",
+        "travel-navigation",
+        "neighbourhood-selection"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-world-map"
+    }
+  ],
+  "worldMapBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 1,
+    "manifest": "public/assets/environments/world-map/manifest.json",
+    "qaReport": "docs/WORLD_MAP_QA.md",
+    "notes": "Six-district city map base with road network, river, parks and landmark nodes; exact district names, navigation IDs and route behavior remain engine-owned."
   }
 }
