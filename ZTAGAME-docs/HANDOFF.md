@@ -852,3 +852,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, a per-family manifest, contact sheet and QA report; registered all fourteen in the canonical asset manifest.
 - XML parsing and preview rendering passed for all fourteen.
 - These are visual props only, not playable implementations. Seven shared family engines, accessible alternatives, deterministic scoring, scene data, outcome handling and runtime integration remain outstanding. MG-26 must remain non-failing per MINIGAMES.md.
+
+
+## 52. Expanded mini-game visual props — MG-13 to MG-26 — 2026-12-10
+
+- Added fourteen editable 512×512 SVG mechanic props based on the exact supplemental MG-13–MG-26 types in MINIGAMES.md.
+- Registered stable IDs in the canonical manifest; added expanded prop manifest, contact sheet and QA report.
+- Latest structural validation: 77 PNG, 5 WebP, 325 SVG and 20 WAV; 450 manifest source-file references resolve with zero missing paths; 538 package files total.
+- These are visual assets only. Shared family engines, controls, accessibility alternatives, deterministic scoring, outcome handling and runtime integration remain outstanding.
