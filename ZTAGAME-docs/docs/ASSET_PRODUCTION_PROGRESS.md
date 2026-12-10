@@ -87,3 +87,11 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-batch manifest, contact sheet and automated QA report; registered the NPC portrait batch in the canonical manifest.
 - Automated checks confirm canvas dimensions, non-empty alpha bounds and transparent corners. Manual edge review is pending, especially hair, shoulders and white clothing.
 - This is not the full named NPC cast and does not include full-body NPC sprites, expressions, animation or runtime integration. Binary files remain in the working package and are not committed.
+
+
+### 2026-12-10 — environment and gameplay icon batch
+- Cropped and exported four 1536×864 WebP scene plates from a retained 2×2 source sheet: residential street, music studio, public library and modern gym.
+- Created 31 project-authored 256×256 SVG icons: 12 minigame mechanics, 11 career archetypes and 8 VFX/feedback symbols.
+- Added per-family manifests and an automated QA report; registered both batches in the canonical manifest.
+- Automated checks: all environment images decode at the expected dimensions; all SVGs parse and expose the expected viewBox.
+- Not complete: visual design review, renderer integration, game data/event mapping, fallbacks, accessibility and responsive in-game QA. Binary files remain in the working package.
