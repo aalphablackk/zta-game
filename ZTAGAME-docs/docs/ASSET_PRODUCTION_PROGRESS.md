@@ -251,3 +251,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Parsed 26 JSON files and checked 312 referenced paths; zero missing references.
 - Corrected the player idle/walk atlas paths and added a structural audit report.
 - ZIP integrity passed. Manual visual/audio review and runtime integration remain outstanding.
+
+
+### 2026-12-10 — modular building facade starter batch
+- Added twelve editable 512×512 SVG building-front modules for key city location families.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
+- XML parsing and preview rendering passed for all twelve.
+- Not complete: interiors, wall/door/window modules, collision geometry, signage, location mapping and responsive composition.
