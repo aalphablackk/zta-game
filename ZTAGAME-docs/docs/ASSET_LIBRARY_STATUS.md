@@ -135,3 +135,8 @@ One editable 1600×1000 SVG overview map is prepared with six district zones, a 
 ## Career scene props and checkpoint v3 — 2026-12-10
 
 Eleven editable SVG scene props are prepared for career archetypes A1–A11 and registered in the canonical manifest. The working package is preserved as checkpoint v3 in the ChatGPT Library. It includes source sheets, per-family manifests and QA notes. The package remains partial and generated-unintegrated; runtime loading, engine mapping, manual visual approval and multiple major asset families remain outstanding.
+
+
+## Home functional upgrade sprite batch — 2026-12-10
+
+Fifteen editable SVG sprites provide three visual tiers for computer setup, kitchen, bathroom, entertainment and lighting/decor. XML validation and preview rendering pass. Engine-owned price/effect rules remain separate; placement, depth order, visible installed-state changes and runtime integration remain outstanding.
