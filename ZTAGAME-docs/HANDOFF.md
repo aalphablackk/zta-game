@@ -568,3 +568,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Automated package checks passed: ZIP integrity, 61 PNG decode checks, 5 WebP decode checks and 74 SVG XML checks.
 - The checkpoint is explicitly **not final** and all binary art remains generated-unintegrated. No runtime integration, manual art sign-off or final asset-library completion is claimed.
 - Asset inventory at this checkpoint: 16 furniture sprites, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player bases, 8 derived player portraits and 8 NPC portrait starters.
+
+
+## 26. Wardrobe starter sprite batch — 2026-12-10
+
+- Prepared 16 independent transparent 512×512 wardrobe PNGs: two tops, two outerwear pieces, four bottoms, four footwear items and four accessories.
+- Added per-asset slot metadata, stable IDs, anchors, reuse guidance and provenance in `public/assets/characters/wardrobe/manifest.json`; registered all IDs in the canonical `src/content/assets/manifest.json`.
+- Added a contact sheet, retained source sheet and automated QA report. All 16 images decode as RGBA PNGs, have non-empty alpha bounds and fully transparent canvas corners.
+- This is a starter visual wardrobe library, not yet avatar-rig-fitted or accepted in-game. Fit/occlusion/slot compatibility, parity testing, manual edge review and runtime integration remain outstanding. Binary assets are in the working package, not committed to GitHub.
