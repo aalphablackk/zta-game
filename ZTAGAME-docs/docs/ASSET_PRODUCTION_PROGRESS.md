@@ -409,3 +409,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added 12 life-system SVG indicators.
 - Registered stable IDs and placement metadata in the canonical manifest; added QA reports/contact sheets.
 - Not complete: in-game footprint calibration, collision/hit areas, icon thresholds/accessibility, state transitions and runtime integration.
+
+
+### 2026-12-10 — home decor, placement and life-system expansion
+- Added twelve interactive home decor SVGs and twelve life-system indicators.
+- Added a provisional placement catalogue indexing 61 home assets with half-tile footprints, anchors, rotation and collision hints.
+- Registered all families in the canonical manifest; added per-family manifests, contact sheets and QA reports.
+- Not complete: in-game placement calibration, collision/hit areas, life-system thresholds, accessibility labels and runtime transitions.
