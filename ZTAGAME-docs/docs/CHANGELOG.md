@@ -368,3 +368,8 @@
 - Added twenty editable SVG modular props for public spaces, transport, schools, hospitals, business and venues.
 - Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Scene placement and runtime interaction remain outstanding.
+
+
+## 2026-12-10 — v4 package reference audit
+- Parsed all 26 JSON files and checked 312 asset/document references; zero missing references after correcting animation atlas paths.
+- Added package reference audit report. Visual, audio and runtime acceptance remain outstanding.
