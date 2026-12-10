@@ -77,3 +77,6 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Rejected an earlier cutout pass due to visible background contamination; retained the refined mask pass after verifying transparent corners and dimensions.
 - Not complete: native-size manual edge review, wider skin-tone/face/hair customisation, separate wardrobe layers, NPC cast, rigging/animation, repository binary commit, renderer integration and in-game visual approval.
 - No final ZIP has been issued; this is an internal production batch, not the final library.
+
+
+- Derived eight transparent 256×256 portrait crops from the full-body player bases and registered the derivative IDs for selector/profile/social-list reuse. These are presentation crops, not separate identities.
