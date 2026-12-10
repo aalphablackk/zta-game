@@ -640,3 +640,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added per-family manifests, contact sheets, stable IDs and reuse/provenance metadata; registered all sixteen IDs in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all sixteen SVGs.
 - These are modular visual layers, not fitted character rigs. Face geometry/anchor calibration, occlusion, parity across avatar bases and in-game review remain outstanding.
+
+
+## 35. ZTA City world map base — 2026-12-10
+
+- Created one editable 1600×1000 SVG city overview map with six district zones, river/coastline, street network, parks and landmark nodes.
+- Added a per-family manifest and QA report; registered the stable ID in the canonical asset manifest.
+- XML parsing passed. District naming, route connectivity, travel costs/time, selectable hit areas, location IDs and map interactions remain engine-owned and require validation against WORLD_SYSTEMS.md.
