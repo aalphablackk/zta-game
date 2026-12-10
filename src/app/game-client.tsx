@@ -7,6 +7,7 @@ import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
 import { loadGame, serializeGame } from "../engine/save";
 import type { AvatarBase, GameState } from "../engine/types";
 import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../content/assets";
+import PixiHomeScene from "../components/scene/pixi-home-scene";
 
 const SAVE_KEY = "zta.local-save.v2";
 const OBJECT_ART: Record<string, string> = {
@@ -166,6 +167,12 @@ export default function GameClient() {
 
       <div className="life-hub-main">
         <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
+          <PixiHomeScene
+            objects={game.home.objects.map((object) => ({ id: object.id, name: HOME_OBJECTS[object.definitionId]?.name ?? "Object" }))}
+            avatarBase={game.identity.appearance.avatarBase}
+            selectedId={selectedId}
+            onSelectObject={(id) => { setSelectedId(id); setSelectedActionId(null); setError(""); setMessage(""); }}
+          />
           <div className="scene-glow" />
           {/* The environment plate supplies the room architecture and decor.
               Keep only independently selectable furniture and the player layered above it. */}
