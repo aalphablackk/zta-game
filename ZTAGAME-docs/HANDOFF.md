@@ -655,3 +655,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs and archetype metadata in the canonical asset manifest and per-family manifest; added a contact sheet and QA report.
 - Created durable checkpoint v3 in the ChatGPT Library as `ZTA_Asset_Library_Checkpoint_2026-12-10_v3.zip`. The package README and checkpoint manifest identify the branch, contents, automated validation and remaining work.
 - The checkpoint is partial and generated-unintegrated. No PixiJS runtime integration, manual visual approval or complete game-library status is claimed.
+
+
+## 36. Home functional upgrade sprite batch — 2026-12-10
+
+- Created fifteen editable 512×512 SVG sprites: three visual tiers each for computer setup, kitchen, bathroom, entertainment and lighting/decor.
+- Added family/tier ordering, stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all fifteen in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all fifteen sprites.
+- Engine remains authoritative for price, ownership, prerequisites and functional modifiers. Object footprints, placement compatibility, depth order, installed-state changes, responsive scene QA and runtime integration remain outstanding.
