@@ -430,3 +430,9 @@
 ## 2026-12-10 — Asset provenance and licensing register
 - Added a provenance register covering supplied art direction, generated raster art, authored SVG assets, procedural audio and third-party asset restrictions.
 - Recorded commercial-release legal review as an outstanding gate.
+
+
+## 2026-12-10 — Character face feature layer starters
+- Added 18 editable SVG facial feature layers (8 eyes/brows, 4 noses, 6 mouths).
+- Registered stable IDs and per-group manifests; added contact sheet and QA report.
+- XML and preview checks passed. Face-rig calibration remains outstanding.
