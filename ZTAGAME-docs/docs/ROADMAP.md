@@ -267,3 +267,20 @@ Implementation acceptance in the relevant later phases must include economy test
 - Added tests for core invariants and automated checks against both 344-entry event catalogues.
 - Character model follows the approved character specification: Male/Female are equivalent avatar-base choices; pronouns are independent; appearance is structured catalogue IDs (not arbitrary asset URLs); the base switch preserves the player's look and progress while clearing incompatible facial-hair state on the Female base. This is a data foundation, not finished rendered character artwork.
 - Phase 2 is **IN PROGRESS pending local verification and remaining acceptance work**. Outstanding: formal event/requirement/reward contracts, robust state migration, full 30-day bot simulation, engine coverage target, complete scene pacing/mercy/auto-resolve, A3–A11 archetypes, HustlePack validator, and semantic event deduplication.
+
+
+## Phase 2.5: First playable home and everyday-life slice (new priority)
+This milestone is the next experience proof after the existing engine foundation. It does not replace the pure-engine Phase 2 work; it introduces a focused, testable life-simulation slice before the musician career is treated as the primary player experience.
+- [ ] Add typed home/property, room, furniture definition, owned-item and placement contracts to the pure engine.
+- [ ] Add a starter home with stable object IDs and a small initial object set (bed, wardrobe, desk/computer, plus one food or leisure object).
+- [ ] Add typed contextual commands for inspect/interact/equip and validate ownership, time, funds and action requirements.
+- [ ] Connect at least three object actions to the existing activity, health, skill or appearance systems.
+- [ ] Add visible home scene with the persistent avatar and selected-object interactions; use the approved 2D/2.5D direction, not a generic dashboard.
+- [ ] Add local save/load coverage for home, placements, outfit and completed actions.
+- [ ] Add responsive and accessibility checks for 320px, 390px, tablet and desktop.
+- [ ] Prove a satisfying home-only session without requiring career progression or AI.
+- [ ] Add a small upgrade/furnishing progression design hook without implementing a full building editor.
+
+**Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
+
+**Sequencing note:** Home simulation is now a first-slice requirement. The Musician remains the reference career, but the first player-facing prototype must not force a career event as the only meaningful activity. See `HOME_SIMULATION.md` and decision D-046.
