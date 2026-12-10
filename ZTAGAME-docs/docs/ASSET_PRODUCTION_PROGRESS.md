@@ -158,3 +158,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifests and QA report; registered all fourteen in the canonical manifest.
 - Automated XML parsing and PNG preview rendering passed.
 - Not complete: runtime animation/timing, blend modes, layer ordering, scene compositing, reduced-motion behavior and in-game approval.
+
+
+### 2026-12-10 — career scene prop starter pack
+- Created eleven editable 512×512 SVG scene props aligned one-to-one with career archetypes A1–A11.
+- Added stable IDs, archetype mapping, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
+- Automated XML parsing and PNG preview rendering passed for all eleven.
+- Not complete: complete career-specific prop kits, scene layouts, variants, animations, interaction hit areas and engine mapping.
