@@ -373,3 +373,9 @@
 ## 2026-12-10 — v4 package reference audit
 - Parsed all 26 JSON files and checked 312 asset/document references; zero missing references after correcting animation atlas paths.
 - Added package reference audit report. Visual, audio and runtime acceptance remain outstanding.
+
+
+## 2026-12-10 — Modular building facade starter batch
+- Added twelve editable SVG building-front modules for residential, office, education, healthcare, gym, entertainment, retail, financial, workshop and community locations.
+- Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
+- XML and preview checks passed. Interiors and scene composition remain outstanding.
