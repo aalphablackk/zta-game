@@ -177,3 +177,11 @@
 - Prepared an original empty starter-room environment plate (1600×900 WebP) and a separate concept-only life-hub reference in a downloadable ZIP with repository-relative paths.
 - Updated the CSS scene to reference the painted room plate and suppress placeholder wall/floor decoration when the asset is present. The binary asset is not yet in Git; the owner must extract the ZIP into the repository root.
 - PixiJS is selected but not installed or integrated yet. Character and furniture remain prototype artwork. No visual acceptance or runtime verification is claimed.
+
+
+## 2026-12-10 — Owner verification of art-pipeline baseline
+- Owner pulled the art-pipeline documentation commit `eb54548`.
+- Owner-reported checks: TypeScript typecheck passed; all 30 tests passed across 5 files; production build passed.
+- ESLint reported one `react/no-unescaped-entities` error in the life-hub introductory sentence. Corrected the apostrophe using the JSX entity `&rsquo;` in commit `f160c61`.
+- Owner's directory listing confirms the repository root contains `public`, `docs` and `ZTAGAME-docs`, but does not establish whether the two art-pack files were extracted to their exact target paths. Verify those paths before relying on the background image.
+- PixiJS is not installed or integrated yet. No claim of successful runtime art loading or visual acceptance is made.
