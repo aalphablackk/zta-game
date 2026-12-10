@@ -600,3 +600,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, anchors, provenance and reuse metadata in a per-family manifest; registered all twelve in the canonical manifest.
 - All twelve SVGs parse and render successfully; contact sheet and QA report included.
 - These are foreground prop sprites only. Interaction hit areas, mechanic-specific controls, animations, HUD, result states and engine mapping remain outstanding.
+
+
+## 30. Original procedural audio starter batch — 2026-12-10
+
+- Created sixteen original mono 22.05 kHz 16-bit PCM WAV assets: twelve UI/gameplay effects and four eight-second ambient beds (city day, rain, night, cafe).
+- All audio is procedurally synthesized from generated waveforms/noise; no third-party recordings or copyrighted music are used.
+- Added stable IDs, durations, loop flags and provenance in `public/assets/audio/manifest.json`; registered the family in the canonical manifest.
+- WAV header/sample-data checks passed for all sixteen files. Listening review, mix/loop QA, playback integration, volume/mute controls and accessibility validation remain outstanding.
