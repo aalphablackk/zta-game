@@ -4173,5 +4173,268 @@
       "lighting-decor"
     ],
     "notes": "Three visual tiers for five functional upgrade families. Engine owns all prices, prerequisites and functional modifiers."
+  },
+  "uiFrameAssets": [
+    {
+      "id": "ui-frame-panel",
+      "sourceFile": "public/assets/ui/frames/ui-frame-panel.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-modal",
+      "sourceFile": "public/assets/ui/frames/ui-frame-modal.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-button-primary",
+      "sourceFile": "public/assets/ui/frames/ui-frame-button-primary.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-button-secondary",
+      "sourceFile": "public/assets/ui/frames/ui-frame-button-secondary.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-tab-active",
+      "sourceFile": "public/assets/ui/frames/ui-frame-tab-active.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-tab-inactive",
+      "sourceFile": "public/assets/ui/frames/ui-frame-tab-inactive.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-inventory-slot",
+      "sourceFile": "public/assets/ui/frames/ui-frame-inventory-slot.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-progress-meter",
+      "sourceFile": "public/assets/ui/frames/ui-frame-progress-meter.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-dialogue-bubble",
+      "sourceFile": "public/assets/ui/frames/ui-frame-dialogue-bubble.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-notification-toast",
+      "sourceFile": "public/assets/ui/frames/ui-frame-notification-toast.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-achievement-badge",
+      "sourceFile": "public/assets/ui/frames/ui-frame-achievement-badge.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    },
+    {
+      "id": "ui-frame-item-card",
+      "sourceFile": "public/assets/ui/frames/ui-frame-item-card.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "ui-nine-slice-frame",
+      "provenance": "Project-authored original SVG UI frame artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "all-ui-screens",
+        "responsive-interface"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-ui-frame"
+    }
+  ],
+  "uiFrameBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 12,
+    "manifest": "public/assets/ui/frames/manifest.json",
+    "preview": "ui-frame-contact-sheet.jpg",
+    "qaReport": "docs/UI_FRAME_QA.md",
+    "notes": "Reusable UI visual skins; nine-slice scaling, responsive behavior and interaction states remain application-owned."
   }
 }
