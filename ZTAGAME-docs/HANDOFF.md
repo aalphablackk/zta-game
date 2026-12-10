@@ -647,3 +647,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Created one editable 1600×1000 SVG city overview map with six district zones, river/coastline, street network, parks and landmark nodes.
 - Added a per-family manifest and QA report; registered the stable ID in the canonical asset manifest.
 - XML parsing passed. District naming, route connectivity, travel costs/time, selectable hit areas, location IDs and map interactions remain engine-owned and require validation against WORLD_SYSTEMS.md.
+
+
+## 33. Career scene props and durable checkpoint v3 — 2026-12-10
+
+- Prepared eleven career-specific SVG scene props aligned one-to-one with the documented A1–A11 archetypes (guitar, microphone stand, trophy, storefront, tool case, study books, microscope, megaphone, rank shield, market terminal and creator camera).
+- Registered stable IDs and archetype metadata in the canonical asset manifest and per-family manifest; added a contact sheet and QA report.
+- Created durable checkpoint v3 in the ChatGPT Library as `ZTA_Asset_Library_Checkpoint_2026-12-10_v3.zip`. The package README and checkpoint manifest identify the branch, contents, automated validation and remaining work.
+- The checkpoint is partial and generated-unintegrated. No PixiJS runtime integration, manual visual approval or complete game-library status is claimed.
