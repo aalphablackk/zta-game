@@ -254,3 +254,12 @@ Thirteen editable SVG home props are prepared for dining, bedside, workstation, 
 ## Expanded mini-game props — MG-13 to MG-26 — 2026-12-10
 
 Fourteen editable SVG mechanic props are prepared for the supplemental types explicitly listed in MINIGAMES.md (MG-13–MG-26). XML validation and preview rendering pass. These are presentation assets only; family engines, accessible controls, deterministic scoring, outcomes and runtime integration remain outstanding.
+
+
+## Mini-game visual prop coverage — MG-01–MG-26
+
+The package now includes 26 visual mechanic props aligned to the exact named mechanics in MINIGAMES.md, including MG-13–MG-26 from Section 14.1. These are visual props only, not playable mechanics or the seven shared family engines.
+
+## Current validation snapshot
+
+82 PNG, 5 WebP, 325 SVG and 20 WAV files pass automated structural checks. All 426 manifest sourceFile references resolve with zero missing paths; the package contains 538 files total. Manual art/audio review and runtime integration remain outstanding.
