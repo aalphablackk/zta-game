@@ -19,7 +19,7 @@ A phase is DONE only when **all** tasks are ticked and the **acceptance criteria
 - [x] npm scripts: `dev`, `build`, `test`, `typecheck`, `lint`, `format`
 - [x] TypeScript strict mode
 - [x] GitHub Actions CI workflow (latest home-engine increment CI status still to be checked)
-- [x] Placeholder home page "ZTA: Zero to Alpha"
+- [x] Initial scaffold placeholder page (superseded by the Phase 2.5 playable home interface)
 - [x] Configure Next.js static export (`output: "export"`); local production build verified
 - [ ] Configure Firebase Hosting Spark with `public: "out"`; deploy static export using Firebase CLI
 - [ ] Verify `*.web.app` deployment, refresh/deep links and Supabase connectivity
@@ -259,7 +259,7 @@ Implementation acceptance in the relevant later phases must include economy test
 - [ ] Run lint, typecheck, tests and production build locally; verify `out/`
 - [ ] Initialize Firebase CLI, deploy preview and verify URL/deep links within Spark/no-billing constraint
 
-**Phase 1 status:** scaffold/tooling implemented. Owner verified lint, typecheck, 29 tests and production build after the latest save-migration increment. Firebase preview/deployment remains open.
+**Phase 1 status:** scaffold/tooling implemented. Owner verified lint, typecheck, 29 tests and production build on the save-migration baseline. The newer Phase 2.5 UI increment is awaiting owner-side verification. Firebase preview/deployment remains open.
 
 
 ### Phase 2 implementation progress — 2026-12-10
@@ -278,9 +278,9 @@ This milestone is the next experience proof after the existing engine foundation
 - [ ] Add visible home scene with the persistent avatar and selected-object interactions; use the approved 2D/2.5D direction, not a generic dashboard.
 - [x] Add engine save/load coverage for home, placed objects, outfit and completed actions, including version-one migration. Browser localStorage integration remains open.
 - [ ] Add responsive and accessibility checks for 320px, 390px, tablet and desktop.
-- [ ] Prove a satisfying home-only session without requiring career progression or AI.
+- [ ] Verify a complete home-only session in browser without requiring career progression or AI.\n- [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
 - [ ] Add a small upgrade/furnishing progression design hook without implementing a full building editor.
 
-**Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
+**Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.\n\n**Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
 
 **Sequencing note:** Home simulation is now a first-slice requirement. The Musician remains the reference career, but the first player-facing prototype must not force a career event as the only meaningful activity. See `HOME_SIMULATION.md` and decision D-046.
