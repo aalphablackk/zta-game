@@ -268,3 +268,9 @@
 - Added seven editable 1600×900 SVG room shells covering all seven documented housing tiers.
 - Kept furniture separate for shared reuse across property tiers; registered stable IDs, tier order, preview and QA references in the canonical manifest.
 - XML validation passed. These are empty room shells; object placement, complete furnished states, upgrade behavior and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Mini-game foreground prop starter pack
+- Added twelve editable SVG foreground props aligned to MG-01 through MG-12, with per-family and canonical manifest entries.
+- Added a contact sheet and QA report; all twelve SVGs parse and render successfully.
+- Controls, hit regions, animation, HUD, result states and runtime integration remain outstanding.
