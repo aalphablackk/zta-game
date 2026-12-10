@@ -436,3 +436,9 @@
 - Added 18 editable SVG facial feature layers (8 eyes/brows, 4 noses, 6 mouths).
 - Registered stable IDs and per-group manifests; added contact sheet and QA report.
 - XML and preview checks passed. Face-rig calibration remains outstanding.
+
+
+## 2026-12-10 — Location interior environment expansion
+- Added eight editable 16:9 SVG interior plates for education, healthcare, hospitality, trade, business, creative, fitness and finance.
+- Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Interactive props, navigation and runtime integration remain outstanding.
