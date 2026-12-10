@@ -287,3 +287,10 @@ This milestone is the next experience proof after the existing engine foundation
 **Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
 
 **Sequencing note:** Home simulation is now a first-slice requirement. The Musician remains the reference career, but the first player-facing prototype must not force a career event as the only meaningful activity. See `HOME_SIMULATION.md` and decision D-046.
+
+
+## Visual-first gate — 2026-12-10
+
+The owner has explicitly made visual acceptance a prerequisite to expanding gameplay. Phase 2.5 remains open. The current implementation references a newly prepared original painted room environment plate, delivered in the art pack for extraction into `public/assets/world/starter-room-background.webp`. This asset is not yet committed to Git. The room's current character and furniture are still prototype SVG/CSS and do not meet the approved PDF quality bar.
+
+The next sequence is: extract and verify the environment plate; install and lock PixiJS 8.23.x; build the Pixi scene container and responsive scaling; replace CSS furniture with independent sprite assets and accurate hit regions; replace the SVG avatar with consistent Male/Female sprite sets; connect object selection to the existing engine; then complete visual owner review at phone/tablet/desktop sizes. Do not advance to career/event feature expansion until the owner approves the visual slice. See `ART_PIPELINE.md`.
