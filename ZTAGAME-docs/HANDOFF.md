@@ -324,3 +324,26 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - The concept art depicts young-adult, stylised characters in expressive streetwear: male avatar with dark curly/afro hair and charcoal hoodie; female avatar with long braids and violet hoodie; both with dark/medium-deep skin presentation. The same visual language carries into home, performance, work, relationship and wardrobe scenes.
 - Updated the starter appearance IDs to use an afro for the Male base, braids for the Female base, medium-deep skin default, and distinct charcoal/violet hoodie starter tops with shared joggers and sneakers. This matches the approved concept direction while keeping all appearance choices cosmetic.
 - These are stable content IDs and appearance defaults, not finished image assets. Do not draw a generic avatar or claim the PDF art has been wired into the renderer. The next character presentation work must create/import matching layered avatar assets for both bases and keep them consistent across scenes and wardrobe.
+
+
+## 12. Current implementation correction — 2026-12-10
+
+This section supersedes stale status statements earlier in this handoff that say no application code exists, Phase 1 is not started, or Phase 2 is not started. Those statements are retained in historical session records only and must not be used as current status.
+
+- **Active branch:** `feature/phase-2-core-engine`. Do not work on `main` or `master`.
+- **Phase 1 scaffold:** implemented. The owner locally verified `npm ci`, lint, typecheck, tests and production build on this branch; the verified test run had 4 files / 20 tests. Static routes were generated. Firebase deployment is not verified and is not claimed.
+- **Phase 2 engine:** implementation is in progress. Core modules include identity/appearance, state, seeded RNG, 1,440-minute clock, activities, health/sleep, explicit day transition, confidence/Insight XP, readiness, bounded world-only catch-up, versioned save validation, scenes/outcomes, Zero Jobs, A1/A2 archetypes and a starter Musician pack. Twenty tests passed locally in the reported verification. This does not mean the game is playable yet.
+- **Current product priority:** build a first playable life-simulation slice with a real interactive starter home. See D-046 and `docs/HOME_SIMULATION.md`. The home, furniture and contextual object interactions are design requirements; they are not yet implemented in the engine or UI.
+- **Not implemented:** rendered playable home, room/furniture state, interactive object actions, Path Line UI, complete career gameplay, full NPC/relationship simulation, full life needs, cloud saves, deployment.
+- **AI independence:** core gameplay must function without AI or network access. AI is optional enrichment only.
+- **Infrastructure:** remain at $0/month, no card or billing activation. No Supabase, Cloudflare or production cloud resource should be created before its planned phase and explicit readiness.
+
+### Next implementation sequence
+1. Inspect local git status and confirm the active branch is `feature/phase-2-core-engine`; preserve uncommitted work.
+2. Pull the latest branch documentation changes.
+3. Implement home/property/room/object domain contracts and pure engine interaction commands with tests.
+4. Implement the first responsive illustrated home scene and wire it to the engine; avoid placeholder buttons that do not change state.
+5. Add local save/reload and verify the home-only gameplay acceptance criteria.
+6. Reassess remaining Phase 2 engine acceptance work; do not claim a phase complete based only on passing starter tests.
+
+Update this handoff, `docs/CHANGELOG.md` and `docs/DECISIONS.md` before ending each substantial work session.
