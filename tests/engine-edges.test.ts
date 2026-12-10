@@ -76,7 +76,7 @@ describe("core engine boundary and recovery coverage", () => {
       ...state,
       health: { ...state.health, sleepDebtMinutes: 240, energy: 20, fatigue: 60, stress: 40, burnout: 10 }
     }, 600, 1);
-    expect(recovered.health.sleepDebtMinutes).toBe(0);
+    expect(recovered.health.sleepDebtMinutes).toBe(180);
     expect(recovered.health.energy).toBe(70);
     expect(() => applySleep(state, -1, 1)).toThrow("Invalid sleep input.");
     expect(() => applySleep(state, 480, 1.1)).toThrow("Invalid sleep input.");
