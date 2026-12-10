@@ -18,20 +18,51 @@ const OBJECT_ART: Record<string, string> = {
 
 function Avatar({ base, outfit }: { base: AvatarBase; outfit: string }) {
   const violet = outfit.includes("violet");
+  const hoodie = violet ? "#7954ad" : "#34465e";
+  const hoodieLight = violet ? "#a17bd0" : "#526b88";
   return (
-    <svg className="room-avatar" viewBox="0 0 180 270" role="img" aria-label={base === "male" ? "Your male character" : "Your female character"}>
-      <ellipse cx="90" cy="254" rx="52" ry="9" fill="#080b11" opacity=".35" />
-      <path d="M55 76 Q42 104 39 148 L28 229 Q27 244 42 246 L68 243 L76 154 L104 154 L112 243 L140 246 Q153 243 151 229 L141 148 Q138 104 125 76Z" fill={violet ? "#7252a8" : "#394454"} stroke="#202733" strokeWidth="3"/>
-      <path d="M63 78 Q90 100 117 78 L130 105 Q110 122 90 119 Q69 122 50 105Z" fill={violet ? "#8c6bc2" : "#536174"} />
-      <path d="M61 38 Q59 9 90 9 Q122 9 120 42 L115 70 Q109 91 90 92 Q70 91 64 69Z" fill="#713f2d"/>
-      <path d="M59 39 Q49 8 82 4 Q112 -1 124 24 L119 44 Q108 28 92 29 Q74 30 59 48Z" fill="#17191d"/>
-      {base === "female" && <path d="M58 36 Q37 51 47 119 L58 145 L66 83Z M121 37 Q143 52 133 119 L123 145 L115 83Z" fill="#17191d"/>}
-      <path d="M73 51 Q80 47 85 51 M96 51 Q103 47 109 51" fill="none" stroke="#261b18" strokeWidth="3" strokeLinecap="round"/>
-      <path d="M84 68 Q91 74 99 68" fill="none" stroke="#3f211c" strokeWidth="2.5" strokeLinecap="round"/>
-      <path d="M76 88 Q90 108 104 88" fill="none" stroke="#d49b76" strokeWidth="3"/>
-      <path d="M75 115 L90 130 L105 115" fill="none" stroke="#d5d9df" strokeWidth="3" opacity=".65"/>
-      <path d="M67 243 L65 261 L85 261 L88 244 M112 244 L115 261 L135 261 L137 244" fill="#202631"/>
-      <path d="M65 261 L86 261 L88 268 L59 268Z M115 261 L136 261 L145 268 L115 268Z" fill="#e6e8ec"/>
+    <svg className="room-avatar" viewBox="0 0 220 360" role="img" aria-label={base === "male" ? "Your male character" : "Your female character"}>
+      <defs>
+        <linearGradient id="skinTone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#a96548"/><stop offset=".55" stopColor="#87472f"/><stop offset="1" stopColor="#603326"/></linearGradient>
+        <linearGradient id="hoodieShade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={hoodieLight}/><stop offset=".55" stopColor={hoodie}/><stop offset="1" stopColor="#202b40"/></linearGradient>
+        <linearGradient id="trouserShade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#343d51"/><stop offset="1" stopColor="#171f31"/></linearGradient>
+        <linearGradient id="shoeShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff"/><stop offset="1" stopColor="#b9c4d4"/></linearGradient>
+      </defs>
+      <ellipse cx="111" cy="343" rx="66" ry="11" fill="#090d1b" opacity=".4"/>
+      {base === "female" && <g fill="none" stroke="#17151d" strokeWidth="13" strokeLinecap="round">
+        <path d="M76 42 Q45 60 54 126 Q56 154 48 188"/><path d="M88 36 Q56 61 66 130 Q67 158 60 183"/>
+        <path d="M142 41 Q174 61 165 126 Q163 154 172 188"/><path d="M131 36 Q162 61 153 130 Q151 158 160 183"/>
+      </g>}
+      <path d="M79 236 L72 319 Q70 328 80 330 L104 330 L111 258 L119 330 L143 330 Q153 327 150 317 L143 236Z" fill="url(#trouserShade)" stroke="#151d2d" strokeWidth="3"/>
+      <path d="M81 312 L103 312 L102 335 L72 337 Q65 337 68 329Z M119 312 L142 312 L154 330 Q157 338 147 338 L117 336Z" fill="url(#shoeShade)" stroke="#8e9aab" strokeWidth="2"/>
+      <path d="M80 329 L102 329 M120 329 L147 329" stroke="#6d7c91" strokeWidth="3"/>
+      <path d="M75 108 Q59 115 53 146 L42 226 Q39 244 54 249 L78 247 L88 177 L132 177 L143 247 L166 249 Q181 243 176 225 L165 146 Q159 115 144 108Z" fill="url(#hoodieShade)" stroke="#202b40" strokeWidth="4"/>
+      <path d="M78 111 Q110 140 142 111 L158 132 Q139 156 110 156 Q80 156 62 132Z" fill={hoodieLight} opacity=".8"/>
+      <path d="M77 119 Q54 142 59 188 L75 232" fill="none" stroke="#b9c7dd" strokeOpacity=".2" strokeWidth="5"/>
+      <path d="M143 119 Q166 142 160 188 L145 232" fill="none" stroke="#0e1729" strokeOpacity=".35" strokeWidth="6"/>
+      <path d="M89 111 Q110 132 131 111 L125 149 L110 166 L95 149Z" fill="#182237" opacity=".55"/>
+      <path d="M96 145 L110 158 L124 145" fill="none" stroke="#d5dbea" strokeWidth="3" opacity=".75"/>
+      <path d="M109 158 L109 175" stroke="#d5dbea" strokeWidth="2" opacity=".5"/>
+      <path d="M86 168 Q110 179 134 168 L132 195 Q110 207 88 195Z" fill={hoodie} opacity=".55"/>
+      <path d="M73 184 Q62 204 70 223" stroke="#d49a76" strokeWidth="10" strokeLinecap="round"/>
+      <path d="M147 184 Q158 204 150 223" stroke="#d49a76" strokeWidth="10" strokeLinecap="round"/>
+      <path d="M69 221 Q63 235 74 239 Q84 239 82 226 M151 221 Q157 235 146 239 Q136 239 138 226" fill="url(#skinTone)"/>
+      <path d="M91 81 L91 112 Q110 127 129 112 L129 81Z" fill="url(#skinTone)"/>
+      <ellipse cx="110" cy="67" rx="39" ry="48" fill="url(#skinTone)"/>
+      <path d="M72 62 Q64 21 102 16 Q145 9 151 47 Q147 61 140 68 Q137 43 116 42 Q94 47 78 69Z" fill="#17151b"/>
+      {base === "male" ? <g fill="#17151b">
+        <circle cx="77" cy="35" r="13"/><circle cx="91" cy="21" r="13"/><circle cx="108" cy="17" r="13"/><circle cx="126" cy="22" r="13"/><circle cx="143" cy="37" r="13"/><circle cx="70" cy="49" r="10"/><circle cx="149" cy="51" r="10"/>
+      </g> : <g fill="none" stroke="#17151b" strokeWidth="8" strokeLinecap="round">
+        <path d="M74 41 Q62 56 70 75 Q75 88 67 102"/><path d="M83 31 Q70 52 80 72 Q85 86 77 102"/>
+        <path d="M137 34 Q151 54 141 74 Q136 88 145 104"/><path d="M146 44 Q160 62 151 83 Q148 94 156 108"/>
+      </g>}
+      <path d="M83 64 Q91 60 98 64 M122 64 Q130 60 137 64" fill="none" stroke="#321f1b" strokeWidth="3" strokeLinecap="round"/>
+      <ellipse cx="92" cy="70" rx="3.2" ry="2.5" fill="#17151b"/><ellipse cx="129" cy="70" rx="3.2" ry="2.5" fill="#17151b"/>
+      <path d="M109 70 L105 84 Q110 88 115 84" fill="none" stroke="#63372b" strokeWidth="2.5" strokeLinecap="round"/>
+      <path d="M99 96 Q110 103 122 95" fill="none" stroke="#4c2524" strokeWidth="3" strokeLinecap="round"/>
+      <path d="M100 99 Q110 104 120 98" fill="none" stroke="#d98c79" strokeWidth="2" strokeLinecap="round"/>
+      <ellipse cx="80" cy="83" rx="6" ry="3" fill="#d68b70" opacity=".25"/><ellipse cx="139" cy="83" rx="6" ry="3" fill="#d68b70" opacity=".25"/>
+      <path d="M77 110 Q110 128 143 110" fill="none" stroke="#d9dff0" strokeOpacity=".15" strokeWidth="3"/>
     </svg>
   );
 }
