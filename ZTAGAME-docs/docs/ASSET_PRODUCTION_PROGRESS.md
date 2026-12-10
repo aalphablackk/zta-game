@@ -421,3 +421,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 ### 2026-12-10 — character animation gap tracker
 - Added a 25-entry manifest for the shared animation vocabulary; registered it in the canonical asset manifest.
 - Explicitly marked all animations not produced; no frames, rigs or atlases are claimed. Added a gap report with the required production and acceptance work.
+
+
+### 2026-12-10 — male player pose atlas
+- Added a 4×4 atlas (1256×1256) and 16 transparent 314×314 frames for idle-front, side-walk, front-walk and interaction pose groups.
+- Registered the atlas and frame metadata in canonical/animation manifests; added QA report.
+- Structural checks pass. Female parity, remaining animations, seamless loop/native-scale review, pivot/occlusion QA and runtime integration remain outstanding.
