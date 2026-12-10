@@ -709,6 +709,202 @@
     "manifest": "public/assets/characters/player-bases/manifest.json",
     "preview": "public/assets/characters/previews/player-base-contact-sheet.jpg",
     "qaReport": "docs/PLAYER_BASE_SPRITE_QA.md",
-    "notes": "Static full-body bases only. Baked casual outfits; not rigs, animation atlases, modular wardrobe layers or a complete character creator. Binary files are prepared in the working delivery package and are not yet committed to this repository."
-  }
+    "notes": "Static full-body bases only. Baked casual outfits; not rigs, animation atlases, modular wardrobe layers or a complete character creator. Binary files are prepared in the working delivery package and are not yet committed to this repository.",
+    "portraitCount": 8,
+    "portraitPreview": "public/assets/characters/previews/character-portrait-contact-sheet.jpg"
+  },
+  "characterPortraits": [
+    {
+      "id": "character-portrait-male-athletic-curly",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-athletic-curly-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-male-athletic-curly",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-male-muscular-short",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-muscular-short-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-male-muscular-short",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-male-slim-wavy",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-slim-wavy-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-male-slim-wavy",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-male-average-short",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-male-average-short-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-male-average-short",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-female-athletic-braids",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-athletic-braids-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-female-athletic-braids",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-female-curvy-natural",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-curvy-natural-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-female-curvy-natural",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-female-slim-wavy",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-slim-wavy-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-female-slim-wavy",
+      "fallback": "character-player-male-or-female-prototype"
+    },
+    {
+      "id": "character-portrait-female-average-bun",
+      "status": "generated-unintegrated",
+      "category": "character-portrait",
+      "sourceFile": "public/assets/characters/portraits/character-portrait-female-average-bun-v01.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "character-portrait",
+      "provenance": "Derived transparent crop from corresponding player base sprite; not a separate character identity",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "character-selector",
+        "profile-card",
+        "social-list"
+      ],
+      "derivedFrom": "player-base-female-average-bun",
+      "fallback": "character-player-male-or-female-prototype"
+    }
+  ]
 }
