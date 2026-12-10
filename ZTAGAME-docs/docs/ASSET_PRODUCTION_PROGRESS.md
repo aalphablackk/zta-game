@@ -200,3 +200,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
 - Automated XML parsing and preview rendering passed.
 - Not complete: scalable/nine-slice rendering, responsive states, typography, focus/hover/disabled states, accessibility and application integration.
+
+
+### 2026-12-10 — NPC cast portrait expansion
+- Added twelve editable 512×512 SVG NPC portrait illustrations for additional supporting roles.
+- Added stable IDs, role labels, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- Automated XML parsing and PNG preview rendering passed.
+- The library now contains 20 NPC portrait assets counting the earlier raster batch; this is not 20 completed NPC characters. Style normalization, identity data, full-body sprites and runtime integration remain outstanding.
