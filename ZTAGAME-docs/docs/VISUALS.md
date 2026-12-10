@@ -175,3 +175,8 @@ The owner rejected further attempts to achieve final game art by accumulating CS
 A first original empty 16:9 starter-room environment plate has been prepared and delivered in `zta-art-direction-pack.zip` for extraction into `public/assets/world/starter-room-background.webp`. The current CSS scene now references that local path and hides its fake CSS window/posters/plants/floor/rug overlays when the image is present. The pack is not yet committed as a binary repository asset; until it is copied into the repository, the room background falls back to its existing colour treatment.
 
 This is only the environment-plate milestone. The avatar and furniture are still prototype vector/CSS artwork. PixiJS has been selected but is not yet installed or integrated. Do not mark the art slice accepted until independent furniture sprites, consistent Male/Female character sprites, responsive Pixi composition, engine-connected hit targets and owner visual approval are complete.
+
+
+## 13. Whole-game asset reuse gate
+
+The canonical asset inventory is `ART_ASSET_CATALOG.md`; the machine-readable manifest is `src/content/assets/manifest.json`. All new screens, careers, events and locations must reference the shared asset IDs. Do not commission or generate duplicate character, clothing, furniture, prop or UI artwork for individual screens. A new asset is justified only when the catalogue has no suitable reusable asset or variant. Asset creation is not complete until binary artwork, metadata, renderer integration, fallbacks and owner review are present.
