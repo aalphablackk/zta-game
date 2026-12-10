@@ -940,3 +940,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added twelve life-system SVG indicators for hunger, hygiene, energy, social, fun, health, stress, confidence, knowledge, creativity, fitness and reputation.
 - Registered decor, life icons and placement catalogue in the canonical asset manifest; added QA documentation and contact sheets.
 - XML parsing and preview rendering passed. Placement collision, interaction mapping, icon thresholds/accessibility and runtime integration remain outstanding.
+
+
+## 65. Home decor, placement catalogue and life-system icon batch — 2026-12-10
+
+- Added twelve interactive home decor SVGs with explicit wall/floor/table/ceiling placement zones.
+- Added a provisional placement catalogue for 61 home assets with half-tile footprints, floor-contact/interaction anchors, rotation steps and collision hints. Values are estimates and must be calibrated against the final room grid and character scale.
+- Added twelve life-system SVG indicators for hunger, hygiene, energy, social, fun, health, stress, confidence, knowledge, creativity, fitness and reputation.
+- Registered all three families in the canonical manifest; added per-family manifests, contact sheets and QA reports.
+- XML parsing and preview rendering pass. Placement/collision and life-system values, thresholds, accessibility labels and transitions remain engine/UI responsibilities.
