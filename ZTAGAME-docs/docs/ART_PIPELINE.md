@@ -123,3 +123,10 @@ A sprite atlas must include a machine-readable manifest with frame bounds, ancho
 - The asset pack is delivered separately for the owner to extract into the repository. It is not yet committed as a binary Git asset.
 - The current CSS/vector furniture and SVG avatar remain prototypes until replaced by independent production-quality art assets.
 - PixiJS is selected, but package installation and runtime integration are not yet complete. Do not claim PixiJS is installed or rendering until dependency lockfile, component, tests and browser QA are verified.
+
+
+## 9. Whole-game asset inventory
+
+The whole-game asset scope is now catalogued in `ART_ASSET_CATALOG.md`, with a machine-readable planning manifest at `src/content/assets/manifest.json`. These are the source of truth for stable asset IDs, reuse families, animation vocabulary, career archetypes, scene families, metadata and production status. Add new asset IDs there before producing artwork. Do not create screen-specific duplicates of existing assets.
+
+The manifest is a planning catalogue. It deliberately does not pretend that ungenerated artwork files exist. The first complete production pack must establish the shared character rig and Male/Female parity, starter wardrobe, environment plate, five independent furniture sprites, atlas metadata and runtime validation. Subsequent packs reuse the same art bible and rig.
