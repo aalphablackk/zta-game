@@ -906,5 +906,209 @@
       "derivedFrom": "player-base-female-average-bun",
       "fallback": "character-player-male-or-female-prototype"
     }
-  ]
+  ],
+  "npcPortraits": [
+    {
+      "id": "npc-mentor-professional-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-mentor-professional-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-creative-partner-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-creative-partner-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-elder-craftsman-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-elder-craftsman-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-athlete-competitor-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-athlete-competitor-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-medical-professional-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-medical-professional-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-creator-musician-male",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-creator-musician-male-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-community-leader-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-community-leader-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-elder-community-mentor-female",
+      "category": "npc-portrait",
+      "sourceFile": "public/assets/characters/npc-portraits/npc-elder-community-mentor-female-v01.png",
+      "format": "png",
+      "width": 384,
+      "height": 384,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "scaleClass": "npc-portrait",
+      "provenance": "AI-generated portrait isolated from shared source sheet; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "dialogue",
+        "social-relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    }
+  ],
+  "npcPortraitBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 8,
+    "sourceSheet": "source-npc-portrait-sheet.png",
+    "manifest": "public/assets/characters/npc-portraits/manifest.json",
+    "preview": "public/assets/characters/previews/npc-portrait-contact-sheet.jpg",
+    "qaReport": "docs/NPC_PORTRAIT_QA.md",
+    "notes": "Eight supporting NPC portrait starters, not the full named 20–30 NPC cast. Binary files prepared in working package, not committed to repository."
+  }
 }
