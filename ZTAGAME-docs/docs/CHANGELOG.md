@@ -316,3 +316,9 @@
 - Added per-family manifest, contact sheet and QA report.
 - Preserved the expanded working package as durable checkpoint v3 in the ChatGPT Library; see its README and CHECKPOINT_MANIFEST.json for exact contents and validation.
 - This remains a partial, generated-unintegrated package; runtime and in-game acceptance are outstanding.
+
+
+## 2026-12-10 — Home functional upgrade sprite batch
+- Added fifteen editable SVG sprites with three visual tiers for computer setup, kitchen, bathroom, entertainment and lighting/decor.
+- Registered stable IDs and tier order in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Engine mapping, placement compatibility and in-game validation remain outstanding.
