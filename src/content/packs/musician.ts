@@ -1,0 +1,1 @@
+import type{CareerPack}from"../types";export const musicianPack:CareerPack={id:"musician",name:"Musician",archetypes:["A1","A2"],skills:["songwriting","performance","production"],starterActions:["write-song","rehearse","busk","open-mic"],description:"Create original work, build an audience and perform live. This is the reference career pack, not the only valid life path."}
