@@ -55,3 +55,6 @@ Eight static player base illustrations have been isolated as individual transpar
 **Status:** generated-unintegrated. Transparent corner pixels and canvas dimensions pass the automated check. Manual edge review is still required, particularly around hair, hands, shoes and clothing. The outfits are baked into the sprites; they are not modular wardrobe layers, rigs or animation atlases. The files are not yet committed to the repository or loaded by the renderer.
 
 Do not count promotional concept boards as assets, and do not infer completion from the number of entries in a planning manifest.
+
+
+The player-base batch also includes eight 256×256 portrait crops derived from those same eight identities for selector/profile/social-list reuse. They are derivative presentation assets and must not be counted as additional characters.
