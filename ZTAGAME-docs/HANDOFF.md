@@ -110,7 +110,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 
 ## 5. Current status
 
-**Current focus:** Phase 2.5 — first playable home and everyday-life slice.  
+**Current focus:** Phase 2.5 — first playable home and everyday-life slice. Phase 2 core-engine acceptance is complete on the feature branch.  
 **Phase 1:** scaffold/tooling implemented; owner verified lint, typecheck, 29 tests and production build on 2026-12-10. Firebase deployment remains unverified.  
 **Phase 2:** core engine implemented incrementally; owner verified lint, typecheck, all 29 tests and production build after the save-migration increment on 2026-12-10. Full phase acceptance remains open.  
 **Phase 2.5:** starter-home engine, initial room presentation, selectable objects, contextual action previews/confirmation and local browser save/load wiring are implemented on the feature branch. Owner-side lint, typecheck, test, build and browser verification are pending; the full first-slice acceptance gate remains open.  
@@ -123,7 +123,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 |---|---|---|
 | 0 | Foundation, game design and documentation | 🟦 Expanded package prepared; owner review/acceptance pending |
 | 1 | Project scaffold and tooling | 🟨 Implemented locally; Firebase deployment verification open |
-| 2 | Core pure TypeScript simulation engine | 🟨 In progress; local baseline verified, acceptance work open |
+| 2 | Core pure TypeScript simulation engine | 🟩 COMPLETE — 30-day acceptance and 80%+ coverage gate passed in CI |
 | 2.5 | First playable home and everyday-life slice | 🟨 First room UI and local save wiring implemented; owner verification pending |
 | 3 | Path Line system | ⬜ NOT STARTED |
 | 4 | Musician vertical slice and first scenes | ⬜ NOT STARTED |
@@ -138,7 +138,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 | 13 | Balance, PWA, accessibility, analytics and launch | ⬜ NOT STARTED |
 
 
-The roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
+The roadmap contains the detailed tasks and acceptance criteria. Phase 2 is complete based on executable acceptance tests and green CI, not documentation alone. Its latest verified engine coverage is 97.27% statements, 96.59% branches, 100% functions and 96.82% lines. The next active work is Phase 2.5; its visual/browser acceptance remains open.
 
 ## 6. Documentation deliverables in this package
 
@@ -971,3 +971,18 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Frame metadata maps four idle-front poses, four side-walk poses, four front-walk poses and four interaction poses; the animation production manifest and canonical asset manifest now reference the atlas.
 - Automated PNG decode and frame-reference checks pass.
 - This is male-only and generated-unintegrated. Walk loops are illustrative, not yet seamless; female parity, remaining animation vocabulary, native-scale visual review, pivot/occlusion QA and runtime loading remain outstanding.
+
+
+## 15. Phase 2 core-engine closure — 2026-12-10
+
+- **Status:** Phase 2 complete on `feature/phase-2-core-engine`. No work was made on `main` or `master`.
+- Strengthened `tests/simulation.test.ts` into a deterministic 30-day bot: daily work and learning, integer-cent earnings, skill progression, setbacks, periodic successes, bounded health, exact 1,440-minute day resets and confidence-floor recovery.
+- Added `tests/engine-edges.test.ts` for invalid inputs and recovery/edge paths across identity validation, random integer ranges, outcome tiers, day transitions, sleep, wellbeing clamps, offline catch-up, save validation, scene selection/outcomes, archetype lifecycle and activities.
+- Fixed `validateAppearance`: the prior validator indexed singular Appearance fields using plural catalogue keys, so several invalid customisation values were not checked. It now maps each field to its matching allowed-value catalogue.
+- Added `vitest.config.ts` and a `test:coverage` script. CI installs the pinned `@vitest/coverage-v8@4.0.15` provider and enforces at least 80% statements, branches, functions and lines for `src/engine`.
+- Latest verified CI commit: `73bf67dd5fb1c6a9dfe887942e5bb52f82975f2e`. CI passed lint, typecheck, all tests, coverage and production build.
+- Latest engine coverage: **97.27% statements, 96.59% branches, 100% functions, 96.82% lines**.
+- Phase 2 acceptance: a 30-day seeded simulation finishes with valid bounded state and non-softlocked confidence. The bot begins at zero confidence, receives setbacks and later records successful outcomes.
+- Coverage provider note for local runs: run `npm install --no-save @vitest/coverage-v8@4.0.15` before `npm run test:coverage`. CI performs this installation automatically.
+- Deferred items remain assigned to their later roadmap phases: A3–A11 archetypes, expanded career/hustle packs, richer event requirement/reward content, semantic event deduplication, full scene pacing/mercy/auto-resolve, Path Line, and full life systems.
+- **Next:** continue Phase 2.5 — responsive starter-home visual experience, object interactions, local save/reload, and owner browser acceptance. The asset library checkpoint is separate and remains generated-unintegrated; it is not evidence of runtime art integration.
