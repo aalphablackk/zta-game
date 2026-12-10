@@ -286,3 +286,9 @@
 - Added six editable 1600×900 SVG backdrops for city center, university, market, nightlife, hospital and racing circuit locations.
 - Registered stable IDs and location metadata in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Complete neighbourhood maps, NPCs, local props, variants and runtime integration remain outstanding.
+
+
+## 2026-12-10 — VFX and weather overlay starter batch
+- Added eight feedback/reward effect sprites and six 16:9 weather/lighting overlays as editable SVGs.
+- Registered stable IDs and metadata in the canonical manifest; added per-family manifests and QA report.
+- XML and preview checks passed. Runtime animation, compositing, layering and accessibility validation remain outstanding.
