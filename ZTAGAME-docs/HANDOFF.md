@@ -559,3 +559,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Inventory icons cover food, drinks, health, books, devices, currency, tools, gifts, collectibles and everyday objects; life icons cover relationships, friendship, mood, fatigue, sleep and focus.
 - Registered the batches in the canonical manifest and added a per-family asset manifest. All 74 SVG assets currently in the working package passed XML parsing; the new 33 use a 256×256 viewBox.
 - These remain generated-unintegrated vector assets. UI mapping, engine/item ID links, accessibility contrast review and in-game QA remain outstanding; binaries are not yet committed to the repository.
+
+
+## 25. Durable working checkpoint v2 — 2026-12-10
+
+- Created a durable 166-file working ZIP checkpoint at `ZTA_Asset_Library_Checkpoint_2026-12-10_v2.zip` outside chat history.
+- Checkpoint contains the current generated assets, all per-family manifests, source sheets, visual-direction PDF, README and QA notes.
+- Automated package checks passed: ZIP integrity, 61 PNG decode checks, 5 WebP decode checks and 74 SVG XML checks.
+- The checkpoint is explicitly **not final** and all binary art remains generated-unintegrated. No runtime integration, manual art sign-off or final asset-library completion is claimed.
+- Asset inventory at this checkpoint: 16 furniture sprites, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player bases, 8 derived player portraits and 8 NPC portrait starters.
