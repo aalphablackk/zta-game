@@ -192,3 +192,11 @@
 - Added `src/content/assets/manifest.json` as the machine-readable catalogue foundation with shared asset families, stable starter IDs, animation vocabulary, career archetypes and asset metadata requirements.
 - Recorded a mandatory once-created/reused rule for characters, clothing, furniture, props, environments, effects and UI.
 - Explicitly distinguished the planned catalogue from generated binary artwork. The full game asset library is not yet produced; future work must create coherent packs and validate provenance, metadata, renderer integration and visual consistency.
+
+
+## 2026-12-10 — Whole-game asset catalogue and concept boards
+- Added the whole-game shared asset inventory and machine-readable manifest on `feature/phase-2-core-engine`.
+- Defined permanent asset IDs and reuse across player/NPC characters, clothing, furniture, props, environments, effects, UI, career archetypes and mini-game scenes.
+- Generated initial character-pose and whole-game visual-inventory concept boards to establish the art direction.
+- These boards are concept references only; they are not transparent production sprites, sliced atlases, final environment modules or runtime-integrated assets.
+- Full binary art production, metadata, PixiJS integration and visual approval remain outstanding.
