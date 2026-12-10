@@ -931,3 +931,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Current working package: 82 PNG, 5 WebP, 395 SVG and 20 WAV files; 557 manifest sourceFile references resolve with zero missing paths; 629 total package files.
 - All 20 WAV files pass structural checks; automated audio scan reports zero full-scale clipped samples.
 - These are automated checks only. Human visual/audio review, runtime integration, accessibility and owner sign-off remain outstanding.
+
+
+## 64. Home decor, placement metadata and life-system icon expansion — 2026-12-10
+
+- Added twelve interactive home decor SVGs across wall, floor, table and ceiling placement zones.
+- Added a provisional placement catalogue indexing 61 home assets with half-tile footprints, floor-contact/interaction anchors, rotation steps and collision hints. All dimensions are estimates pending in-game calibration.
+- Added twelve life-system SVG indicators for hunger, hygiene, energy, social, fun, health, stress, confidence, knowledge, creativity, fitness and reputation.
+- Registered decor, life icons and placement catalogue in the canonical asset manifest; added QA documentation and contact sheets.
+- XML parsing and preview rendering passed. Placement collision, interaction mapping, icon thresholds/accessibility and runtime integration remain outstanding.
