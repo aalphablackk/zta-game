@@ -2640,5 +2640,160 @@
     "manifest": "public/assets/audio/manifest.json",
     "qaReport": "docs/AUDIO_ASSET_QA.md",
     "notes": "Twelve procedural UI/gameplay effects and four short ambient beds. Mix levels, loop transitions, playback and accessibility require integration QA."
+  },
+  "cityLocationScenes": [
+    {
+      "id": "environment-city-center",
+      "title": "City Center",
+      "family": "city",
+      "sourceFile": "public/assets/environments/locations/environment-city-center.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-university-campus",
+      "title": "University Campus",
+      "family": "campus",
+      "sourceFile": "public/assets/environments/locations/environment-university-campus.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-market-district",
+      "title": "Market District",
+      "family": "market",
+      "sourceFile": "public/assets/environments/locations/environment-market-district.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-cafe-nightlife",
+      "title": "Cafe & Nightlife Strip",
+      "family": "nightlife",
+      "sourceFile": "public/assets/environments/locations/environment-cafe-nightlife.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-hospital-campus",
+      "title": "Hospital Campus",
+      "family": "healthcare",
+      "sourceFile": "public/assets/environments/locations/environment-hospital-campus.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    },
+    {
+      "id": "environment-racing-circuit",
+      "title": "Racing Circuit",
+      "family": "racing",
+      "sourceFile": "public/assets/environments/locations/environment-racing-circuit.svg",
+      "format": "svg",
+      "width": 1600,
+      "height": 900,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "environment-location-16x9",
+      "provenance": "Project-authored original SVG location scene illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "world-map-location",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-city-location"
+    }
+  ],
+  "cityLocationSceneBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 6,
+    "manifest": "public/assets/environments/locations/manifest.json",
+    "preview": "city-location-contact-sheet.jpg",
+    "qaReport": "docs/CITY_LOCATION_QA.md",
+    "notes": "Six reusable location backdrops; neighbourhood variants and building interiors remain required."
   }
 }
