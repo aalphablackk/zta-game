@@ -270,3 +270,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added four original 20-second stereo WAV background music loops; combined audio set now contains 20 files.
 - Added music submanifest and QA report; registered the four stable IDs in the canonical manifest.
 - Automated WAV header/sample checks passed. Human listening review, mix/loop QA, playback integration and accessibility remain outstanding.
+
+
+### 2026-12-10 — environment, UI state and BGM expansion
+- Added 20 city environment props, 12 modular building facades, 8 UI state indicators and 4 original stereo BGM loops.
+- Updated canonical/per-family manifests and QA documentation.
+- Refreshed validation: 82 PNG, 5 WebP, 256 SVG, 20 WAV; 357 manifest sourceFile references with zero missing paths; 448 package files.
+- Runtime integration, manual art/audio approval and accessibility remain outstanding.
