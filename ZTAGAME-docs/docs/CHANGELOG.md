@@ -102,3 +102,10 @@
 - Replaced the generic text-and-card placeholder with a responsive, character-led introduction to the ZTA life-simulation experience.
 - Added an original inline illustrated city scene, life-direction storytelling, clear in-development status, responsive sections and differentiated teal/amber/violet accents.
 - Added reduced-motion support and keyboard-visible focus treatment. The scene is conceptual artwork, not a production game asset; gameplay remains unimplemented.
+
+
+## 2026-12-10 — Landing page art-direction revision
+- Reviewed game-site patterns and the canonical ZTA visual direction.
+- Replaced the generic illustrated startup-style hero with an editorial game-site approach: oversized title typography, restrained palette, a day-in-the-life sequence, life-path storytelling and clear development status.
+- Removed the synthetic SVG character and floating glass UI cards. Avoided fabricated gameplay screenshots, store CTAs and social proof; current gameplay is still in development.
+- Responsive mobile layout, reduced-motion support and visible keyboard focus retained. Local validation remains pending.
