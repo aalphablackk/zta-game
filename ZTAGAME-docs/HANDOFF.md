@@ -828,3 +828,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added per-group manifests, contact sheet and QA report; registered all eighteen stable IDs in the canonical manifest.
 - XML parsing and preview rendering passed for all eighteen.
 - These are feature concepts, not fitted face-rig parts. Canonical face geometry, skin-tone shading, anchor/scale, parity, occlusion and animation compatibility remain outstanding.
+
+
+## 50. Home living furniture and location interiors — 2026-12-10
+
+- Added thirteen home living objects (dining set, bedside furniture, desk chair, computer peripherals, bookshelf, coffee table, armchair and wall clock) and eight reusable 16:9 interior plates (classroom, clinic, cafe, workshop, office, music studio, gym and bank).
+- Registered all 21 stable IDs in the canonical asset manifest and created per-family manifests, contact sheets and QA documentation.
+- Structural verification: 77 PNG, 5 WebP, 311 SVG and 20 WAV files; 436 source-file references resolve with zero missing paths; 520 package files total. XML/image/WAV checks passed.
+- Still not final or runtime-integrated. Object footprints, rig/scale fit, scene composition, navigation/collision, responsive rendering, manual visual review and game-loader integration remain outstanding.
