@@ -87,3 +87,13 @@ This snapshot includes the 26 mini-game prop visuals, eight location interiors, 
 - Mini-game visual coverage includes all 26 documented mechanics: 26 background plates and 26 foreground props.
 
 The expanded MG-13–MG-26 background manifest paths were corrected to resolve beneath `public/assets`. All are visual assets only; playable mechanics and runtime behavior remain engine-owned.
+
+
+## Latest package and audio validation — 2026-12-10
+
+- 82 PNG decoded; 5 WebP decoded; 395 SVG parsed as XML; 20 WAV passed header/sample checks.
+- 557 manifest sourceFile references resolve; zero missing.
+- 629 files total, including source sheets, previews, manifests and QA documentation.
+- Audio technical scan reports zero full-scale clipped samples across all 20 WAVs (22.05 kHz, mono/stereo, 16-bit PCM).
+
+Human visual/audio approval, runtime integration, accessibility and owner sign-off remain outstanding.
