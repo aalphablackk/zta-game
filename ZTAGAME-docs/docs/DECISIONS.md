@@ -175,3 +175,6 @@ Reason: the current CSS/SVG room prototype cannot reach the approved illustrated
 **Rationale:** consistent character identity, coherent art direction, smaller runtime footprint and cheaper expansion across the documented career/world universe.
 
 **Status:** catalogue and manifest created. Binary art production, renderer integration and visual acceptance remain outstanding. See `ART_ASSET_CATALOG.md` and `ART_PIPELINE.md`.
+
+
+**D-0XX, 2026-12-10, Accepted.** The first playable home scene resolves presentation assets through a typed registry keyed by stable home-object instance IDs; pure simulation/save state must not persist asset URLs. The starter room uses existing player-base and furniture assets, while unsupported objects retain a documented fallback. Reason: reuse the generated art without coupling engine state to public paths. Alternatives: hardcode paths in components (rejected), introduce PixiJS now (deferred; current architecture remains DOM/CSS/SVG/Canvas until justified).

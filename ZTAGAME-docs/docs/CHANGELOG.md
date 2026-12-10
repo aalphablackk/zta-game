@@ -552,3 +552,12 @@
 - Added `docs/PERFORMANCE_BUDGET.md` with mobile-first Web Vitals, initial transfer, route JavaScript/CSS, frame pacing, asset-loading, memory, reduced-motion and release budgets.
 - Updated the project handoff to distinguish completed Phase 2 engine acceptance from the still-open Phase 2.5 browser, responsive and performance gates.
 - Performance values are acceptance targets only; no production Lighthouse or field Web Vitals results are claimed yet.
+
+
+## 2026-12-10 — Phase 2.5 starter-room asset integration
+- Added a typed presentation registry that maps stable starter-home instance IDs and Male/Female avatar bases to existing public asset paths; save data and pure engine types remain URL-independent.
+- Replaced the temporary inline SVG player placeholder with the approved player-base sprites for both avatar choices.
+- Replaced CSS-drawn bed, wardrobe, desk and sofa placeholders with their reusable transparent furniture sprites; the computer remains a CSS illustration because no dedicated computer sprite is mapped in this first room slice.
+- Applied the existing starter-room environment plate as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
+- Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.

@@ -986,3 +986,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Coverage provider note for local runs: run `npm install --no-save @vitest/coverage-v8@4.0.15` before `npm run test:coverage`. CI performs this installation automatically.
 - Deferred items remain assigned to their later roadmap phases: A3–A11 archetypes, expanded career/hustle packs, richer event requirement/reward content, semantic event deduplication, full scene pacing/mercy/auto-resolve, Path Line, and full life systems.
 - **Next:** continue Phase 2.5 — responsive starter-home visual experience, object interactions, local save/reload, and owner browser acceptance. The asset library checkpoint is separate and remains generated-unintegrated; it is not evidence of runtime art integration.
+
+
+## 2026-12-10 — Phase 2.5 starter-room asset integration
+- Added a typed presentation registry that maps stable starter-home instance IDs and Male/Female avatar bases to existing public asset paths; save data and pure engine types remain URL-independent.
+- Replaced the temporary inline SVG player placeholder with the approved player-base sprites for both avatar choices.
+- Replaced CSS-drawn bed, wardrobe, desk and sofa placeholders with their reusable transparent furniture sprites; the computer remains a CSS illustration because no dedicated computer sprite is mapped in this first room slice.
+- Applied the existing starter-room environment plate as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
+- Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
