@@ -11019,5 +11019,12 @@
     "status": "provisional-metadata-not-engine-integrated",
     "count": 61,
     "notes": "Half-tile footprints, floor-contact/interaction anchors, rotation steps and provisional collision hints; all dimensions require in-game calibration."
+  },
+  "characterAnimationProduction": {
+    "sourceFile": "public/assets/characters/animations/manifest.json",
+    "count": 25,
+    "status": "not-produced",
+    "qaReport": "docs/CHARACTER_ANIMATION_GAP_REPORT.md",
+    "notes": "Tracks the exact shared animation vocabulary; no production sprite frames or rig atlases are included yet."
   }
 }
