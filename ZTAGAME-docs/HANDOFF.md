@@ -532,3 +532,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 
 - Derived eight transparent 256×256 portrait crops from the eight base sprites for character-selector, profile-card and social-list reuse. These are derivative presentation assets, not additional character identities.
 - Registered the portrait IDs and derivation relationships in the canonical asset manifest. Both base sprites and portraits remain generated-unintegrated until the binary files are committed and reviewed in-game.
+
+
+## 22. NPC portrait starter batch — 2026-12-10
+
+- Prepared eight distinct NPC supporting-cast portrait PNGs at 384×384 with transparent backgrounds, stable IDs and a per-batch manifest.
+- Added a contact sheet and automated QA report. The portraits cover professional mentor, creative partner, elder craftsman, athlete competitor, medical professional, creator/musician, community leader and elder community mentor roles.
+- Registered the eight NPC portrait IDs and batch metadata in `src/content/assets/manifest.json`.
+- This is a starter portrait set, not the complete 20–30 important NPC cast. Full-body NPC sprites, identity/relationship data, expressions, role variants and in-game integration remain outstanding.
+- Working binary files are not yet committed to GitHub; do not mark these as production-approved.
