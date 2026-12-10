@@ -385,3 +385,9 @@
 - Added eight editable SVG state indicators for owned, equipped, locked, disabled, error, success, warning and loading.
 - Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Accessibility and app integration remain outstanding.
+
+
+## 2026-12-10 — Original background music starter batch
+- Added four original 20-second stereo BGM loops for home, city, career and mini-game contexts.
+- Registered stable IDs in the canonical manifest and combined audio manifest; added music submanifest and QA report.
+- WAV format checks passed. Listening review, mix/loop QA and playback integration remain outstanding.
