@@ -120,3 +120,8 @@ Fourteen editable SVG overlays are prepared: eight feedback/reward effects and s
 ## Career scene prop batch — 2026-12-10
 
 Eleven editable SVG scene props are prepared, one per documented career archetype A1–A11. XML validation and preview rendering pass. These are starter props only; complete career kits, variants, character actions, interaction hit areas and runtime mapping remain outstanding.
+
+
+## Character hair and expression batch — 2026-12-10
+
+Sixteen editable SVG character layers are prepared: eight hair/headwear silhouettes and eight facial expression overlays. XML validation and preview rendering pass. These are not fitted to the player/NPC rigs; face geometry, anchor/scale, occlusion, parity and in-game validation remain outstanding.
