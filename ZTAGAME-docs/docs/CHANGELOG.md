@@ -491,3 +491,9 @@
 - Added twelve editable SVG accessory overlays and registered stable IDs/slots in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
 - Avatar fit, clipping, occlusion and animation compatibility remain outstanding.
+
+
+## 2026-12-10 — Mini-game background expansion to MG-26
+- Added 14 SVG background plates for MG-13–MG-26 and registered them in the canonical manifest.
+- Corrected expanded background manifest paths and count; combined background and foreground prop coverage now spans MG-01–MG-26.
+- XML/preview checks pass. Playable mechanic behavior remains engine-owned and outstanding.
