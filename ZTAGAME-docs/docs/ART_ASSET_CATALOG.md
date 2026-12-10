@@ -204,3 +204,56 @@ Each pack must pass style/perspective/lighting consistency, Male/Female parity, 
 ## 12. Current truth
 
 The starter-room environment plate is the only separately prepared scene artwork. The current avatar/furniture remain prototypes. This master catalogue is a production plan, not proof that the whole game's art has been generated. PixiJS is selected but not installed or integrated. No pack is complete until binary files, metadata, runtime integration, tests and owner visual approval exist.
+
+
+## 13. Upgrade asset coverage — required, not optional
+
+Every upgradeable asset family needs a visible progression set. The game must not show a purchase button that changes a number while leaving the world visually unchanged. A successful upgrade swaps the relevant asset variant or applies a visible modular layer; the simulation stores the stable item/upgrade ID and the renderer resolves the correct artwork.
+
+### 13.1 Housing and room tiers
+- Couch / temporary stay: borrowed bedding, bags, minimal personal belongings.
+- Shared room: bunk/compact bed, shared storage, small desk, common-room props.
+- Rented room: personal bed, wardrobe, desk, lamp, limited decor and storage.
+- Starter apartment: complete bedroom/living area, kitchen essentials, bathroom and entryway.
+- Improved apartment: better finishes, upgraded kitchen/bathroom, more storage, entertainment and workspace.
+- House: multiple rooms, dining/living spaces, outdoor/yard elements and expanded furnishing layouts.
+- Mansion: premium materials, large room variants, luxury lighting, office/studio, entertainment and outdoor features.
+
+### 13.2 Furniture upgrade families
+Each family must have at least three visibly distinct quality tiers (starter, improved, premium) and appropriate footprint variants:
+- Bed/mattress: frame, mattress, pillow/linen sets, headboard, bedside lighting.
+- Desk/workstation: desk, chair, monitor/computer, storage, task lighting and cable/prop dressing.
+- Wardrobe/storage: wardrobe, drawers, shelves, mirror and organisation modules.
+- Sofa/seating: sofa, chair, cushions, side tables and seating configurations.
+- Kitchen: refrigerator, cooker/oven, microwave, sink, counter, cabinets and dining set.
+- Bathroom: shower, basin, mirror, fixtures, towel storage and tile/material variants.
+- Entertainment: television, speakers, console, media stand and lighting.
+- Decor: rugs, curtains, wall art, plants, lamps, wall/floor finishes and accent objects.
+
+### 13.3 Functional technology and career upgrades
+- Computer tiers: basic laptop/desktop → capable workstation → high-performance creative/gaming workstation.
+- Music: entry instrument/mic → home recording setup → treated studio and professional gear.
+- Fitness: basic home equipment → full training kit → specialist gym/venue equipment.
+- Creator kit: phone/basic camera → camera, lighting and microphone → multi-camera/streaming setup.
+- Business: stall kit → shop fit-out → multi-site/enterprise visual kit.
+- Education/research: basic study tools → specialist lab/studio equipment → advanced research facility.
+- Vehicle/garage: starter transport and tools → improved vehicle/repair kit → specialist performance/track kit.
+
+### 13.4 Visual upgrade states
+For every upgradeable catalogue item, define:
+- Base asset ID and ordered upgrade IDs.
+- Preview asset, installed asset/layer and optional before/after composition.
+- Footprint, anchor, depth order and placement compatibility.
+- Visible quality/material differences; never communicate tier only through a badge.
+- Engine-owned cost, prerequisites, ownership and functional modifiers (not embedded in artwork).
+- Revert/sell/replace state where the game design permits it.
+- Missing-asset fallback to the previous safe tier.
+
+### 13.5 Upgrade asset naming examples
+- `furniture-bed-starter-01`, `furniture-bed-improved-01`, `furniture-bed-premium-01`
+- `furniture-computer-basic-01`, `furniture-computer-workstation-01`, `furniture-computer-studio-01`
+- `environment-room-rented-01`, `environment-room-apartment-01`, `environment-room-house-01`
+- `environment-kitchen-starter-01`, `environment-kitchen-upgraded-01`
+- `environment-bathroom-basic-01`, `environment-bathroom-premium-01`
+
+These are ID patterns, not claims that the image files already exist. The asset manifest must enumerate each approved upgrade family and track production status.
