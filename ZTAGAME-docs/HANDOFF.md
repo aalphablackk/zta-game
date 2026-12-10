@@ -750,3 +750,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and preview rendering passed for all eight.
 - Contrast, semantic labels, non-color cues, focus behavior, reduced-motion loading and responsive placement remain outstanding; application state and announcements remain application-owned.
+
+
+## 46. Original background music starter batch — 2026-12-10
+
+- Added four original 20-second stereo 22.05 kHz 16-bit PCM WAV loops for home calm, city day, career focus and mini-game energy.
+- Tracks are procedurally composed/synthesized from generated chords, melody, bass and percussion; no samples or third-party compositions are used.
+- Added a music submanifest and registered all four stable IDs in the canonical manifest; combined audio catalogue now contains 20 WAV assets (12 SFX, 4 ambience, 4 BGM).
+- WAV header/sample checks pass. Human listening review, loop/mix QA, playback integration, volume/mute controls and accessibility remain outstanding.
