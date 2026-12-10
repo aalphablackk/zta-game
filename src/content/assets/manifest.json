@@ -5382,5 +5382,476 @@
       "business-premises"
     ],
     "notes": "Three visual tiers for each specialized upgrade family; purchase/effect logic remains engine-owned."
+  },
+  "cityEnvironmentProps": [
+    {
+      "id": "prop-city-street-lamp",
+      "title": "Street Lamp",
+      "sourceFile": "public/assets/environments/props/prop-city-street-lamp.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-bus-stop",
+      "title": "Bus Stop",
+      "sourceFile": "public/assets/environments/props/prop-city-bus-stop.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-bench",
+      "title": "Park Bench",
+      "sourceFile": "public/assets/environments/props/prop-city-bench.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-tree-planter",
+      "title": "Tree Planter",
+      "sourceFile": "public/assets/environments/props/prop-city-tree-planter.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-traffic-light",
+      "title": "Traffic Light",
+      "sourceFile": "public/assets/environments/props/prop-city-traffic-light.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-signpost",
+      "title": "Street Signpost",
+      "sourceFile": "public/assets/environments/props/prop-city-signpost.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-mailbox",
+      "title": "Mailbox",
+      "sourceFile": "public/assets/environments/props/prop-city-mailbox.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-fire-hydrant",
+      "title": "Fire Hydrant",
+      "sourceFile": "public/assets/environments/props/prop-city-fire-hydrant.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-cafe-table",
+      "title": "Cafe Table",
+      "sourceFile": "public/assets/environments/props/prop-city-cafe-table.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-market-stall",
+      "title": "Market Stall",
+      "sourceFile": "public/assets/environments/props/prop-city-market-stall.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-office-desk",
+      "title": "Office Desk",
+      "sourceFile": "public/assets/environments/props/prop-city-office-desk.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-school-lockers",
+      "title": "School Lockers",
+      "sourceFile": "public/assets/environments/props/prop-city-school-lockers.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-hospital-bed",
+      "title": "Hospital Bed",
+      "sourceFile": "public/assets/environments/props/prop-city-hospital-bed.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-park-swing",
+      "title": "Park Swing",
+      "sourceFile": "public/assets/environments/props/prop-city-park-swing.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-gym-bench",
+      "title": "Gym Bench",
+      "sourceFile": "public/assets/environments/props/prop-city-gym-bench.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-stage-speaker",
+      "title": "Stage Speaker",
+      "sourceFile": "public/assets/environments/props/prop-city-stage-speaker.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-atm",
+      "title": "ATM",
+      "sourceFile": "public/assets/environments/props/prop-city-atm.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-city-bus",
+      "title": "City Bus",
+      "sourceFile": "public/assets/environments/props/prop-city-city-bus.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-taxi",
+      "title": "Taxi",
+      "sourceFile": "public/assets/environments/props/prop-city-taxi.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    },
+    {
+      "id": "prop-city-park-bin",
+      "title": "Park Waste Bin",
+      "sourceFile": "public/assets/environments/props/prop-city-park-bin.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "city-environment-prop",
+      "provenance": "Project-authored original SVG modular environment prop",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "neighbourhood-scenes",
+        "location-interiors",
+        "world-events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-environment-prop"
+    }
+  ],
+  "cityEnvironmentPropBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 20,
+    "manifest": "public/assets/environments/props/manifest.json",
+    "preview": "city-environment-prop-contact-sheet.jpg",
+    "qaReport": "docs/CITY_ENVIRONMENT_PROP_QA.md",
+    "notes": "Reusable public-space, transport, service, school, hospital, business and venue props. Scale and placement require scene validation."
   }
 }
