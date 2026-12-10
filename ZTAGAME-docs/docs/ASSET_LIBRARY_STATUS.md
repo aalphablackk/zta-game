@@ -170,3 +170,8 @@ Twelve editable SVG sprites provide three visual tiers for music studio, creator
 ## Consolidated validation — 2026-12-10
 
 The current working package contains 82 PNG, 5 WebP, 216 SVG and 16 WAV files. Automated checks pass; 313 manifest source-file references resolve with zero missing paths. This is not proof of visual quality or runtime integration. See `ASSET_LIBRARY_VALIDATION_REPORT.md` for outstanding animation, NPC, rig-fit, scene, UI, audio and renderer work.
+
+
+## Player male animation batch — checkpoint v4
+
+Eight transparent 512×512 frames are prepared for player-male-casual-01 (four idle, four walk), with two 4×1 atlases and a per-frame manifest. The v4 checkpoint is stored in the ChatGPT Library. These are static generated poses, not a rigged animation system; visual motion QA, female/directional animation sets and runtime playback remain outstanding.
