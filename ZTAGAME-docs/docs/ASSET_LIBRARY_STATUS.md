@@ -263,3 +263,8 @@ The package now includes 26 visual mechanic props aligned to the exact named mec
 ## Current validation snapshot
 
 82 PNG, 5 WebP, 325 SVG and 20 WAV files pass automated structural checks. All 426 manifest sourceFile references resolve with zero missing paths; the package contains 538 files total. Manual art/audio review and runtime integration remain outstanding.
+
+
+## Home wall and floor materials — 2026-12-10
+
+Twelve editable SVG material tiles are prepared for six wall and six floor finishes. XML validation and preview rendering pass. Seamless repetition, lighting, perspective, multi-scale behavior and upgrade mapping remain outstanding.
