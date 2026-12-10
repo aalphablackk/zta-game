@@ -449,3 +449,9 @@
 - Updated canonical/per-family manifests and QA documentation.
 - Structural verification: 77 PNG, 5 WebP, 311 SVG, 20 WAV; 436 manifest references resolve with zero missing paths; 520 package files.
 - Manual art review and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Home living/dining/workstation props
+- Added thirteen editable SVG home props and registered stable IDs in the canonical manifest.
+- Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
+- Placement, footprints, depth order and runtime mapping remain outstanding.
