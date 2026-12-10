@@ -109,3 +109,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Validation passed: ZIP integrity; 61 PNG files decoded; 5 WebP files decoded; 74 SVG files parsed as XML.
 - Inventory: 16 home furniture, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player bases, 8 derived portraits and 8 NPC portrait starters.
 - The package remains partial/generated-unintegrated. No runtime integration, manual visual acceptance or final library completion is claimed.
+
+
+### 2026-12-10 — wardrobe starter sprite batch
+- Created 16 independent transparent 512×512 wardrobe sprites: 2 tops, 2 outerwear pieces, 4 bottoms, 4 footwear items and 4 accessories.
+- Added per-asset slot metadata, stable IDs, source sheet, contact sheet and QA report; registered the batch in the canonical asset manifest.
+- Automated checks passed: all 16 files decode as RGBA PNGs, have non-empty alpha bounds and fully transparent corners.
+- Not complete: manual edge review, body/rig fit, occlusion order, slot compatibility, parity testing, renderer loading and in-game approval.
