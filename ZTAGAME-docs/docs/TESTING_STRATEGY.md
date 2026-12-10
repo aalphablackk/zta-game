@@ -1,6 +1,6 @@
 # Testing Strategy
 
-**Status:** Planned. No application code exists yet.
+**Status:** Active. The pure TypeScript engine has a CI-enforced 80% coverage gate; broader integration, accessibility and visual-regression layers remain planned for their respective phases.
 
 ## 1. Testing principles
 
@@ -80,3 +80,14 @@ No phase is complete because code compiles alone. Require unit tests, content va
 - Test generator reproducibility: rebuilding `EVENT_CATALOG_EXPANSION.md` and `expanded-event-catalog.json` from `events_data.py` must produce no unexplained diff.
 - Run semantic duplicate review as a content QA task; automated title uniqueness is not sufficient.
 - Test accessibility alternatives, auto-resolve, content-level swaps, care-scene no-grading, event pacing caps and consequence bounds across each mini-game family.
+
+
+## Phase 2 engine coverage gate — verified 2026-12-10
+
+- CI command: `npm run test:coverage`.
+- Coverage provider: `@vitest/coverage-v8@4.0.15` (pinned in the CI installation step).
+- Scope: `src/engine/**/*.ts`, excluding type-only `src/engine/types.ts`.
+- Minimum thresholds: 80% statements, branches, functions and lines.
+- Latest verified: 97.27% statements, 96.59% branches, 100% functions and 96.82% lines.
+- Local command sequence: `npm install --no-save @vitest/coverage-v8@4.0.15`, then `npm run test:coverage`.
+- The deterministic 30-day simulation begins at zero confidence, applies setbacks and periodic successes, checks the day clock and money/skill progression, and asserts bounded health/confidence.
