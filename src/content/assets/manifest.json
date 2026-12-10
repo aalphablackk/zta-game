@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "characters",
-      "status": "planned",
+      "status": "partial-generated-unintegrated",
       "subgroups": [
         "bases",
         "faces",
@@ -158,6 +158,222 @@
     {
       "id": "character-player-female",
       "status": "prototype-only"
+    },
+    {
+      "id": "player-base-male-athletic-curly",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-male-athletic-curly-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "athletic",
+      "hairSilhouette": "curly",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-male-muscular-short",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-male-muscular-short-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "muscular",
+      "hairSilhouette": "short",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-male-slim-wavy",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-male-slim-wavy-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "slim",
+      "hairSilhouette": "wavy",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-male-average-short",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-male-average-short-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Male",
+      "bodyBuildPreset": "average",
+      "hairSilhouette": "short",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-female-athletic-braids",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-female-athletic-braids-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "athletic",
+      "hairSilhouette": "braids",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-female-curvy-natural",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-female-curvy-natural-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "curvy",
+      "hairSilhouette": "natural",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-female-slim-wavy",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-female-slim-wavy-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "slim",
+      "hairSilhouette": "wavy",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
+    },
+    {
+      "id": "player-base-female-average-bun",
+      "status": "generated-unintegrated",
+      "category": "character-base",
+      "sourceFile": "public/assets/characters/player-bases/player-base-female-average-bun-v01.png",
+      "format": "png",
+      "width": 512,
+      "height": 768,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 1
+      },
+      "scaleClass": "character-full-body",
+      "provenance": "AI-generated shared source sheet; individually isolated with local foreground segmentation; manual edge review pending",
+      "licence": "project-generated-original-art; retain source and generation provenance",
+      "reuse": [
+        "player-avatar-selection",
+        "character-profile-preview"
+      ],
+      "fallback": "character-player-male-or-female-prototype",
+      "genderPresentation": "Female",
+      "bodyBuildPreset": "average",
+      "hairSilhouette": "bun",
+      "animationReady": false,
+      "wardrobeLayersSeparate": false
     }
   ],
   "starterHome": [
@@ -484,5 +700,15 @@
       "decor-area-rug",
       "decor-window-curtains"
     ]
+  },
+  "characterBaseBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 8,
+    "sourceSheet": "source-player-base-sheet.png",
+    "manifest": "public/assets/characters/player-bases/manifest.json",
+    "preview": "public/assets/characters/previews/player-base-contact-sheet.jpg",
+    "qaReport": "docs/PLAYER_BASE_SPRITE_QA.md",
+    "notes": "Static full-body bases only. Baked casual outfits; not rigs, animation atlases, modular wardrobe layers or a complete character creator. Binary files are prepared in the working delivery package and are not yet committed to this repository."
   }
 }
