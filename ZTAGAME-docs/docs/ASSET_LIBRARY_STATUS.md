@@ -140,3 +140,8 @@ Eleven editable SVG scene props are prepared for career archetypes A1–A11 and 
 ## Home functional upgrade sprite batch — 2026-12-10
 
 Fifteen editable SVG sprites provide three visual tiers for computer setup, kitchen, bathroom, entertainment and lighting/decor. XML validation and preview rendering pass. Engine-owned price/effect rules remain separate; placement, depth order, visible installed-state changes and runtime integration remain outstanding.
+
+
+## UI frame starter batch — 2026-12-10
+
+Twelve editable SVG UI frame skins are prepared for panels, modals, buttons, tabs, inventory slots, progress meters, dialogue bubbles, notifications, achievements and item cards. XML validation and preview rendering pass. Scalable rendering, responsive layout, interactive/accessibility states and application integration remain outstanding.
