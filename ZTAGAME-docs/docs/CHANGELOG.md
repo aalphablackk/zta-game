@@ -297,3 +297,9 @@
 ## 2026-12-10 — Career scene prop starter pack
 - Added eleven editable SVG career scene props aligned to A1–A11, with canonical/per-family manifests and a contact sheet.
 - XML parsing and preview rendering passed. Complete career-specific kits and runtime interaction mapping remain outstanding.
+
+
+## 2026-12-10 — Character hair and expression layer starters
+- Added eight hair/headwear silhouettes and eight facial expression overlays as editable SVG layers.
+- Registered stable IDs in the canonical manifest; added per-family manifests, contact sheets and QA report.
+- XML and preview checks passed. Avatar face/rig calibration and in-game approval remain outstanding.
