@@ -65,3 +65,15 @@ Latest additions include 13 home living/dining/workstation props, eight 16:9 loc
 
 
 The 26 mini-game prop assets now cover MG-01–MG-26, using the exact supplemental mechanic names in MINIGAMES.md Section 14.1. They are visual assets only, not playable mechanics.
+
+
+## Latest complete validation snapshot — 2026-12-10
+
+- 82 PNG files decoded.
+- 5 WebP files decoded.
+- 345 SVG files parsed as XML.
+- 20 WAV files passed header/sample checks.
+- 446 manifest sourceFile references checked; zero missing.
+- 564 files total, including assets, source sheets, previews, manifests and QA documentation.
+
+This snapshot includes the 26 mini-game prop visuals, eight location interiors, thirteen home living props, twelve wall/floor materials and eight home architecture modules. Automated checks are not manual art approval or runtime acceptance.
