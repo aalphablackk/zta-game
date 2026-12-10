@@ -103,3 +103,12 @@ The neighbourhood may later influence travel, opportunities, services and social
 ## 9. Deliberately deferred
 
 Free-form house construction, full neighbourhood simulation, visitors/household members, deep cooking recipes, complete hunger/hygiene systems, furniture marketplace, property ownership economy, multiplayer visits and 3D rendering are later increments. They must not block the first playable home slice.
+
+
+## 10. Visual asset pipeline update — 2026-12-10
+
+The current CSS/SVG room is a functional prototype, not the final visual direction. The owner has requested that the room, character and interface meet the canonical PDF's illustrated game-art quality before expanding gameplay.
+
+A first original empty room environment plate (1600×900 WebP) is prepared and delivered in `zta-art-direction-pack.zip`; extract it into the repository root so the image is available at `public/assets/world/starter-room-background.webp`. The live CSS scene references this path and hides the synthetic CSS wall/window/poster/plant/floor decorations. The art pack also contains a concept-only life-hub reference; do not treat embedded labels or numbers as UI/data.
+
+PixiJS 8.23.x is selected for 2D scene rendering, with React retaining accessible HUD/actions and the TypeScript engine retaining all authoritative state. PixiJS is not yet installed or integrated; lockfile update and scene renderer are still outstanding. See `ART_PIPELINE.md` and decision D-049.
