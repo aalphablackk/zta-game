@@ -503,3 +503,8 @@
 - Corrected MG-13–MG-26 background source paths and family count; registered all expanded background IDs in the canonical manifest.
 - All 26 documented mini-games now have a background plate and a foreground prop visual.
 - Latest validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 sourceFile references resolve with zero missing; 626 package files.
+
+
+## 2026-12-10 — Audio technical QA snapshot
+- Checked all 20 WAV files for sample rate, channel count, sample data and clipping; zero clipped samples.
+- Added per-file technical metrics to the working package. Human listening and runtime playback QA remain outstanding.
