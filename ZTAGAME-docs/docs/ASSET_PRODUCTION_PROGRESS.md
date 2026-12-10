@@ -172,3 +172,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifests, contact sheets and QA report; registered all sixteen in the canonical manifest.
 - Automated XML parsing and preview rendering passed.
 - Not complete: face geometry/anchor calibration, occlusion, avatar parity, animation compatibility and in-game review.
+
+
+### 2026-12-10 — ZTA City world map base
+- Created an editable 1600×1000 SVG overview map with six districts, river, roads, parks and landmark nodes.
+- Added stable ID, per-family manifest and QA report; registered the asset in the canonical manifest.
+- XML validation passed.
+- Not complete: map district IDs, route connectivity, travel/navigation behavior, hit regions and runtime integration.
