@@ -162,3 +162,8 @@ Reason: introducing home state must not invalidate existing player progress; mig
 
 **D-048, 2026-12-10, Accepted.** Both Male and Female avatar bases can equip the same two starter hoodie cosmetics. Avatar base determines the default starter look, not exclusive wardrobe access. These are starter options only; a full owned-item catalogue, slot compatibility and saved outfit presets remain later implementation work.
 Reason: wardrobe parity is a core character requirement and cosmetic choice must not restrict expression or content access.
+
+
+**D-049, 2026-12-10, Accepted.** ZTA's 2D scene renderer will use PixiJS 8.23.x (MIT) alongside the existing Next.js/React interface and pure TypeScript simulation engine. Krita is the primary free/open-source 2D authoring tool; Blender is optional for 2.5D asset production. No paid asset, hosted rendering or cloud service is required. React owns accessible interface controls; PixiJS owns scene presentation; engine state remains authoritative. Dependency installation, lockfile update and runtime integration must be verified before this decision is marked implemented.
+
+Reason: the current CSS/SVG room prototype cannot reach the approved illustrated visual quality or provide a sustainable sprite/scene workflow. Alternatives: continue expanding CSS geometry (rejected), or replace the application with a full 3D engine (rejected as unnecessary cost and scope for the current 2D/2.5D target). See ART_PIPELINE.md.
