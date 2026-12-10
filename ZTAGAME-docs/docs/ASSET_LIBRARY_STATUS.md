@@ -225,3 +225,8 @@ Eight editable SVG skins are prepared for scene intro, readiness, approach choic
 ## Latest package validation — 2026-12-10
 
 The working package contains 82 PNG, 5 WebP, 272 SVG and 20 WAV files. All 373 manifest sourceFile references resolve; zero missing paths. The package contains 470 files including artwork, source sheets, previews, manifests and QA documentation. Scene-flow UI skins are included; runtime state and accessibility remain application-owned.
+
+
+## Home living furniture expansion — 2026-12-10
+
+Thirteen editable SVG home objects are prepared: dining table/chair, bedside nightstand/lamp, desk chair, laptop, monitor, keyboard, mouse, bookshelf, coffee table, accent armchair and wall clock. XML validation and preview rendering pass. Perspective, footprints, anchors, occlusion, placement and runtime integration remain outstanding.
