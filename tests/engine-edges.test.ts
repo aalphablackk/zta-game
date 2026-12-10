@@ -23,7 +23,7 @@ describe("core engine boundary and recovery coverage", () => {
       skinTone: "unlisted-tone",
       marks: "not-an-array" as unknown as string[]
     };
-    expect(validateAppearance(appearance)).toContain("Unsupported skinTones selection.");
+    expect(validateAppearance(appearance)).toContain("Unsupported skinTone selection.");
     expect(validateAppearance(appearance)).toContain("Marks must be an array.");
   });
 
@@ -133,7 +133,7 @@ describe("core engine boundary and recovery coverage", () => {
       id: "eligible",
       title: "A contextual opportunity",
       family: "social",
-      cooldownDays: 0,
+      cooldownDays: 2,
       interaction: "dialogue",
       safeOption: "Choose a calm response"
     };
