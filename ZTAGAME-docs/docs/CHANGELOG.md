@@ -425,3 +425,8 @@
 - Added thirteen editable SVG home objects across dining, bedside, desk/computing, storage and living-room families.
 - Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Scene placement and runtime validation remain outstanding.
+
+
+## 2026-12-10 — Asset provenance and licensing register
+- Added a provenance register covering supplied art direction, generated raster art, authored SVG assets, procedural audio and third-party asset restrictions.
+- Recorded commercial-release legal review as an outstanding gate.
