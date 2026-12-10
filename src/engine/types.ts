@@ -1,0 +1,10 @@
+export type AvatarBase="male"|"female"; export type Pronouns="she/her"|"he/him"|"they/them"|"custom";
+export type HealthState={physical:number;mentalWellbeing:number;energy:number;fatigue:number;sleepDebtMinutes:number;stress:number;burnout:number};
+export type Appearance={avatarBase:AvatarBase;bodyPreset:string;skinTone:string;facePreset:string;eyePreset:string;browPreset:string;nosePreset:string;mouthPreset:string;hairStyle:string;hairTexture:string;hairColour:string;facialHair:string|null;marks:string[];equipped:Partial<Record<"tops"|"bottoms"|"footwear"|"outerwear"|"hair"|"accessories"|"careerGear",string>>};
+export type PlayerIdentity={displayName:string;pronouns:Pronouns|null;customPronouns?:string;appearance:Appearance};
+export type GameStats={confidence:number;discipline:number;reputation:number;insightXp:number};
+export type GameClock={day:number;minuteOfDay:number;remainingMinutes:number;ageYears:number;transitionId:string|null};
+export type ActivityDefinition={id:string;title:string;durationMinutes:number;energyCost:number;fatigueGain:number;moneyCostCents:number;moneyRewardCents:number;skillId?:string;skillXp?:number;category:"work"|"rest"|"creative"|"social"|"learning"|"care"};
+export type ScheduledActivity=ActivityDefinition&{status:"completed";startedAtMinute:number};
+export type GameState={schemaVersion:number;seed:number;identity:PlayerIdentity;clock:GameClock;health:HealthState;stats:GameStats;skills:Record<string,number>;moneyCents:number;completedActivities:ScheduledActivity[];flags:Record<string,boolean|string|number>;lastWorldCatchUpUtc:string|null};
+export type OutcomeTier="flawless"|"success"|"scraped"|"setback"; export type ReadinessFactor={id:string;label:string;value:number;weight:number;explanation:string};
