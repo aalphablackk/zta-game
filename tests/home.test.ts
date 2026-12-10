@@ -16,11 +16,12 @@ describe("starter home simulation", () => {
 
   it("uses the bed to spend time and recover energy", () => {
     const state = newGame();
-    const next = interactWithHome(state, "bed-01", "nap");
+    const tired = { ...state, health: { ...state.health, energy: 50, fatigue: 30 } };
+    const next = interactWithHome(tired, "bed-01", "nap");
     expect(next.clock.minuteOfDay).toBe(60);
     expect(next.clock.remainingMinutes).toBe(1380);
-    expect(next.health.energy).toBe(100);
-    expect(next.health.fatigue).toBe(0);
+    expect(next.health.energy).toBe(75);
+    expect(next.health.fatigue).toBe(15);
     expect(next.completedActivities).toHaveLength(1);
   });
 
