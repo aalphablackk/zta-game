@@ -212,3 +212,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 ### 2026-12-10 — NPC roster completeness index
 - Added a 20-slot role-based NPC portrait index and canonical manifest pointer.
 - Added an explicit status report listing the missing profile fields and art/runtime requirements. Portrait files alone do not qualify an NPC as complete.
+
+
+### 2026-12-10 — career wardrobe gear starter batch
+- Added twelve editable 512×512 SVG career outfit overlays with stable IDs and slot metadata.
+- Added per-family manifest, contact sheet and QA report; registered the batch in the canonical manifest.
+- XML parsing and preview rendering passed for all twelve.
+- Not complete: avatar fit, body-preset parity, clipping, occlusion, animation compatibility and in-game review.
