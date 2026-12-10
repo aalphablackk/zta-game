@@ -508,3 +508,8 @@
 ## 2026-12-10 — Audio technical QA snapshot
 - Checked all 20 WAV files for sample rate, channel count, sample data and clipping; zero clipped samples.
 - Added per-file technical metrics to the working package. Human listening and runtime playback QA remain outstanding.
+
+
+## 2026-12-10 — Latest package/audio validation
+- Validation refreshed: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 source-file references resolve with zero missing paths; 629 package files.
+- Automated audio scan found zero full-scale clipped samples. Human listening and in-game acceptance remain outstanding.
