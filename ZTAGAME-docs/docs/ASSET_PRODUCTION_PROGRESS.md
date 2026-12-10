@@ -123,3 +123,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, canonical stable-ID entries, contact sheet and QA report.
 - Automated checks passed: XML parsing for all twelve SVGs and successful PNG preview rendering for all twelve.
 - Not complete: foreground actors/props/targets, HUD, results/aftermath, accessibility states, mobile safe-zone review and runtime integration.
+
+
+### 2026-12-10 — housing progression room shell batch
+- Created seven editable 1600×900 SVG room shells for the full documented housing ladder.
+- Added stable IDs, tier ordering, per-family manifest, contact sheet and QA report; registered all seven in the canonical asset manifest.
+- Automated checks passed: all seven SVGs parse and render to preview images.
+- Not complete: furniture placement/footprints, lighting/time variants, upgrade state mapping, responsive crop and runtime integration.
