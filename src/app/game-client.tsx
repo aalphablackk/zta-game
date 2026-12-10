@@ -58,23 +58,30 @@ export default function GameClient() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem(SAVE_KEY);
-      if (saved) setGame(loadGame(saved));
-    } catch {
-      setError("Your local save could not be loaded and has not been overwritten. Starting a new game will replace this saved data.");
-    }
-    setHydrated(true);
+    let active = true;
+    queueMicrotask(() => {
+      if (!active) return;
+      try {
+        const saved = window.localStorage.getItem(SAVE_KEY);
+        if (saved) setGame(loadGame(saved));
+      } catch {
+        setError("Your local save could not be loaded and has not been overwritten. Starting a new game will replace this saved data.");
+      }
+      setHydrated(true);
+    });
+    return () => { active = false; };
   }, []);
 
   useEffect(() => {
     if (!hydrated || !game) return;
     try {
       window.localStorage.setItem(SAVE_KEY, serializeGame(game));
-      setSaveStatus("saved");
+      queueMicrotask(() => setSaveStatus("saved"));
     } catch {
-      setSaveStatus("error");
-      setError("Autosave is unavailable in this browser. Your current session is still playable, but progress may not survive a refresh.");
+      queueMicrotask(() => {
+        setSaveStatus("error");
+        setError("Autosave is unavailable in this browser. Your current session is still playable, but progress may not survive a refresh.");
+      });
     }
   }, [game, hydrated]);
 
@@ -154,7 +161,7 @@ export default function GameClient() {
         <div className="room-furniture">
           {game.home.objects.map((object) => {
             const definition = HOME_OBJECTS[object.definitionId];
-            return <button key={object.id} className={"room-object " + OBJECT_ART[object.id] + (selectedId === object.id ? " selected" : "")} onClick={() => { setSelectedId(object.id); setSelectedActionId(null); setError(""); setMessage(""); }} aria-pressed={selectedId === object.id} aria-label={"Select " + (definition?.name ?? "object")}>
+            return <button key={object.id} className={"room-object " + object.id + " " + OBJECT_ART[object.id] + (selectedId === object.id ? " selected" : "")} onClick={() => { setSelectedId(object.id); setSelectedActionId(null); setError(""); setMessage(""); }} aria-pressed={selectedId === object.id} aria-label={"Select " + (definition?.name ?? "object")}>
               <ObjectIllustration id={object.id} /><span className="object-label">{definition?.name ?? "Object"}</span>
             </button>;
           })}
