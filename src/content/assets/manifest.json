@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "catalogueVersion": "1.0.0",
+  "status": "planned-catalogue",
+  "policy": "Create each reusable asset once; reference it by stable ID. Saves store catalogue IDs, never URLs or file paths.",
+  "renderer": {
+    "name": "PixiJS",
+    "version": "8.23.x",
+    "status": "selected-not-integrated"
+  },
+  "groups": [
+    {
+      "id": "characters",
+      "status": "planned",
+      "subgroups": [
+        "bases",
+        "faces",
+        "hair",
+        "expressions",
+        "animations",
+        "npc"
+      ],
+      "reuse": [
+        "home",
+        "wardrobe",
+        "career-scenes",
+        "social-scenes",
+        "events",
+        "minigames"
+      ]
+    },
+    {
+      "id": "clothing",
+      "status": "planned",
+      "subgroups": [
+        "tops",
+        "bottoms",
+        "footwear",
+        "outerwear",
+        "accessories",
+        "career-gear"
+      ],
+      "reuse": [
+        "character-creator",
+        "wardrobe",
+        "all-character-scenes"
+      ]
+    },
+    {
+      "id": "furniture",
+      "status": "prototype-only",
+      "subgroups": [
+        "sleep",
+        "seating",
+        "work",
+        "food",
+        "personal-care",
+        "entertainment",
+        "storage"
+      ],
+      "reuse": [
+        "all-homes",
+        "shops",
+        "venues"
+      ]
+    },
+    {
+      "id": "props",
+      "status": "planned",
+      "subgroups": [
+        "music",
+        "sports",
+        "racing",
+        "education",
+        "medical",
+        "trade",
+        "business",
+        "public-service"
+      ],
+      "reuse": [
+        "career-packs",
+        "events",
+        "minigames"
+      ]
+    },
+    {
+      "id": "environments",
+      "status": "one-background-prepared",
+      "subgroups": [
+        "rooms",
+        "homes",
+        "streets",
+        "venues",
+        "interiors",
+        "neighbourhoods",
+        "world-map"
+      ],
+      "reuse": [
+        "home",
+        "city",
+        "career-scenes",
+        "events"
+      ]
+    },
+    {
+      "id": "minigames",
+      "status": "planned",
+      "subgroups": [
+        "runner",
+        "rhythm",
+        "meter",
+        "memory",
+        "dialogue",
+        "racing",
+        "combat",
+        "rush",
+        "repair",
+        "precision",
+        "search",
+        "choice"
+      ],
+      "reuse": [
+        "all-event-scenes"
+      ]
+    },
+    {
+      "id": "effects",
+      "status": "planned",
+      "subgroups": [
+        "lighting",
+        "weather",
+        "feedback",
+        "celebration"
+      ],
+      "reuse": [
+        "all-scenes"
+      ]
+    },
+    {
+      "id": "ui",
+      "status": "prototype-only",
+      "subgroups": [
+        "icons",
+        "navigation",
+        "controls",
+        "states"
+      ],
+      "reuse": [
+        "all-screens"
+      ]
+    }
+  ],
+  "characterBases": [
+    {
+      "id": "character-player-male",
+      "status": "prototype-only"
+    },
+    {
+      "id": "character-player-female",
+      "status": "prototype-only"
+    }
+  ],
+  "starterHome": [
+    {
+      "id": "furniture-bed-starter",
+      "status": "prototype-only"
+    },
+    {
+      "id": "furniture-wardrobe-starter",
+      "status": "prototype-only"
+    },
+    {
+      "id": "furniture-desk-starter",
+      "status": "prototype-only"
+    },
+    {
+      "id": "furniture-computer-starter",
+      "status": "prototype-only"
+    },
+    {
+      "id": "furniture-sofa-starter",
+      "status": "prototype-only"
+    }
+  ],
+  "animationVocabulary": [
+    "idle-front",
+    "idle-three-quarter",
+    "idle-side",
+    "walk-front",
+    "walk-side",
+    "walk-back",
+    "sit-down",
+    "sit-idle",
+    "stand-up",
+    "sleep-enter",
+    "sleep-idle",
+    "sleep-exit",
+    "interact-reach",
+    "interact-use",
+    "interact-finish",
+    "talk-idle",
+    "talk-gesture",
+    "listen",
+    "work-loop",
+    "study-loop",
+    "create-loop",
+    "celebrate",
+    "disappointed",
+    "tired",
+    "injured-recover"
+  ],
+  "archetypes": [
+    {
+      "id": "A1",
+      "name": "Craft & Release"
+    },
+    {
+      "id": "A2",
+      "name": "Performance & Stage"
+    },
+    {
+      "id": "A3",
+      "name": "Competition Ladder"
+    },
+    {
+      "id": "A4",
+      "name": "Enterprise"
+    },
+    {
+      "id": "A5",
+      "name": "Client & Service"
+    },
+    {
+      "id": "A6",
+      "name": "Study & Certification"
+    },
+    {
+      "id": "A7",
+      "name": "Research & Discovery"
+    },
+    {
+      "id": "A8",
+      "name": "Campaign & Influence"
+    },
+    {
+      "id": "A9",
+      "name": "Rank & Mission"
+    },
+    {
+      "id": "A10",
+      "name": "Market & Portfolio"
+    },
+    {
+      "id": "A11",
+      "name": "Audience & Platform"
+    }
+  ],
+  "minigameTypes": 26,
+  "minigameFamilyNamesInDetailedCatalog": [
+    "runner",
+    "rhythm",
+    "meter",
+    "memory",
+    "dialogue",
+    "racing",
+    "combat",
+    "rush",
+    "repair",
+    "precision",
+    "search",
+    "choice"
+  ],
+  "requiredAssetFields": [
+    "id",
+    "category",
+    "sourceFile",
+    "format",
+    "width",
+    "height",
+    "alpha",
+    "anchor",
+    "scaleClass",
+    "provenance",
+    "licence",
+    "reuse",
+    "status",
+    "fallback"
+  ]
+}
