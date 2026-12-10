@@ -234,3 +234,8 @@ Thirteen editable SVG home objects are prepared: dining table/chair, bedside nig
 
 ## Provenance and licensing
 A provenance register now documents supplied reference material, generated raster assets, authored SVG assets and procedural audio. Source sheets and per-family manifests are retained. External commercial release still requires review of applicable generated-art and platform terms; no legal clearance or exclusive copyright guarantee is claimed.
+
+
+## Location interior environment batch — 2026-12-10
+
+Eight editable 1600×900 SVG interior plates are prepared for classroom, clinic, cafe, mechanic workshop, office, music studio, gym and banking hall locations. XML validation and preview rendering pass. Modular props, NPCs, navigation/collision, variants and runtime integration remain outstanding.
