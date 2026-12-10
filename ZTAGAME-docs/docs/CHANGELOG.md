@@ -414,3 +414,8 @@
 - Added eight editable SVG visual skins for scene intro, readiness, choice, safe option, mini-game HUD, outcome, lesson and aftermath.
 - Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
 - XML and preview checks passed. Dynamic state, controls and accessibility remain application-owned.
+
+
+## 2026-12-10 — Scene-flow UI and validation refresh
+- Added eight scene-flow UI SVG skins.
+- Latest validation: 82 PNG, 5 WebP, 272 SVG, 20 WAV; 373 source-file references resolve with zero missing paths; 470 package files.
