@@ -356,3 +356,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: seamless tiling, multi-scale behavior, room lighting/shadows, perspective and upgrade mapping.
+
+
+### 2026-12-10 — home interior architecture modules
+- Added eight editable 512×512 SVG interior architecture modules with stable IDs.
+- Added per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: room shell fit, collision/navigation, anchors, depth order and housing-tier compatibility.
