@@ -151,3 +151,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered all six in the canonical manifest.
 - Automated XML validation and preview rendering passed for all six.
 - Not complete: full neighbourhood maps, building interiors, NPCs, vehicles, local props, weather/time variants, navigation and runtime integration.
+
+
+### 2026-12-10 — VFX and weather overlay starter batch
+- Created 8 feedback/reward SVG sprites and 6 transparent 16:9 weather/lighting SVG overlays.
+- Added per-family manifests and QA report; registered all fourteen in the canonical manifest.
+- Automated XML parsing and PNG preview rendering passed.
+- Not complete: runtime animation/timing, blend modes, layer ordering, scene compositing, reduced-motion behavior and in-game approval.
