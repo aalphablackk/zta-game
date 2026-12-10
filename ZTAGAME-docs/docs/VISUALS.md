@@ -142,3 +142,27 @@ Use **`ZTA Game Experience - Current Visual Direction.pdf`** as the sole current
 The target is **moderate visual density**, not maximum information density. Each screen should have one clear focal point and a small number of contextual controls. In scene gameplay, environment and characters occupy the main visual area; objective and interaction controls remain prominent; secondary metrics are reduced or progressively disclosed. In management screens, show the most decision-relevant information first, with drill-down for detailed ledgers, schedules and statistics.
 
 The reference boards are concept art, not pixel-perfect implementation specs. All sample dates, balances, portfolio values, percentages, job pay and performance figures are illustrative only and must be replaced by balanced game data. The UI must reflow rather than shrink into unreadable text on narrow screens.
+
+
+## 13. First-room visual implementation QA — 2026-12-10
+
+The first browser screenshot has been compared with the canonical PDF. The current room is a functional prototype, not yet an accepted visual implementation.
+
+Observed visual defects to guard against:
+- Avatar must be a recognisable, expressive character illustration with clear face, hair silhouette, clothing construction and consistent body proportions—not a minimal icon.
+- Furniture must sit on a coherent perspective/floor plane, use believable scale and shadows, and visually relate to the avatar and room architecture.
+- Room art must carry the visual richness and lighting of the PDF; CSS gradients and primitive geometric furniture are acceptable only as temporary scaffolding.
+- HUD meters must have visible full-width tracks/fills; text must remain comfortably readable at real browser scale.
+- Object hit targets and labels must remain aligned to their illustrated object as the viewport changes.
+
+### Visual acceptance gate before further gameplay expansion
+1. Owner approves the room composition at desktop and phone widths.
+2. Male and Female avatars use distinct, polished illustrations with parity of visual quality; the selected avatar and outfit persist.
+3. Furniture/environment art is consistent in perspective, scale, lighting and material treatment.
+4. The character is the focal point, with objects clearly placed around the room and labels/actions readable.
+5. No object overlaps another object, character, caption or navigation; all hit areas match visible art.
+6. HUD bars, time and wallet values visibly reflect engine state.
+7. The existing five object actions still dispatch to the pure engine and save/reload correctly.
+8. Reduced-motion, keyboard focus, touch interaction and responsive layout remain supported.
+
+Do not mark the first-room visual slice accepted based solely on lint/build or because the controls function. Visual owner review is a separate required gate.
