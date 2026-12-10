@@ -104,7 +104,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 **Current focus:** Phase 2.5 — first playable home and everyday-life slice.  
 **Phase 1:** scaffold/tooling implemented; owner verified lint, typecheck, 29 tests and production build on 2026-12-10. Firebase deployment remains unverified.  
 **Phase 2:** core engine implemented incrementally; owner verified lint, typecheck, all 29 tests and production build after the save-migration increment on 2026-12-10. Full phase acceptance remains open.  
-**Phase 2.5:** starter-home engine foundation implemented; visible room UI, local browser persistence and end-to-end acceptance remain open.  
+**Phase 2.5:** starter-home engine, initial room presentation, selectable objects, contextual action previews/confirmation and local browser save/load wiring are implemented on the feature branch. Owner-side lint, typecheck, test, build and browser verification are pending; the full first-slice acceptance gate remains open.  
 **Cloud projects/resources:** none created.  
 **Deployment:** none.
 
