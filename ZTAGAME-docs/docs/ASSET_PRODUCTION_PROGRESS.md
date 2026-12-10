@@ -258,3 +258,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
 - XML parsing and preview rendering passed for all twelve.
 - Not complete: interiors, wall/door/window modules, collision geometry, signage, location mapping and responsive composition.
+
+
+### 2026-12-10 — UI state indicator starter batch
+- Added eight editable SVG state indicators and registered stable IDs in the canonical manifest.
+- Added per-family manifest, contact sheet and QA report; XML parsing and preview rendering passed.
+- Not complete: accessible contrast/semantics, non-color cues, focus behavior, reduced-motion loading and application integration.
