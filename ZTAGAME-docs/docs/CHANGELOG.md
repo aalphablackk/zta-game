@@ -513,3 +513,10 @@
 ## 2026-12-10 — Latest package/audio validation
 - Validation refreshed: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 source-file references resolve with zero missing paths; 629 package files.
 - Automated audio scan found zero full-scale clipped samples. Human listening and in-game acceptance remain outstanding.
+
+
+## 2026-12-10 — Home decor, placement metadata and life-system icons
+- Added twelve interactive home decor SVGs and a provisional 61-asset placement catalogue.
+- Added twelve life-system SVG indicators.
+- Registered stable IDs and metadata in the canonical manifest; added QA reports and previews.
+- Placement dimensions require in-game calibration; icon values/thresholds and state transitions remain engine/UI-owned.
