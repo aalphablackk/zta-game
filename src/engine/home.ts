@@ -1,5 +1,6 @@
-import type { GameState } from "./types";
+import type { GameState, HomeState } from "./types";
 import { performActivity } from "./activity";
+import { STARTER_TOPS } from "./character";
 
 export type HomeAction = {
   id: string;
@@ -19,6 +20,21 @@ export type HomeObjectDefinition = {
   name: string;
   actions: HomeAction[];
 };
+
+export function createStarterHome(): HomeState {
+  return {
+    propertyId: "starter-home-01",
+    tier: "starter-room",
+    rooms: [{ id: "main-room", name: "Main room" }],
+    objects: [
+      { id: "bed-01", definitionId: "bed-basic", roomId: "main-room" },
+      { id: "wardrobe-01", definitionId: "wardrobe-basic", roomId: "main-room" },
+      { id: "desk-01", definitionId: "desk-basic", roomId: "main-room" },
+      { id: "computer-01", definitionId: "computer-basic", roomId: "main-room" },
+      { id: "sofa-01", definitionId: "sofa-basic", roomId: "main-room" }
+    ]
+  };
+}
 
 export const HOME_OBJECTS: Record<string, HomeObjectDefinition> = {
   "bed-basic": { id: "bed-basic", name: "Bed", actions: [
@@ -59,17 +75,16 @@ export function interactWithHome(
   if (!action) throw new Error("This action is not available for that object.");
 
   if (action.id === "change-outfit") {
-    const equipped = state.identity.appearance.equipped;
-    const tops = equipped.tops === "streetwear-hoodie-charcoal-01"
-      ? "streetwear-hoodie-violet-01"
-      : "streetwear-hoodie-charcoal-01";
+    const currentTop = state.identity.appearance.equipped.tops;
+    const currentIndex = STARTER_TOPS.indexOf(currentTop as (typeof STARTER_TOPS)[number]);
+    const nextTop = STARTER_TOPS[(currentIndex + 1) % STARTER_TOPS.length];
     return {
       ...state,
       identity: {
         ...state.identity,
         appearance: {
           ...state.identity.appearance,
-          equipped: { ...equipped, tops }
+          equipped: { ...state.identity.appearance.equipped, tops: nextTop }
         }
       }
     };
