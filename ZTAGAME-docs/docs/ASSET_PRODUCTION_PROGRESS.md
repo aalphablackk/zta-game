@@ -1,0 +1,58 @@
+# ZTA Asset Production Progress
+
+**Updated:** 2026-12-10  
+**Branch:** `feature/phase-2-core-engine`  
+**Reference:** `ZTA-Game-Experience-Visual-Direction-Updated.pdf` (7 pages)  
+**Focus:** interior-first starter home and reusable furniture upgrades.
+
+## Current direction
+
+The owner clarified that home-art work should prioritise the **interior**, especially the starter room and its upgradeable furniture, rather than exterior house upgrade variants.
+
+- **PDF page 3:** canonical starter-room/life-hub scene. This is the base-home reference to match.
+- **PDF page 6:** furnishing and upgrade atlas direction: beds, sofas, desks/workstations, computer setups, wardrobes, kitchen/bathroom fixtures, entertainment, storage, lighting, rugs, curtains, wall art, plants, windows/doors and materials.
+- **PDF page 5:** reusable interface/game modules.
+- **PDF page 7:** whole-game coverage overview only; not a production sprite sheet.
+
+## Repository documents that govern the work
+
+- `docs/HOME_SIMULATION.md`: playable home scope, object actions, save state, interaction and responsive acceptance.
+- `docs/ART_PIPELINE.md`: layer separation, art pipeline, asset naming, renderer boundaries and quality gates.
+- `docs/ART_ASSET_CATALOG.md`: stable IDs and one-time reuse across screens and scenes.
+- `src/content/assets/manifest.json`: machine-readable planned asset groups, required metadata and upgrade contract.
+- `docs/ECONOMY_SPEC.md`: canonical USD economy, integer cents, ledger rules and tunable prices.
+- `HANDOFF.md`: project source of truth and session handover instructions.
+
+## Existing foundation observed on the reviewed branch
+
+- Starter home engine creates bed, wardrobe, desk, computer and sofa instances.
+- The asset manifest already has upgrade families for bed quality, desk/workstation, computer setup, wardrobe/storage, sofa/seating, kitchen, bathroom, entertainment, lighting/decor, music studio, creator equipment and fitness equipment.
+- Most visual assets remain planned or prototype-only; the manifest is not evidence that their binary files exist.
+- PixiJS is selected in the art pipeline but runtime integration remains outstanding.
+
+## Production order
+
+1. Match the page 3 starter-room interior composition; do not replace it with an exterior house concept.
+2. Produce the empty room/environment plate and keep character, furniture, props, HUD and effects on separate layers.
+3. Export each starter furniture item as an independent transparent sprite with stable ID, anchor, scale, footprint and depth-order metadata.
+4. Create starter/improved/premium visual variants for the interior upgrade families, reusing each item family rather than duplicating assets per screen.
+5. Connect visible replacements to engine-owned home object instances and upgrade state.
+6. Verify visual consistency and responsive composition at 320, 390, 768, 1024 and 1440 CSS px.
+7. Expand exterior/property art and other whole-game assets after the interior milestone is coherent.
+
+## USD and gameplay rules
+
+All player-facing money is USD. Store amounts as integer cents. Prices belong to tunable game content/engine data, not baked into artwork. The PDF explicitly allows financial progression far beyond $1,000 and states that sample figures are illustrative, not balanced game data. Better furniture may provide modest, explainable benefits but must not block basic life actions or create pay-to-win progression.
+
+## Progress log
+
+### 2026-12-10 — direction corrected and documented
+
+- Owner clarified interior-first priority: starter room and in-room furniture upgrades are more important than exterior house variants.
+- Confirmed PDF page 3 as the starter interior reference and page 6 as the furnishing/upgrade direction.
+- Cross-checked HOME_SIMULATION, ART_PIPELINE, ART_ASSET_CATALOG, manifest and ECONOMY_SPEC.
+- No full production asset bundle is claimed complete; binary exports, integration and visual QA remain outstanding.
+
+## Session update template
+
+For every future session, record date, branch/commit, files changed, asset IDs/files created, integration state, exact test commands/results and remaining blockers. Mark an asset complete only when the file exists, is catalogued, loads in-game, is reused correctly and passes visual/functional checks.
