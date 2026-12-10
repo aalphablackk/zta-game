@@ -109,3 +109,9 @@
 - Replaced the generic illustrated startup-style hero with an editorial game-site approach: oversized title typography, restrained palette, a day-in-the-life sequence, life-path storytelling and clear development status.
 - Removed the synthetic SVG character and floating glass UI cards. Avoided fabricated gameplay screenshots, store CTAs and social proof; current gameplay is still in development.
 - Responsive mobile layout, reduced-motion support and visible keyboard focus retained. Local validation remains pending.
+
+
+## 2026-12-10 — Landing page lint follow-up
+- Owner verification: typecheck passed, 2 tests passed, and static production build passed.
+- Fixed seven JSX apostrophe lint violations in the landing page by escaping apostrophes as HTML entities.
+- Post-fix local verification remains pending; deployment remains pending.
