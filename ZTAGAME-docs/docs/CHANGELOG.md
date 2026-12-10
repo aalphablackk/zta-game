@@ -169,3 +169,11 @@
 - Improved HUD meter rendering and raised label/action typography for readability. Added responsive overrides to preserve the composition on narrow screens.
 - These are visual QA corrections, not an acceptance claim. The room remains below the PDF's illustrated concept-art quality and requires a dedicated asset-production pass, final placement tuning and owner review.
 - Documentation remains actively maintained: this finding and its limitations are recorded in HANDOFF and CHANGELOG; VISUALS remains the canonical implementation specification.
+
+
+## 2026-12-10 — Zero-cost art pipeline and first environment plate
+- Added `docs/ART_PIPELINE.md` defining the original-asset workflow, runtime boundaries, file naming, visual milestones, accessibility/performance rules and strict zero-cost guardrails.
+- Recorded D-049: PixiJS 8.23.x (MIT) is selected for 2D scene rendering; Next.js/React remains the interface shell and the pure TypeScript engine remains authoritative. Krita and optional Blender complete the free art toolchain.
+- Prepared an original empty starter-room environment plate (1600×900 WebP) and a separate concept-only life-hub reference in a downloadable ZIP with repository-relative paths.
+- Updated the CSS scene to reference the painted room plate and suppress placeholder wall/floor decoration when the asset is present. The binary asset is not yet in Git; the owner must extract the ZIP into the repository root.
+- PixiJS is selected but not installed or integrated yet. Character and furniture remain prototype artwork. No visual acceptance or runtime verification is claimed.
