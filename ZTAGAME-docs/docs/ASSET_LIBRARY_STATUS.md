@@ -95,3 +95,8 @@ Twelve editable 1600×900 SVG background plates are prepared and registered for 
 ## Housing progression room shells — 2026-12-10
 
 Seven editable 1600×900 SVG room shells are prepared for couch/temporary, shared room, rented room, starter apartment, improved apartment, house and mansion. Furniture remains separate for reuse. XML validation and preview rendering pass. These are empty environment shells, not finished furnished scenes or functional upgrades; placement, responsive scene QA and runtime integration remain outstanding.
+
+
+## Mini-game foreground prop batch — 2026-12-10
+
+Twelve editable SVG foreground props are prepared and registered for MG-01 through MG-12. The batch includes a contact sheet and QA report; XML parsing and preview rendering pass. These props do not complete the mini-games: controls, hit regions, characters, animation, HUD, results and engine mappings remain separate work.
