@@ -5853,5 +5853,292 @@
     "preview": "city-environment-prop-contact-sheet.jpg",
     "qaReport": "docs/CITY_ENVIRONMENT_PROP_QA.md",
     "notes": "Reusable public-space, transport, service, school, hospital, business and venue props. Scale and placement require scene validation."
+  },
+  "buildingFacadeModules": [
+    {
+      "id": "building-residential-house",
+      "title": "Residential House",
+      "sourceFile": "public/assets/environments/buildings/building-residential-house.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-apartment-block",
+      "title": "Apartment Block",
+      "sourceFile": "public/assets/environments/buildings/building-apartment-block.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-office-tower",
+      "title": "Office Tower",
+      "sourceFile": "public/assets/environments/buildings/building-office-tower.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-university-hall",
+      "title": "University Hall",
+      "sourceFile": "public/assets/environments/buildings/building-university-hall.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-hospital-clinic",
+      "title": "Hospital / Clinic",
+      "sourceFile": "public/assets/environments/buildings/building-hospital-clinic.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-gym-front",
+      "title": "Gym / Fitness Center",
+      "sourceFile": "public/assets/environments/buildings/building-gym-front.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-music-venue",
+      "title": "Music Venue",
+      "sourceFile": "public/assets/environments/buildings/building-music-venue.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-cafe-front",
+      "title": "Cafe Front",
+      "sourceFile": "public/assets/environments/buildings/building-cafe-front.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-market-hall",
+      "title": "Market Hall",
+      "sourceFile": "public/assets/environments/buildings/building-market-hall.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-bank-branch",
+      "title": "Bank Branch",
+      "sourceFile": "public/assets/environments/buildings/building-bank-branch.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-garage-workshop",
+      "title": "Garage / Workshop",
+      "sourceFile": "public/assets/environments/buildings/building-garage-workshop.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    },
+    {
+      "id": "building-community-center",
+      "title": "Community Center",
+      "sourceFile": "public/assets/environments/buildings/building-community-center.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "scaleClass": "modular-building-front",
+      "provenance": "Project-authored original SVG modular building facade",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "city-neighbourhoods",
+        "world-map-location",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-building-front"
+    }
+  ],
+  "buildingFacadeBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 12,
+    "manifest": "public/assets/environments/buildings/manifest.json",
+    "preview": "building-facade-contact-sheet.jpg",
+    "qaReport": "docs/BUILDING_FACADE_QA.md",
+    "notes": "Reusable building-front modules; interiors, collision geometry and location mapping remain outstanding."
   }
 }
