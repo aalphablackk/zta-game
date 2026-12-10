@@ -997,3 +997,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 
 - Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
 - Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
+
+
+## 2026-12-10 — Starter-room scene composition hardening
+- Removed the remaining CSS-drawn window, posters, shelf, plants, floor lamp, rug and floor overlays from the live starter-room JSX. The committed 16:9 environment plate now supplies the room architecture/decor; only independently selectable furniture and the player are layered above it.
+- Expanded the asset registry test to verify that every referenced room, furniture and player-base asset resolves to a committed file under `public/`, not merely a plausible URL string.
+- Clarified D-049/D-051 through D-052: PixiJS remains the accepted renderer target; the first DOM integration is transitional and does not reverse that decision.
+- GitHub Actions is the authoritative automated verification for this remote commit. Browser visual QA and owner acceptance remain outstanding; do not mark Phase 2.5 complete.

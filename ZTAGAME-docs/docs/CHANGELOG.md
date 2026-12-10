@@ -563,3 +563,9 @@
 - Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
 
 - Clarification: this is a first DOM-based integration step only. It does not change the accepted PixiJS renderer decision (D-049); PixiJS installation/runtime integration remains a separate unverified task.
+
+
+### 2026-12-10 — starter-room composition and asset integrity
+- Removed prototype CSS room architecture/decor overlays from the active room scene so the committed environment plate is not visually duplicated.
+- Added filesystem-backed contract coverage for every runtime room, furniture and avatar asset path.
+- Added D-052 to clarify that PixiJS remains the accepted scene renderer; DOM integration is an incremental bridge, not a renderer reversal.

@@ -167,15 +167,8 @@ export default function GameClient() {
       <div className="life-hub-main">
         <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
           <div className="scene-glow" />
-          <div className="scene-window"><span className="window-sky" /><span className="window-sun" /><span className="window-city" /><span className="window-frame" /></div>
-          <div className="scene-poster poster-one"><span>MAKE<br/>IT<br/>HAPPEN</span></div>
-          <div className="scene-poster poster-two"><span>✦</span></div>
-          <div className="scene-shelf"><i /><i /><i /><b /></div>
-          <div className="scene-plant plant-left"><i /><i /><i /><b /></div>
-          <div className="scene-plant plant-right"><i /><i /><i /><b /></div>
-          <div className="scene-floor-lamp"><i /><b /></div>
-          <div className="room-rug" />
-          <div className="room-floor" />
+          {/* The environment plate supplies the room architecture and decor.
+              Keep only independently selectable furniture and the player layered above it. */}
           <div className="room-furniture">
             {game.home.objects.map((object) => {
               const definition = HOME_OBJECTS[object.definitionId];

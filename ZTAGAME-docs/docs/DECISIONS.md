@@ -178,3 +178,7 @@ Reason: the current CSS/SVG room prototype cannot reach the approved illustrated
 
 
 **D-051, 2026-12-10, Accepted.** The first playable home scene resolves presentation assets through a typed registry keyed by stable home-object instance IDs; pure simulation/save state must not persist asset URLs. The starter room uses existing player-base and furniture assets, while unsupported objects retain a documented fallback. Reason: reuse the generated art without coupling engine state to public paths. Alternatives: hardcode paths in components (rejected), introduce PixiJS now (deferred; current architecture remains DOM/CSS/SVG/Canvas until justified).
+
+
+**D-052, 2026-12-10, Accepted.** D-049 remains the authoritative renderer decision: PixiJS 8.23.x owns scene presentation while React owns accessible controls and the pure TypeScript engine owns simulation state. D-051 defines the first incremental DOM-based asset-registry integration only; its phrase deferring PixiJS does not supersede D-049. No PixiJS runtime completion may be claimed until the dependency, lockfile, renderer component, fallback, tests and browser acceptance are complete.
+Reason: remove ambiguity between the accepted renderer architecture and the deliberately limited first asset-integration commit.
