@@ -205,3 +205,8 @@ Four original 20-second stereo BGM loops are prepared for home, city, career and
 ## Latest validated package — 2026-12-10
 
 The working package contains 82 PNG, 5 WebP, 256 SVG and 20 WAV files. Automated checks pass; 357 manifest source-file references resolve with zero missing paths; package total is 448 files. Added city props, building facades, UI state indicators and original BGM loops. Assets remain generated-unintegrated pending manual art/audio review and runtime acceptance.
+
+
+## Facial hair customization batch — 2026-12-10
+
+Eight editable SVG facial-hair overlays are prepared. XML validation and preview rendering pass. Face geometry, anchor/scale, skin-tone fit, parity, occlusion, animation compatibility and runtime integration remain outstanding.
