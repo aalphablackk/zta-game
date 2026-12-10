@@ -319,3 +319,11 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - Avoids invented gameplay screenshots, fake platform/store CTAs, fabricated social proof and generic SaaS conversion language. The page describes the intended experience without claiming playable features exist.
 - Mobile layout collapses the editorial sequence into a vertical reading flow; reduced-motion and visible keyboard focus are retained.
 - Work is isolated on `feature/landing-page-art-direction`; `main` and the foundation branch remain untouched. Local lint, typecheck, tests and static build have not yet been run for this revision.
+
+
+### Landing page lint follow-up — 2026-12-10
+- Owner's local verification on the landing-page art-direction branch: `npm run typecheck` passed; `npm test` passed (1 file, 2 tests); `npm run build` passed and statically prerendered the home and not-found routes.
+- `npm run lint` found seven `react/no-unescaped-entities` errors caused by apostrophes in JSX copy. Escaped the JSX apostrophes as `&apos;` on `feature/landing-page-art-direction`.
+- Owner's `git switch --track origin/feature/landing-page-art-direction` did not run because a local branch with that name already exists. Switch to the existing local branch and verify its upstream before pulling; do not create another branch or reset local work.
+- The four validation commands must be rerun after pulling the lint fix. Current local test/build results predate this fix; no post-fix pass is claimed.
+- No deployment has been made. Keep `main` untouched.
