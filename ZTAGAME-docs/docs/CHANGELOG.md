@@ -96,3 +96,11 @@
 - Lint identified a plain anchor for internal home navigation; replaced it with Next.js `Link`.
 - Renamed Vitest configuration to `.mts` to address the ESM config-loader warning. Confirmation rerun remains pending.
 - ESLint package deprecation warning was observed during installation and is recorded for dependency review.
+
+
+## 2026-12-10 — Phase 2 core engine foundation
+- Started pure TypeScript engine modules for game state, 24-hour clock, integer-minute activities, explicit day transition, health/sleep, confidence/Insight XP, seeded randomness, readiness, scene selection/outcomes, save validation and bounded world-only offline catch-up.
+- Added the approved Male/Female avatar-base identity model, independent optional pronouns, structured appearance catalogue IDs and base-switch handling that preserves progress and clears incompatible facial-hair state.
+- Added three free-entry Zero Jobs, A1 Craft & Release and A2 Performance & Stage, plus the initial Musician career pack registry.
+- Added tests for core invariants and both authored event catalogues. Direct catalogue inspection: 344 primary entries with unique IDs and valid required references; 344 supplemental entries, 64 core flags and 26 mini-game definitions.
+- Implementation is on `feature/phase-2-core-engine`; no landing-page changes or `main` changes. Local verification is pending. Phase 2 is in progress, not complete.
