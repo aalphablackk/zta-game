@@ -231,3 +231,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 ### 2026-12-10 — consolidated working-package validation
 - Added an automated validation report: 82 PNG, 5 WebP, 216 SVG, 16 WAV; 313 manifest source-file references checked with zero missing paths.
 - Automated checks pass, but no manual visual sign-off or runtime integration is claimed. Outstanding work is listed in the validation report.
+
+
+### 2026-12-10 — player male idle/walk animation starter
+- Added eight transparent 512×512 frames (four idle, four walk) and two 4×1 atlases.
+- Added source sheet, per-frame manifest, contact sheet and QA report.
+- Verified all frame and atlas PNGs decode and preserve alpha; refreshed ZIP v4 and verified archive integrity.
+- Not complete: visual gait/foot-contact review, female character animation, run/sit/work/interact/sleep/talk states, rig mapping and runtime integration.
