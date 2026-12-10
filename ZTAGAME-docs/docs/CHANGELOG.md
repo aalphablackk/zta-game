@@ -121,7 +121,19 @@
 - Implementation remains engine-only: no rendered room, furniture art, UI action panel or visual avatar scene has been built yet.
 
 
-## 2026-12-10 — Save migration and starter wardrobe hardening\n- Bumped the local save schema to version 2 and added an explicit version-one migration. Existing progression and home data are preserved; older saves without a home receive the canonical starter home.\n- Centralized starter-home construction so new games and save migration use the same canonical object set.\n- Defined two shared starter hoodie options available to both Male and Female avatar bases, avoiding the previous wardrobe toggle that could equip an option unavailable to the selected base.\n- Expanded home tests for version-one migration, preservation of existing home data and wardrobe parity across both avatar bases.\n- Owner verified lint, typecheck, 29 tests and production build after pulling this increment.\n\n\n## 2026-12-10 — Owner verification\n- Owner pulled commit `6f0ffd6` on `feature/phase-2-core-engine`.\n- Verified ESLint, TypeScript typecheck, Vitest (5 files / 29 tests) and Next.js production build; all passed.\n- Confirmed static routes `/` and `/_not-found`; Firebase deployment remains unverified.\n
+## 2026-12-10 — Save migration and starter wardrobe hardening
+- Bumped the local save schema to version 2 and added an explicit version-one migration. Existing progression and home data are preserved; older saves without a home receive the canonical starter home.
+- Centralized starter-home construction so new games and save migration use the same canonical object set.
+- Defined two shared starter hoodie options available to both Male and Female avatar bases, avoiding the previous wardrobe toggle that could equip an option unavailable to the selected base.
+- Expanded home tests for version-one migration, preservation of existing home data and wardrobe parity across both avatar bases.
+- Owner verified lint, typecheck, 29 tests and production build after pulling this increment.
+
+
+## 2026-12-10 — Owner verification
+- Owner pulled commit `6f0ffd6` on `feature/phase-2-core-engine`.
+- Verified ESLint, TypeScript typecheck, Vitest (5 files / 29 tests) and Next.js production build; all passed.
+- Confirmed static routes `/` and `/_not-found`; Firebase deployment remains unverified.
+
 
 ## 2026-12-10 — First playable starter-room interface
 - Replaced the non-interactive development landing placeholder with the first playable starter-home experience: new-game character choice, a room view, a persistent avatar presentation and five selectable home objects.
