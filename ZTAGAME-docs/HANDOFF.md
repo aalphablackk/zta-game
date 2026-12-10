@@ -836,3 +836,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered all 21 stable IDs in the canonical asset manifest and created per-family manifests, contact sheets and QA documentation.
 - Structural verification: 77 PNG, 5 WebP, 311 SVG and 20 WAV files; 436 source-file references resolve with zero missing paths; 520 package files total. XML/image/WAV checks passed.
 - Still not final or runtime-integrated. Object footprints, rig/scale fit, scene composition, navigation/collision, responsive rendering, manual visual review and game-loader integration remain outstanding.
+
+
+## 54. Home living/dining/workstation prop batch — 2026-12-10
+
+- Added thirteen editable 512×512 SVG props: dining table/chair, bedside nightstand/lamp, ergonomic desk chair, laptop, desktop monitor, keyboard, mouse, bookshelf, coffee table, accent armchair and wall clock.
+- Added per-family manifest, contact sheet and QA report; registered all thirteen stable IDs in the canonical manifest.
+- XML parsing and preview rendering passed for all thirteen.
+- Object footprints, anchors, depth order, hit areas, collision/placement compatibility and reuse across housing tiers remain outstanding.
