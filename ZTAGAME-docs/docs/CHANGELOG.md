@@ -292,3 +292,8 @@
 - Added eight feedback/reward effect sprites and six 16:9 weather/lighting overlays as editable SVGs.
 - Registered stable IDs and metadata in the canonical manifest; added per-family manifests and QA report.
 - XML and preview checks passed. Runtime animation, compositing, layering and accessibility validation remain outstanding.
+
+
+## 2026-12-10 — Career scene prop starter pack
+- Added eleven editable SVG career scene props aligned to A1–A11, with canonical/per-family manifests and a contact sheet.
+- XML parsing and preview rendering passed. Complete career-specific kits and runtime interaction mapping remain outstanding.
