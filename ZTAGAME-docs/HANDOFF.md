@@ -488,3 +488,15 @@ PixiJS remains selected but not installed or integrated. The current art backgro
 Created the master asset catalogue at `ZTAGAME-docs/docs/ART_ASSET_CATALOG.md` and machine-readable planning manifest at `src/content/assets/manifest.json`. They cover player/NPC character layers and animations, wardrobe, furniture, housing, city/neighbourhood environments, 11 career/hustle archetypes, mini-game/event scene families, life-system visuals and shared UI. Stable IDs and reuse are mandatory.
 
 **Status:** catalogue and manifest are committed; whole-game binary artwork has not been generated. The existing starter-room background is the only separately prepared environment plate. Character and furniture artwork remain prototypes. PixiJS remains selected but not installed/integrated. Continue with a coherent foundation art pack and validate every file before marking it produced.
+
+
+## 19. Whole-game art catalogue established — 2026-12-10
+
+The owner requested the whole ZTA game asset library be created once and reused across the complete game. Created:
+- `ZTAGAME-docs/docs/ART_ASSET_CATALOG.md`: whole-game visual inventory covering character rigs/NPCs, wardrobe, housing/furniture, city/neighbourhoods, 11 career archetypes, scene/minigame visual families, life systems and shared UI.
+- `src/content/assets/manifest.json`: machine-readable planning manifest with asset groups, starter IDs, animation vocabulary, archetype IDs and metadata requirements.
+- D-050 in DECISIONS records the permanent shared-library/reuse rule.
+
+Generated two initial visual concept boards for art direction: a Male/Female paired character pose sheet and a whole-game visual inventory board. These are **concept references only**. They are not transparent, individually sliced, production-ready sprite assets; no runtime code references them. Their source/provenance must be retained if later included in the repository.
+
+**Current truth:** the whole-game catalogue is established, but the complete binary asset library has not been created. The foundation production pack still needs separately exported/cleaned character layers, matching animation atlases, wardrobe pieces, five independent furniture sprites, environment modules, metadata and renderer integration. Do not call the whole-game asset production complete. Keep all asset creation consistent with the canonical PDF and the catalogue.
