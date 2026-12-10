@@ -616,3 +616,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, location family, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all six in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all six scenes.
 - These are location backdrops only, not complete neighbourhood maps or furnished interiors. Signage, NPCs, vehicles, local props, weather/time variants, navigation points, responsive safe zones and runtime integration remain outstanding.
+
+
+## 32. VFX and weather overlay starter batch — 2026-12-10
+
+- Created fourteen editable SVG overlays: eight feedback/reward sprites (sparkle, coin burst, XP star, heart pulse, lightning, confetti, smoke and success ring) plus six 16:9 weather/lighting overlays (rain, snow, fog, sunbeams, night stars and cloud shadows).
+- Added per-family manifests and registered all fourteen IDs in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all fourteen SVGs; QA report included.
+- These are static art overlays only. Runtime timing/animation, blend modes, layer ordering, reduced-motion behavior and scene compositing remain outstanding.
