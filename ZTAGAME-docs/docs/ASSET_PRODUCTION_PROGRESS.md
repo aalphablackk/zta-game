@@ -165,3 +165,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, archetype mapping, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
 - Automated XML parsing and PNG preview rendering passed for all eleven.
 - Not complete: complete career-specific prop kits, scene layouts, variants, animations, interaction hit areas and engine mapping.
+
+
+### 2026-12-10 — character hair and expression layer starters
+- Created eight hair/headwear SVG layers and eight facial expression SVG overlays.
+- Added stable IDs, per-family manifests, contact sheets and QA report; registered all sixteen in the canonical manifest.
+- Automated XML parsing and preview rendering passed.
+- Not complete: face geometry/anchor calibration, occlusion, avatar parity, animation compatibility and in-game review.
