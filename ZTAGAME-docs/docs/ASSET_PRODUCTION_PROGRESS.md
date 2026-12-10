@@ -370,3 +370,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Current catalogue includes 13 home living props and 8 location interior plates; mini-game props cover MG-01–MG-26.
 - Latest validation: 82 PNG, 5 WebP, 345 SVG, 20 WAV; 446 sourceFile references resolve with zero missing paths; 564 package files.
 - Not complete: material tiling, room fit, collision/placement, animation, manual visual/audio review and runtime integration.
+
+
+### 2026-12-10 — wardrobe accessory expansion
+- Added twelve editable SVG accessory overlays with stable IDs and equipment slots.
+- Added per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: avatar fit, clipping, occlusion, body/hair compatibility, parity and animation behavior.
