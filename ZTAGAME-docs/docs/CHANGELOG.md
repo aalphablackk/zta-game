@@ -142,3 +142,11 @@
 - Added responsive room composition, keyboard-visible focus, touch-sized object controls and reduced-motion styling. Browser/device verification and automated UI coverage remain pending.
 - Added a safe end-of-day clock display (24:00) and a focused boundary test so a valid action that uses the final available minute does not crash the room HUD.
 - This is an implementation increment, not a completed Phase 2.5 acceptance. Owner-side lint, typecheck, tests, build and manual browser QA are required before it is accepted.
+
+
+## 2026-12-10 — Starter-room verification fixes
+- Owner pulled the first room interface and reported local validation failures. The simulation test file contained literal backslash-n text instead of actual line breaks; restored normal formatting without changing the intended test assertions.
+- Corrected the room-object class composition. The renderer had omitted each object's stable instance ID from its CSS classes, so all furniture missed its positioning selectors and piled up in the upper-left corner. Objects now receive both their stable instance ID and art class.
+- Deferred browser hydration and save-status state updates to microtasks to avoid synchronous state updates inside React effects; no lint suppression was added.
+- Added subtle room lighting/depth and clearer selected-object feedback while preserving keyboard focus visibility and reduced-motion support.
+- These fixes are committed but not yet owner-verified. Re-run lint, typecheck, tests and build, then inspect object placement at desktop and mobile widths. The cross-origin HMR warning only concerns accessing the dev server through the LAN IP; localhost remains the preferred local QA URL unless LAN testing is needed.
