@@ -327,3 +327,9 @@
 ## 2026-12-10 — UI frame starter batch
 - Added twelve editable SVG UI frame skins with stable IDs, canonical/per-family manifest entries, contact sheet and QA report.
 - XML parsing and preview rendering passed. Responsive scaling and interactive/accessibility states remain application-owned.
+
+
+## 2026-12-10 — NPC cast portrait expansion
+- Added twelve editable SVG NPC portrait illustrations for additional supporting roles and registered them in the canonical manifest.
+- Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
+- Combined portrait asset count is twenty, but this does not represent twenty complete NPC characters; identity data, full-body art and runtime integration remain outstanding.
