@@ -322,3 +322,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, family metadata, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - Automated XML parsing and preview rendering passed.
 - Not complete: modular props, NPCs, navigation/collision, lighting/time variants, responsive safe zones and runtime integration.
+
+
+### 2026-12-10 — home living furniture and location interiors
+- Added 13 home living furniture props and 8 reusable 16:9 location interior plates.
+- Added stable IDs, per-family manifests, contact sheets and QA documentation; registered all 21 assets in the canonical manifest.
+- Structural checks passed: 77 PNG, 5 WebP, 311 SVG, 20 WAV; 436 manifest source-file references with zero missing paths; 520 package files total.
+- Not complete: manual visual review, object footprints, scene composition, collision/navigation, responsive rendering and runtime integration.
