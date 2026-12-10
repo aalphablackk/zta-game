@@ -165,3 +165,8 @@ Twelve editable SVG career outfit overlays are prepared for business, lab, chef,
 ## Specialized home upgrade batch — 2026-12-10
 
 Twelve editable SVG sprites provide three visual tiers for music studio, creator equipment, fitness equipment and business premises. XML validation and preview rendering pass. Footprints, placement, installed-state mapping, engine-owned effects and runtime integration remain outstanding.
+
+
+## Consolidated validation — 2026-12-10
+
+The current working package contains 82 PNG, 5 WebP, 216 SVG and 16 WAV files. Automated checks pass; 313 manifest source-file references resolve with zero missing paths. This is not proof of visual quality or runtime integration. See `ASSET_LIBRARY_VALIDATION_REPORT.md` for outstanding animation, NPC, rig-fit, scene, UI, audio and renderer work.
