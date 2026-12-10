@@ -789,3 +789,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and preview rendering passed for all eight.
 - Scene state, dynamic text, accessible controls, responsive behavior, reduced motion and engine integration remain application-owned.
+
+
+## 51. Scene-flow UI and validation refresh — 2026-12-10
+
+- Added eight scene-flow SVG skins for intro, readiness, approach choices, safe option, mini-game HUD, outcome, lesson and aftermath.
+- Registered the batch in the canonical manifest and added per-family manifest, contact sheet and QA report.
+- Latest package validation: 82 PNG, 5 WebP, 272 SVG and 20 WAV; 373 manifest sourceFile references resolve with zero missing paths; 470 total package files.
+- Scene state, controls, accessibility and runtime integration remain application-owned.
