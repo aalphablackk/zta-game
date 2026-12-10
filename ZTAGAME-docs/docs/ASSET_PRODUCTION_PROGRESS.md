@@ -144,3 +144,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, duration/loop metadata, per-family manifest and QA report; registered audio assets in the canonical manifest.
 - Automated WAV header and sample-data checks passed for all 16 files.
 - Not complete: listening review, mix/loop quality, playback integration, device testing, mute/volume controls and accessibility.
+
+
+### 2026-12-10 — city location scene starter pack
+- Created six editable 1600×900 SVG location backdrops covering city center, university, market, nightlife, hospital and racing circuit.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered all six in the canonical manifest.
+- Automated XML validation and preview rendering passed for all six.
+- Not complete: full neighbourhood maps, building interiors, NPCs, vehicles, local props, weather/time variants, navigation and runtime integration.
