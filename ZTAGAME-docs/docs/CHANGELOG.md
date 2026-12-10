@@ -520,3 +520,9 @@
 - Added twelve life-system SVG indicators.
 - Registered stable IDs and metadata in the canonical manifest; added QA reports and previews.
 - Placement dimensions require in-game calibration; icon values/thresholds and state transitions remain engine/UI-owned.
+
+
+## 2026-12-10 — Home decor, placement catalogue and life-system icons
+- Added 12 home decor SVGs, a provisional 61-asset placement catalogue and 12 life-system SVG indicators.
+- Registered stable IDs and metadata in the canonical manifest; added QA reports and contact sheets.
+- Placement values require in-game calibration; life-system values and transitions remain engine/UI-owned.
