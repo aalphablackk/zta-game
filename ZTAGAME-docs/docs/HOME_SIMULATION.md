@@ -1,6 +1,6 @@
 # Home Simulation — First Playable Life Slice
 
-Status: owner-approved product direction; implementation not yet started.
+Status: owner-approved; starter-home engine foundation implemented on `feature/phase-2-core-engine`; visible room UI and local browser persistence remain outstanding.
 
 ## 1. Purpose
 
