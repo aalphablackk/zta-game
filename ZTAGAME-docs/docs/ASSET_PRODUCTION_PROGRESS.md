@@ -219,3 +219,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered the batch in the canonical manifest.
 - XML parsing and preview rendering passed for all twelve.
 - Not complete: avatar fit, body-preset parity, clipping, occlusion, animation compatibility and in-game review.
+
+
+### 2026-12-10 — specialized home upgrade sprites
+- Added twelve editable 512×512 SVG sprites with three visual tiers for music studio, creator equipment, fitness equipment and business premises.
+- Added stable IDs, family/tier metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: footprints, placement, depth order, installed-state mapping, engine effects and in-game validation.
