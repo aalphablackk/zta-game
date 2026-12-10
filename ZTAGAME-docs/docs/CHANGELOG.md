@@ -96,3 +96,9 @@
 - Lint identified a plain anchor for internal home navigation; replaced it with Next.js `Link`.
 - Renamed Vitest configuration to `.mts` to address the ESM config-loader warning. Confirmation rerun remains pending.
 - ESLint package deprecation warning was observed during installation and is recorded for dependency review.
+
+
+## 2026-12-10 — Landing page visual redesign
+- Replaced the generic text-and-card placeholder with a responsive, character-led introduction to the ZTA life-simulation experience.
+- Added an original inline illustrated city scene, life-direction storytelling, clear in-development status, responsive sections and differentiated teal/amber/violet accents.
+- Added reduced-motion support and keyboard-visible focus treatment. The scene is conceptual artwork, not a production game asset; gameplay remains unimplemented.
