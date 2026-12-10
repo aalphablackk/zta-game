@@ -1,6 +1,6 @@
 # ZTA Art Production & Rendering Pipeline
 
-Status: approved technical direction; first environment artwork prepared; PixiJS runtime integration and production character/furniture asset sets remain outstanding.
+Status: interior-first generated source batch prepared (16 furniture sprites + 20 home-object sprites + one starter-room environment plate); production review and runtime integration remain outstanding.
 
 ## 1. Purpose
 
@@ -115,6 +115,25 @@ A sprite atlas must include a machine-readable manifest with frame bounds, ancho
 - Keep semantic React controls available for every important scene action.
 - Ensure object selection is possible by keyboard and touch, not hover alone.
 - Do not let the Pixi scene create horizontal overflow or block mobile scrolling.
+
+## 8. Current asset status
+
+### 2026-12-10 interior-first batch
+- 16 independent transparent furniture sprites: four beds, four sofas, four desks/workstations and four wardrobes.
+- 20 independent transparent home-object sprites: kitchen appliances/cabinetry, bathroom fixtures, entertainment, bookcase/storage, floor lamp, potted plant, rug and curtains.
+- One 16:9 empty starter-room environment plate.
+- Delivery manifest records stable IDs, file paths, dimensions, alpha, anchors, provenance, reuse and `generated-unintegrated` status.
+- The supplied `ZTA-Game-Experience-Visual-Direction-Updated.pdf` is the visual reference for this batch; the life-hub composition and furnishing/upgrade board guide interior priorities.
+- This batch is not yet merged into the runtime `src/content/assets/manifest.json`, wired to engine object IDs, or reviewed in Pixi/React. The generated package's manifest is a delivery manifest and must be merged deliberately.
+- Character/NPC base art and rigging, outfit layers, character animation atlases, full world environments, minigame-specific frame atlases, production UI icons and effects remain outstanding.
+
+## 8A. Asset acceptance gates
+1. Inspect alpha edges, object perspective, scale and style consistency.
+2. Verify all paths and stable IDs against the canonical catalogue; no duplicate IDs.
+3. Define scene anchor, footprint, depth order, hit area and placement compatibility separately from transparent sprite bounds.
+4. Connect only to existing engine object/action IDs; visual assets must not invent simulation effects.
+5. Add texture-load fallback, keyboard/touch-equivalent selection, reduced-motion handling and responsive QA at 320, 390, 768, 1024 and 1440 CSS px.
+6. Run lint, typecheck, unit tests and production build after integration.
 
 ## 8. Current asset status
 
