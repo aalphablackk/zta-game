@@ -391,3 +391,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Registered MG-13–MG-26 backgrounds in the canonical manifest; all 26 mechanics now have a background and foreground prop visual.
 - Latest validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 sourceFile references resolve with zero missing paths; 626 package files.
 - Not complete: playable mechanic engines, controls, accessibility, scoring and runtime integration.
+
+
+### 2026-12-10 — audio technical QA
+- Checked all 20 WAV files for sample rate, channels, non-empty sample data and clipping; zero clipped samples.
+- Added per-file technical metrics to the working package and summary documentation.
+- Not complete: human listening, loop seams, mix balance, device playback, volume/mute and accessibility QA.
