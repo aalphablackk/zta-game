@@ -185,3 +185,8 @@ Twenty editable SVG modular props are prepared for streets, parks, transport, sc
 ## v4 structural reference audit
 
 All 26 package JSON files parse successfully. A total of 312 asset/document references were checked with zero missing paths after correcting the new player animation atlas references. This is structural validation only; visual quality, audio listening, animation continuity and runtime integration are not approved by this audit.
+
+
+## Modular building facade batch — 2026-12-10
+
+Twelve editable SVG building-front modules are prepared for residential, apartment, office, university, hospital, gym, music venue, cafe, market, bank, garage and community locations. XML validation and preview rendering pass. Interiors, modular architecture parts, collision geometry, signage, location IDs and runtime composition remain outstanding.
