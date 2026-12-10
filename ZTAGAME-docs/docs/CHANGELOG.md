@@ -250,3 +250,9 @@
 - Consolidated the current generated work into a 166-file checkpoint ZIP with README, source sheets, per-family manifests, QA reports and the visual-direction PDF.
 - Automated checks passed for ZIP integrity, 61 PNG files, 5 WebP environment files and 74 SVG files.
 - This is a working checkpoint, not the final library. Runtime integration, manual visual approval and multiple major asset families remain outstanding.
+
+
+## 2026-12-10 — Wardrobe starter sprite batch
+- Added 16 independent transparent wardrobe sprites across tops, outerwear, bottoms, footwear and accessories.
+- Registered stable IDs and slot metadata in the canonical asset manifest and added a per-family manifest, source sheet, contact sheet and QA report.
+- Automated PNG/alpha checks passed. Avatar fit, layering, compatibility, visual review and runtime integration remain outstanding.
