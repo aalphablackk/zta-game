@@ -576,3 +576,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added per-asset slot metadata, stable IDs, anchors, reuse guidance and provenance in `public/assets/characters/wardrobe/manifest.json`; registered all IDs in the canonical `src/content/assets/manifest.json`.
 - Added a contact sheet, retained source sheet and automated QA report. All 16 images decode as RGBA PNGs, have non-empty alpha bounds and fully transparent canvas corners.
 - This is a starter visual wardrobe library, not yet avatar-rig-fitted or accepted in-game. Fit/occlusion/slot compatibility, parity testing, manual edge review and runtime integration remain outstanding. Binary assets are in the working package, not committed to GitHub.
+
+
+## 27. Mini-game scene background starter pack — 2026-12-10
+
+- Created twelve editable 1600×900 SVG scene backgrounds aligned to MG-01 through MG-12: park, stage, arena, memory lab, cafe, city road, gym, kitchen, workshop, rooftop, market and crossroads.
+- Added stable IDs, mechanic-family mapping, provenance, reuse and fallback metadata in `public/assets/minigames/backgrounds/manifest.json`; registered all twelve in the canonical manifest.
+- XML parsing passed for all twelve SVGs, and all twelve rendered successfully to PNG previews. A contact sheet and QA report are included.
+- These are background plates only. Foreground actors, props, targets, HUD, result states, accessibility and animation remain separate. Mobile safe-zone/crop checks and in-game integration are outstanding. Binary vector assets remain in the working package, not committed to GitHub.
