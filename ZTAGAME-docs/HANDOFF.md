@@ -844,3 +844,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added per-family manifest, contact sheet and QA report; registered all thirteen stable IDs in the canonical manifest.
 - XML parsing and preview rendering passed for all thirteen.
 - Object footprints, anchors, depth order, hit areas, collision/placement compatibility and reuse across housing tiers remain outstanding.
+
+
+## 51. Expanded mini-game prop coverage — MG-13 to MG-26 — 2026-12-10
+
+- Used the canonical Section 14.1 list in MINIGAMES.md to create fourteen visual mechanic props: Read the Room, Quiz Sprint, Trade & Haggle, Budget Balancer, Steady Trace, Balance Stack, Route Planner, Mix Lab, Clue Board, Pace Meter, Aim & Shoot, Plate Spinner, Tune Dial and Calm Reset.
+- Added stable IDs, a per-family manifest, contact sheet and QA report; registered all fourteen in the canonical asset manifest.
+- XML parsing and preview rendering passed for all fourteen.
+- These are visual props only, not playable implementations. Seven shared family engines, accessible alternatives, deterministic scoring, scene data, outcome handling and runtime integration remain outstanding. MG-26 must remain non-failing per MINIGAMES.md.
