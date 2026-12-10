@@ -112,8 +112,8 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 
 **Current focus:** Phase 2.5 — first playable home and everyday-life slice. Phase 2 core-engine acceptance is complete on the feature branch.  
 **Phase 1:** scaffold/tooling implemented; owner verified lint, typecheck, 29 tests and production build on 2026-12-10. Firebase deployment remains unverified.  
-**Phase 2:** core engine implemented incrementally; owner verified lint, typecheck, all 29 tests and production build after the save-migration increment on 2026-12-10. Full phase acceptance remains open.  
-**Phase 2.5:** starter-home engine, initial room presentation, selectable objects, contextual action previews/confirmation and local browser save/load wiring are implemented on the feature branch. Owner-side lint, typecheck, test, build and browser verification are pending; the full first-slice acceptance gate remains open.  
+**Phase 2:** COMPLETE on `feature/phase-2-core-engine`; seeded 30-day acceptance and confidence-floor recovery pass; 45 tests pass; engine coverage is 97.27% statements, 96.59% branches, 100% functions and 96.82% lines; lint, typecheck and production build pass in CI.  
+**Phase 2.5:** starter-home engine, room presentation, selectable objects, contextual action previews/confirmation and local browser save/load are implemented. Functional browser QA, corrupted-save/reload checks, responsive breakpoints, keyboard/touch/reduced-motion checks, and production performance measurements remain open. See `docs/PERFORMANCE_BUDGET.md`.  
 **Cloud projects/resources:** none created.  
 **Deployment:** none.
 
@@ -157,7 +157,7 @@ The roadmap contains the detailed tasks and acceptance criteria. Phase 2 is comp
 - `docs/PERSISTENCE_SPEC.md` — local/cloud saves, RLS, sync, migrations and recovery.
 - `docs/TESTING_STRATEGY.md` — test layers, invariants and UX gates.
 - `docs/INFRASTRUCTURE.md`, `docs/DEPLOYMENT.md`, `docs/KEEP_ALIVE.md`, `docs/ENVIRONMENT_SETUP.md` — zero-cost operations and deployment.
-- `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/GLOSSARY.md`, `docs/CHANGELOG.md` — planning and history.
+- `docs/ROADMAP.md`, `docs/DECISIONS.md`, `docs/GLOSSARY.md`, `docs/CHANGELOG.md` — planning and history.\n- `docs/PERFORMANCE_BUDGET.md` — mobile-first runtime, asset-loading and Web Vitals acceptance budgets.
 
 ## 7. Next actions
 
