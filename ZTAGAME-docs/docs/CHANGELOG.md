@@ -350,3 +350,8 @@
 - Added twelve editable SVG sprites with three tiers for music studio, creator equipment, fitness equipment and business premises.
 - Registered IDs and tier order in canonical/per-family manifests; added contact sheet and QA report.
 - XML and preview checks passed. Engine mapping and placement/in-game validation remain outstanding.
+
+
+## 2026-12-10 — Whole-library validation report
+- Added a consolidated report documenting package counts and automated checks: 82 PNG, 5 WebP, 216 SVG, 16 WAV, and 313 manifest source references with zero missing paths.
+- Explicitly separated automated validation from manual art approval and runtime integration; outstanding work is enumerated.
