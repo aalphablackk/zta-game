@@ -76,3 +76,8 @@ At initial creation, present two clear avatar-base choices: **Male** and **Femal
 Keep optional pronouns and display name as separate editable fields; do not infer pronouns from the selected avatar base. Allow players to change hairstyle, clothing, accessories and other supported appearance details later. Any broader body/face customisation must remain compatible with the selected base and the available asset catalogue. Avoid stereotyping occupations, personality or relationship roles based on avatar selection.
 
 **Acceptance criteria:** both avatar bases can complete the same tutorial and career/event paths; both can equip the same compatible cosmetic catalogue wherever assets support it; saves preserve appearance IDs and gracefully fall back if an asset is unavailable.
+
+
+## 11. Starter wardrobe implementation note
+
+The initial home-engine wardrobe exposes two shared starter hoodie options: `streetwear-hoodie-charcoal-01` and `streetwear-hoodie-violet-01`. Male and Female avatar bases may equip either option; the selected base only determines the default starter look. This is a deliberately small parity-safe starter set, not the completed wardrobe system. Owned-item inventory, broader slot compatibility validation, saved outfit presets, purchase/unlock provenance and rendered garment assets remain outstanding.
