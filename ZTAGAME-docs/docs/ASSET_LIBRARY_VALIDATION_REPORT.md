@@ -50,3 +50,15 @@ The scene-flow UI batch adds eight SVG skins. Current validation: 82 PNG, 5 WebP
 - Added 14 SVG visual mechanic props for the exact documented supplemental types MG-13 through MG-26.
 - Latest package verification: 77 PNG, 5 WebP, 325 SVG and 20 WAV assets; 450 manifest source-file references resolve with zero missing paths; 538 package files total.
 - All SVG XML, PNG/WebP decode and WAV frame checks passed. Visual props do not constitute playable mechanic implementations.
+
+
+## Current validated working package — 2026-12-10
+
+- 82 PNG files decoded.
+- 5 WebP files decoded.
+- 325 SVG files parsed as XML.
+- 20 WAV files passed header/sample checks.
+- 426 manifest sourceFile references checked; zero missing.
+- 538 files total, including artwork, source sheets, previews, manifests and QA documentation.
+
+Latest additions include 13 home living/dining/workstation props, eight 16:9 location interior plates and 18 modular face feature layers. Automated validation does not replace manual art/audio review, rig calibration or runtime acceptance.
