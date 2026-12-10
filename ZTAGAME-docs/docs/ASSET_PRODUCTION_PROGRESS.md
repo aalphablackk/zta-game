@@ -179,3 +179,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable ID, per-family manifest and QA report; registered the asset in the canonical manifest.
 - XML validation passed.
 - Not complete: map district IDs, route connectivity, travel/navigation behavior, hit regions and runtime integration.
+
+
+### 2026-12-10 — career scene props and durable checkpoint v3
+- Added eleven SVG career scene props mapped to archetypes A1–A11; registered stable IDs and per-family manifest.
+- Added contact sheet and QA report.
+- Consolidated the current package into a durable checkpoint v3 stored in the ChatGPT Library, with updated README and checkpoint manifest.
+- Automated raster/vector/audio checks are recorded in the package manifest. This remains partial/generated-unintegrated; runtime integration and manual acceptance are outstanding.
