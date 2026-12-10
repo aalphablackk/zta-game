@@ -222,3 +222,6 @@
 - Added stable IDs, a character manifest, contact sheet and QA report to the working asset package.
 - Rejected the first background-removal pass and retained a refined foreground-segmentation pass after checking transparent corners and canvas dimensions.
 - These sprites are generated-unintegrated visual bases, not rigged characters or modular wardrobe assets. Manual edge review, broader customization, binary repository commit, renderer mapping and in-game acceptance remain outstanding.
+
+
+- Derived eight 256×256 transparent portrait crops from the player base sprites for selector/profile/social-list reuse; registered their stable IDs and `derivedFrom` links in the canonical manifest. They do not count as additional character identities.
