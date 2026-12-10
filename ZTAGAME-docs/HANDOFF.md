@@ -883,3 +883,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, anchors and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
 - XML parsing and preview rendering passed for all eight.
 - Room shell fit, scale, collision geometry, navigation, anchors, depth order and property-tier compatibility remain outstanding.
+
+
+## 58. Home materials/architecture and full package validation — 2026-12-10
+
+- Added twelve wall/floor surface tiles and eight interior architecture modules (doors, windows, stairs, room divider), each with stable IDs, per-family manifests, contact sheets and QA reports.
+- Confirmed eight location interior plates and thirteen home living/dining/workstation props are registered in the canonical manifest.
+- Mini-game prop visuals cover MG-01–MG-26 using the exact names in MINIGAMES.md Section 14.1.
+- Latest validation: 82 PNG, 5 WebP, 345 SVG and 20 WAV; 446 manifest sourceFile references resolve with zero missing paths; 564 total package files.
+- Structural checks pass. Material tiling, room fit, collision/placement, animation, visual/audio review and runtime acceptance remain outstanding.
