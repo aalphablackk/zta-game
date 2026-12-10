@@ -4436,5 +4436,304 @@
     "preview": "ui-frame-contact-sheet.jpg",
     "qaReport": "docs/UI_FRAME_QA.md",
     "notes": "Reusable UI visual skins; nine-slice scaling, responsive behavior and interaction states remain application-owned."
+  },
+  "npcCastPortraits": [
+    {
+      "id": "npc-employer-ade",
+      "role": "Employer / Business Owner",
+      "sourceFile": "public/assets/characters/npc-cast/npc-employer-ade.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-teacher-miriam",
+      "role": "Teacher / Academic Mentor",
+      "sourceFile": "public/assets/characters/npc-cast/npc-teacher-miriam.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-doctor-chidi",
+      "role": "Doctor / Health Professional",
+      "sourceFile": "public/assets/characters/npc-cast/npc-doctor-chidi.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-trainer-kola",
+      "role": "Fitness Trainer",
+      "sourceFile": "public/assets/characters/npc-cast/npc-trainer-kola.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-landlord-bayo",
+      "role": "Landlord / Property Manager",
+      "sourceFile": "public/assets/characters/npc-cast/npc-landlord-bayo.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-musician-zara",
+      "role": "Musician / Performer",
+      "sourceFile": "public/assets/characters/npc-cast/npc-musician-zara.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-shopkeeper-femi",
+      "role": "Market Shopkeeper",
+      "sourceFile": "public/assets/characters/npc-cast/npc-shopkeeper-femi.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-civil-servant-ngozi",
+      "role": "Public Service Officer",
+      "sourceFile": "public/assets/characters/npc-cast/npc-civil-servant-ngozi.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-student-tobi",
+      "role": "Student / Peer",
+      "sourceFile": "public/assets/characters/npc-cast/npc-student-tobi.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-journalist-amara",
+      "role": "Journalist / Creator",
+      "sourceFile": "public/assets/characters/npc-cast/npc-journalist-amara.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-mechanic-sola",
+      "role": "Mechanic / Technician",
+      "sourceFile": "public/assets/characters/npc-cast/npc-mechanic-sola.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    },
+    {
+      "id": "npc-rival-ife",
+      "role": "Career Rival / Founder",
+      "sourceFile": "public/assets/characters/npc-cast/npc-rival-ife.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "scaleClass": "npc-portrait-illustration",
+      "provenance": "Project-authored original SVG NPC portrait illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "dialogue",
+        "relationships",
+        "career-scenes",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-npc-portrait"
+    }
+  ],
+  "npcCastExpansionBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 12,
+    "manifest": "public/assets/characters/npc-cast/manifest.json",
+    "preview": "npc-cast-contact-sheet.jpg",
+    "qaReport": "docs/NPC_CAST_EXPANSION_QA.md",
+    "notes": "Twelve additional distinct supporting NPC portrait illustrations. This does not complete full-body character sprites, relationship data or the entire named cast."
   }
 }
