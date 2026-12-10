@@ -455,3 +455,9 @@
 - Added thirteen editable SVG home props and registered stable IDs in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
 - Placement, footprints, depth order and runtime mapping remain outstanding.
+
+
+## 2026-12-10 — Expanded mini-game visual prop coverage (MG-13–MG-26)
+- Added fourteen editable SVG mechanic props using the exact documented MG-13–MG-26 names.
+- Registered stable IDs in the canonical manifest; added expanded per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. The shared game-family engines and runtime implementations remain separate work.
