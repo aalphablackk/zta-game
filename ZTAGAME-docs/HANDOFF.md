@@ -710,3 +710,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Current package inventory: 82 PNG, 5 WebP, 216 SVG and 16 WAV files; 313 manifest source-file references checked with zero missing paths; 392 total package files including metadata, previews and QA notes.
 - Automated decode/XML/WAV checks pass. These do not constitute manual art approval or runtime acceptance.
 - Outstanding blockers are explicitly listed in `ASSET_LIBRARY_VALIDATION_REPORT.md`, including character animation atlases, full NPC profile/body data, rig fit, complete scene kits, runtime loading, accessibility and owner visual QA.
+
+
+## 34. Player male idle/walk animation starter — 2026-12-10
+
+- Recovered and inspected checkpoint v3 from the ChatGPT Library; archive integrity passed (390 ZIP entries, 330 package files before this batch).
+- Added eight transparent 512×512 frames for player-male-casual-01: four idle and four walk frames, plus 4×1 atlases for both actions.
+- Added stable frame IDs, anchors, loop/FPS metadata, source sheet, contact sheet and QA report.
+- Frames are generated static poses, not skeletal animation. Gait continuity, foot placement, alpha edges and scale require manual review; runtime playback remains unintegrated.
+- Refreshed the durable checkpoint as `ZTA_Asset_Library_Checkpoint_2026-12-10_v4.zip` in ChatGPT Library. The package now contains 344 entries including 10 new raster files (8 frames, 2 atlases) and 4 new support files.
