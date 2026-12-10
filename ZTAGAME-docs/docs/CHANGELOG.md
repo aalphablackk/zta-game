@@ -531,3 +531,9 @@
 ## 2026-12-10 — Character animation gap tracker
 - Added a 25-entry animation production tracker using the exact shared vocabulary.
 - Registered the tracker in the canonical manifest and documented that no production animation atlases/rigs are included yet.
+
+
+## 2026-12-10 — Male player pose atlas milestone
+- Added a 4×4 male pose atlas and 16 transparent frame PNGs with frame metadata for idle-front, side-walk, front-walk and interaction pose groups.
+- Registered the atlas in canonical and animation manifests; added QA documentation.
+- This is a partial pose set, not a complete animation system; female parity, remaining animations, manual loop QA and runtime integration remain outstanding.
