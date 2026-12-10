@@ -110,3 +110,8 @@ Sixteen original procedural WAV files are prepared: twelve UI/gameplay effects a
 ## City location scene batch — 2026-12-10
 
 Six editable SVG location backdrops are prepared for city center, university campus, market district, cafe/nightlife strip, hospital campus and racing circuit. XML validation and preview rendering pass. These are scene backdrops only; complete neighbourhood maps, NPCs, vehicles, local props, weather/time variants and runtime integration remain outstanding.
+
+
+## VFX and weather overlay batch — 2026-12-10
+
+Fourteen editable SVG overlays are prepared: eight feedback/reward effects and six weather/lighting layers. XML validation and preview rendering pass. These are static overlays; animation timing, blend modes, scene compositing, reduced-motion behavior and runtime integration remain outstanding.
