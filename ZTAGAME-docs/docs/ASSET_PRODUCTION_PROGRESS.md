@@ -277,3 +277,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Updated canonical/per-family manifests and QA documentation.
 - Refreshed validation: 82 PNG, 5 WebP, 256 SVG, 20 WAV; 357 manifest sourceFile references with zero missing paths; 448 package files.
 - Runtime integration, manual art/audio approval and accessibility remain outstanding.
+
+
+### 2026-12-10 — facial hair customization layers
+- Added eight editable 512×512 SVG facial-hair overlays with stable IDs.
+- Added per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: face geometry/anchor fit, skin-tone compatibility, parity, occlusion, animation compatibility and runtime integration.
