@@ -85,3 +85,8 @@ This remains a partial generated library. Binary files are not committed to the 
 ## Wardrobe starter batch — 2026-12-10
 
 Sixteen independent transparent 512×512 wardrobe sprites are prepared across tops, outerwear, bottoms, footwear and accessories. Stable IDs and slot assignments are registered in both the per-family and canonical manifests. Automated image/alpha checks pass. They remain generated-unintegrated and require avatar fit, occlusion/slot compatibility, manual edge review and in-game acceptance.
+
+
+## Mini-game scene background batch — 2026-12-10
+
+Twelve editable 1600×900 SVG background plates are prepared and registered for MG-01 through MG-12. They cover park, stage, arena, memory lab, cafe, city road, gym, kitchen, workshop, rooftop, market and crossroads scenes. XML validation and PNG preview rendering pass. These are background-only assets; characters, props, gameplay targets, HUD, result states, accessibility and animation remain outstanding.
