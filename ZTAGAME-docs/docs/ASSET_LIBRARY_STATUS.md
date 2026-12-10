@@ -268,3 +268,8 @@ The package now includes 26 visual mechanic props aligned to the exact named mec
 ## Home wall and floor materials — 2026-12-10
 
 Twelve editable SVG material tiles are prepared for six wall and six floor finishes. XML validation and preview rendering pass. Seamless repetition, lighting, perspective, multi-scale behavior and upgrade mapping remain outstanding.
+
+
+## Home interior architecture modules — 2026-12-10
+
+Eight editable SVG interior modules are prepared for doors, windows, stairs and room division. XML validation and preview rendering pass. Room shell fit, collision/navigation, anchors, depth order and housing-tier compatibility remain outstanding.
