@@ -53,6 +53,18 @@ All player-facing money is USD. Store amounts as integer cents. Prices belong to
 - Cross-checked HOME_SIMULATION, ART_PIPELINE, ART_ASSET_CATALOG, manifest and ECONOMY_SPEC.
 - No full production asset bundle is claimed complete; binary exports, integration and visual QA remain outstanding.
 
+
+
+## 2026-12-10 — generated home asset batch prepared
+
+- Prepared 16 independent transparent furniture sprites: four beds, four sofas, four desks/workstations and four wardrobes.
+- Prepared 20 independent transparent home-object sprites: kitchen appliances, kitchen counter/cabinetry, bathroom fixtures, washing machine, TV/media console, speaker system, bookcase, floor lamp, plant, rug and curtains.
+- Prepared one empty 16:9 starter-room environment plate and ten project-authored SVG UI icon starters.
+- A 57-file ZIP package is available as a conversation deliverable; it includes the assets, source sheets, supplied visual-direction PDF, manifests, contact sheet and install notes.
+- All generated images remain generated-unintegrated: they have not been committed as binary assets to the repository, connected to engine object IDs, rendered through the live scene or visually accepted in-game.
+- Character/NPC production sprites, outfit layers, animation atlases, remaining environments, minigame-specific atlases, production VFX and complete UI artwork remain outstanding.
+- Provisional furniture prices in the earlier package are examples only; do not treat them as approved balance.
+
 ## Session update template
 
 For every future session, record date, branch/commit, files changed, asset IDs/files created, integration state, exact test commands/results and remaining blockers. Mark an asset complete only when the file exists, is catalogued, loads in-game, is reused correctly and passes visual/functional checks.
