@@ -6616,5 +6616,192 @@
     "preview": "facial-hair-contact-sheet.jpg",
     "qaReport": "docs/FACIAL_HAIR_QA.md",
     "notes": "Eight facial-hair overlays; face geometry/anchor and skin-tone fit validation remain required."
+  },
+  "sceneUiComponents": [
+    {
+      "id": "ui-scene-intro-card",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-intro-card.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-readiness-panel",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-readiness-panel.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-approach-choice",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-approach-choice.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-safe-option",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-safe-option.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-minigame-hud",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-minigame-hud.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-result-tier",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-result-tier.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-lesson-card",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-lesson-card.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    },
+    {
+      "id": "ui-scene-aftermath-callback",
+      "sourceFile": "public/assets/ui/scenes/ui-scene-aftermath-callback.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "scaleClass": "scene-ui-component-skin",
+      "provenance": "Project-authored original SVG scene UI artwork",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "scene-flow",
+        "minigames",
+        "events"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "css-scene-ui-component"
+    }
+  ],
+  "sceneUiBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 8,
+    "manifest": "public/assets/ui/scenes/manifest.json",
+    "preview": "scene-ui-contact-sheet.jpg",
+    "qaReport": "docs/SCENE_UI_QA.md",
+    "notes": "Scene intro, readiness, choice, safe option, minigame HUD, outcome, lesson and aftermath visual skins. Engine state and accessible controls remain application-owned."
   }
 }
