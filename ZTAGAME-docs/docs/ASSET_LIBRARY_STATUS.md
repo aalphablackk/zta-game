@@ -90,3 +90,8 @@ Sixteen independent transparent 512×512 wardrobe sprites are prepared across to
 ## Mini-game scene background batch — 2026-12-10
 
 Twelve editable 1600×900 SVG background plates are prepared and registered for MG-01 through MG-12. They cover park, stage, arena, memory lab, cafe, city road, gym, kitchen, workshop, rooftop, market and crossroads scenes. XML validation and PNG preview rendering pass. These are background-only assets; characters, props, gameplay targets, HUD, result states, accessibility and animation remain outstanding.
+
+
+## Housing progression room shells — 2026-12-10
+
+Seven editable 1600×900 SVG room shells are prepared for couch/temporary, shared room, rented room, starter apartment, improved apartment, house and mansion. Furniture remains separate for reuse. XML validation and preview rendering pass. These are empty environment shells, not finished furnished scenes or functional upgrades; placement, responsive scene QA and runtime integration remain outstanding.
