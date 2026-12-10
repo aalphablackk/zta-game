@@ -363,3 +363,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: room shell fit, collision/navigation, anchors, depth order and housing-tier compatibility.
+
+
+### 2026-12-10 — home material, architecture and validation refresh
+- Added 12 wall/floor tiles and 8 interior architecture modules; registered stable IDs and per-family manifests.
+- Current catalogue includes 13 home living props and 8 location interior plates; mini-game props cover MG-01–MG-26.
+- Latest validation: 82 PNG, 5 WebP, 345 SVG, 20 WAV; 446 sourceFile references resolve with zero missing paths; 564 package files.
+- Not complete: material tiling, room fit, collision/placement, animation, manual visual/audio review and runtime integration.
