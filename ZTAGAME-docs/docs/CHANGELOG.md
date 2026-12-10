@@ -362,3 +362,9 @@
 - Added per-frame metadata, source sheet, preview and QA report.
 - Refreshed the durable Library checkpoint to v4. ZIP integrity and raster decoding passed.
 - Static generated poses still need motion continuity review and runtime integration.
+
+
+## 2026-12-10 — City environment prop starter batch
+- Added twenty editable SVG modular props for public spaces, transport, schools, hospitals, business and venues.
+- Registered stable IDs in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Scene placement and runtime interaction remain outstanding.
