@@ -264,3 +264,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added eight editable SVG state indicators and registered stable IDs in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML parsing and preview rendering passed.
 - Not complete: accessible contrast/semantics, non-color cues, focus behavior, reduced-motion loading and application integration.
+
+
+### 2026-12-10 — original BGM loop starter batch
+- Added four original 20-second stereo WAV background music loops; combined audio set now contains 20 files.
+- Added music submanifest and QA report; registered the four stable IDs in the canonical manifest.
+- Automated WAV header/sample checks passed. Human listening review, mix/loop QA, playback integration and accessibility remain outstanding.
