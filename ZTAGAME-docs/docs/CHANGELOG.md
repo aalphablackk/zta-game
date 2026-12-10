@@ -185,3 +185,10 @@
 - ESLint reported one `react/no-unescaped-entities` error in the life-hub introductory sentence. Corrected the apostrophe using the JSX entity `&rsquo;` in commit `f160c61`.
 - Owner's directory listing confirms the repository root contains `public`, `docs` and `ZTAGAME-docs`, but does not establish whether the two art-pack files were extracted to their exact target paths. Verify those paths before relying on the background image.
 - PixiJS is not installed or integrated yet. No claim of successful runtime art loading or visual acceptance is made.
+
+
+## 2026-12-10 — Whole-game asset catalogue
+- Added `ART_ASSET_CATALOG.md` as the complete planned visual inventory for the documented ZTA game universe.
+- Added `src/content/assets/manifest.json` as the machine-readable catalogue foundation with shared asset families, stable starter IDs, animation vocabulary, career archetypes and asset metadata requirements.
+- Recorded a mandatory once-created/reused rule for characters, clothing, furniture, props, environments, effects and UI.
+- Explicitly distinguished the planned catalogue from generated binary artwork. The full game asset library is not yet produced; future work must create coherent packs and validate provenance, metadata, renderer integration and visual consistency.
