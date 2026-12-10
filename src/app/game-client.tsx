@@ -185,7 +185,7 @@ export default function GameClient() {
     </section>
 
     <section className="world-intro">
-      <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>Make yourself at home.</h1><p>A new day, a familiar space, and a life that's yours to shape.</p></div>
+      <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>Make yourself at home.</h1><p>A new day, a familiar space, and a life that&rsquo;s yours to shape.</p></div>
       <div className="world-date-chip"><span className="date-spark">✦</span><span><strong>YOUR FIRST DAY</strong><small>{game.clock.remainingMinutes.toLocaleString()} minutes remaining</small></span></div>
     </section>
 
