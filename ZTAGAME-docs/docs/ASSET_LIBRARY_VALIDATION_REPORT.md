@@ -97,3 +97,8 @@ The expanded MG-13–MG-26 background manifest paths were corrected to resolve b
 - Audio technical scan reports zero full-scale clipped samples across all 20 WAVs (22.05 kHz, mono/stereo, 16-bit PCM).
 
 Human visual/audio approval, runtime integration, accessibility and owner sign-off remain outstanding.
+
+
+## Home decor, placement and life-system additions
+
+The canonical manifest now registers twelve interactive home decor objects, twelve life-system indicators and a provisional placement catalogue indexing 61 home assets. Placement footprints, anchors, rotation and collision hints are estimates only and require calibration in the final room grid. Life-system values, thresholds, effects, accessibility labels and state transitions remain engine/UI responsibilities.
