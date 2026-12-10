@@ -427,3 +427,26 @@ npm run build
 npm run dev
 ```
 Inspect the room and contextual panel at 320, 390, 768, 1024 and 1440 CSS px. Confirm object selection, action preview, engine-dispatched action, clock/needs changes and local save recovery. The navigation destinations other than Home must remain disabled until implemented.
+
+
+## 16. Visual QA findings and correction — 2026-12-10
+
+The owner supplied a browser screenshot after the illustrated life-hub redesign. The screenshot was reviewed directly against pages 2–4 of the canonical PDF.
+
+### Observed gaps
+- The current avatar still looked like a simple icon/vector placeholder rather than the expressive, proportionally detailed character illustration in the reference.
+- Room objects did not share a convincing floor plane: the sofa appeared to float, desk/computer alignment was unclear, and furniture scale/spacing weakened the scene.
+- The room used flat CSS geometric forms rather than the richer illustrated environment shown in the PDF.
+- HUD progress bars were not visibly spanning their tracks; labels and action text were too small at the supplied desktop viewport.
+- The overall layout remained more like a web dashboard placed around a room than a cohesive game life hub.
+
+### Corrections committed
+- Reworked the avatar SVG with additional face, hair, clothing, shading and footwear detail; Male afro and Female braid silhouettes are distinct.
+- Re-anchored all five room objects against a shared floor composition and increased the player character's visual prominence.
+- Corrected HUD meter display/width and increased key typography and touch target dimensions.
+- Added responsive corrections for phone layouts.
+
+### Status and next visual gate
+These corrections improve the current implementation but do not establish parity with the PDF. The avatar and furniture are still interim SVG/CSS artwork. The next work must focus on proper original illustrated assets (character base models and room/furniture art), consistent character proportions, clear object hit areas, and visual composition that is reviewed at the target desktop and phone widths. Do not move to additional gameplay systems until the owner accepts the visual direction.
+
+**Documentation policy:** update this handoff, docs/CHANGELOG.md, and the relevant design specification for each substantial visual implementation/review. Keep the current PDF as the only visual authority; do not silently substitute a new art direction.
