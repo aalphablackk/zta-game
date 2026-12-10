@@ -875,3 +875,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, category, anchors and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
 - XML parsing and preview rendering passed for all twelve.
 - Seamless repetition, multi-scale tiling, room lighting/shadows, perspective and material-to-upgrade mapping remain outstanding.
+
+
+## 57. Home interior architecture module batch — 2026-12-10
+
+- Added eight editable 512×512 SVG interior modules: wood door, modern door, glass sliding door, single/double/sliding windows, staircase and room divider.
+- Registered stable IDs, anchors and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
+- XML parsing and preview rendering passed for all eight.
+- Room shell fit, scale, collision geometry, navigation, anchors, depth order and property-tier compatibility remain outstanding.
