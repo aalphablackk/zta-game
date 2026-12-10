@@ -125,3 +125,8 @@ Eleven editable SVG scene props are prepared, one per documented career archetyp
 ## Character hair and expression batch — 2026-12-10
 
 Sixteen editable SVG character layers are prepared: eight hair/headwear silhouettes and eight facial expression overlays. XML validation and preview rendering pass. These are not fitted to the player/NPC rigs; face geometry, anchor/scale, occlusion, parity and in-game validation remain outstanding.
+
+
+## ZTA City world map base — 2026-12-10
+
+One editable 1600×1000 SVG overview map is prepared with six district zones, a river/coastline, road network, parks and landmark nodes. XML validation passes. This is a visual map base only; district IDs, route connectivity, travel rules, hit areas and navigation integration remain outstanding.
