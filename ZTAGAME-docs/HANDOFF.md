@@ -805,3 +805,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, anchors, reuse/provenance metadata in a per-family manifest and canonical asset manifest; added contact sheet and QA report.
 - XML parsing and PNG preview rendering passed for all thirteen.
 - These are modular object illustrations. Perspective consistency, footprints, scale/anchors, occlusion, hit areas, placement in all housing tiers and runtime review remain outstanding.
+
+
+## 52. Asset provenance and licensing register — 2026-12-10
+
+- Added `ASSET_PROVENANCE_AND_LICENSES.md` to record source types and distribution guardrails.
+- The package retains the supplied visual-direction PDF, source sheets, per-family manifests and generated-art provenance. Procedural WAVs use generated waveforms/noise without third-party recordings or existing compositions.
+- Commercial release still requires review of generated-art terms and platform conditions; no exclusive copyright or legal clearance is claimed.
