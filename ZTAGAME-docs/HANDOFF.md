@@ -686,3 +686,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added `public/assets/characters/npc-roster.json`, indexing twenty portrait assets against twenty provisional role slots.
 - Registered the roster pointer in the canonical manifest and added `NPC_ROSTER_STATUS.md`.
 - Explicitly tracked missing profile data, full-body sprites and expression/animation work per entry. This is not a claim of twenty completed NPCs: names, age bands, personality, goals, schedules, locations, skills, relationships, memories, availability and story flags remain to be authored as required by WORLD_SYSTEMS.md.
+
+
+## 40. Career wardrobe gear starter batch — 2026-12-10
+
+- Added twelve editable 512×512 SVG career outfit overlays: business blazer, lab coat, chef jacket, mechanic coverall, fitness jersey, stage jacket, service apron, public service uniform, graduation gown, creator hoodie, racing suit and healthcare scrubs.
+- Registered stable IDs, slot, anchor, provenance and reuse metadata in a per-family manifest and the canonical manifest; added contact sheet and QA report.
+- XML parsing and preview rendering passed for all twelve.
+- These are outfit concepts, not rig-fitted garments. Avatar sizing, body-preset parity, clipping, layer order, occlusion, animation compatibility and in-game review remain outstanding.
