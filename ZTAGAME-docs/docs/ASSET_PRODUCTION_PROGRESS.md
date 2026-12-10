@@ -102,3 +102,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Registered stable IDs and batch metadata in the canonical manifest; added a per-family manifest.
 - XML parsing succeeded for all 74 SVG assets in the working package; the new batch uses a 256×256 viewBox.
 - Not complete: UI integration, engine/content ID mapping, contrast/accessibility review, responsive use and in-game visual acceptance.
+
+
+### 2026-12-10 — durable checkpoint v2
+- Consolidated the current working package into a 166-file ZIP checkpoint, including source sheets, family manifests, QA notes and the visual-direction PDF.
+- Validation passed: ZIP integrity; 61 PNG files decoded; 5 WebP files decoded; 74 SVG files parsed as XML.
+- Inventory: 16 home furniture, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player bases, 8 derived portraits and 8 NPC portrait starters.
+- The package remains partial/generated-unintegrated. No runtime integration, manual visual acceptance or final library completion is claimed.
