@@ -355,3 +355,10 @@
 ## 2026-12-10 — Whole-library validation report
 - Added a consolidated report documenting package counts and automated checks: 82 PNG, 5 WebP, 216 SVG, 16 WAV, and 313 manifest source references with zero missing paths.
 - Explicitly separated automated validation from manual art approval and runtime integration; outstanding work is enumerated.
+
+
+## 2026-12-10 — Player male idle/walk animation starter
+- Added eight transparent 512×512 player-male frames (four idle, four walk) and two 4×1 atlases.
+- Added per-frame metadata, source sheet, preview and QA report.
+- Refreshed the durable Library checkpoint to v4. ZIP integrity and raster decoding passed.
+- Static generated poses still need motion continuity review and runtime integration.
