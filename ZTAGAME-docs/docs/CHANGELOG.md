@@ -546,3 +546,9 @@
 - Added a 4×4 male pose atlas and 16 transparent frame PNGs with frame metadata for idle-front, side-walk, front-walk and interaction pose groups.
 - Registered the atlas in canonical and animation manifests; added QA documentation.
 - This is a partial pose set, not a complete animation system; female parity, remaining animations, manual loop QA and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Phase 2.5 performance acceptance contract
+- Added `docs/PERFORMANCE_BUDGET.md` with mobile-first Web Vitals, initial transfer, route JavaScript/CSS, frame pacing, asset-loading, memory, reduced-motion and release budgets.
+- Updated the project handoff to distinguish completed Phase 2 engine acceptance from the still-open Phase 2.5 browser, responsive and performance gates.
+- Performance values are acceptance targets only; no production Lighthouse or field Web Vitals results are claimed yet.
