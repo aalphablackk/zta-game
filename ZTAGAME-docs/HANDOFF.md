@@ -550,3 +550,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered both batches in `src/content/assets/manifest.json`; detailed file lists and metadata are in the package manifests.
 - Automated image dimension/decode checks and SVG XML/viewBox checks passed.
 - All assets remain generated-unintegrated. Manual visual approval, runtime loading, scene/event mapping, fallbacks, accessibility and in-game QA remain outstanding. Binary files are in the working package, not yet committed to the repository.
+
+
+## 24. Career props, inventory and life-system icon batch — 2026-12-10
+
+- Added 33 project-authored 256×256 SVG icons: eleven career props, sixteen inventory items and six life-system symbols.
+- Career props align with the documented archetypes (music, performance, competition, enterprise, service, study, research, campaign, rank, market and audience).
+- Inventory icons cover food, drinks, health, books, devices, currency, tools, gifts, collectibles and everyday objects; life icons cover relationships, friendship, mood, fatigue, sleep and focus.
+- Registered the batches in the canonical manifest and added a per-family asset manifest. All 74 SVG assets currently in the working package passed XML parsing; the new 33 use a 256×256 viewBox.
+- These remain generated-unintegrated vector assets. UI mapping, engine/item ID links, accessibility contrast review and in-game QA remain outstanding; binaries are not yet committed to the repository.
