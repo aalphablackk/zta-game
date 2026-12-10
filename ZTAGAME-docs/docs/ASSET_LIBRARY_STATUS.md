@@ -215,3 +215,8 @@ Eight editable SVG facial-hair overlays are prepared. XML validation and preview
 ## Latest package validation — 2026-12-10
 
 The working package contains 82 PNG, 5 WebP, 264 SVG and 20 WAV files. All 365 manifest sourceFile references resolve; zero missing paths. Total package size is represented by 459 files including source sheets, previews, manifests and QA docs. Facial-hair overlays are included but require face/rig fit validation.
+
+
+## Scene flow UI component batch — 2026-12-10
+
+Eight editable SVG skins are prepared for scene intro, readiness, approach choice, safe option, mini-game HUD, outcome, lesson and aftermath. XML validation and preview rendering pass. Dynamic state, controls, accessibility, responsive behavior and runtime integration remain outstanding.
