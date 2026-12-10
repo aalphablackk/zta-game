@@ -284,3 +284,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
 - XML parsing and preview rendering passed.
 - Not complete: face geometry/anchor fit, skin-tone compatibility, parity, occlusion, animation compatibility and runtime integration.
+
+
+### 2026-12-10 — facial-hair layer and validation refresh
+- Added eight facial-hair overlays with stable IDs and per-family manifest.
+- Latest automated validation: 82 PNG, 5 WebP, 264 SVG, 20 WAV; 365 sourceFile references resolve with zero missing paths; 459 package files.
+- Face/rig fit, manual visual acceptance and runtime integration remain outstanding.
