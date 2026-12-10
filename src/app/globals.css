@@ -193,3 +193,38 @@ button { color: inherit; }
 .confirm-action:hover { filter: brightness(1.06); }
 .save-error { color: #ffb0a2; }
 .save-error i { background: #ff8f7d; box-shadow: 0 0 10px rgba(255,143,125,.45); }
+
+
+/* Room-scene clarity pass: atmosphere stays behind the interactive objects. */
+.room-stage::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 17% 24%, rgba(245, 218, 157, .13), transparent 29%),
+    linear-gradient(180deg, transparent 0 61%, rgba(20, 19, 18, .08) 62%, rgba(20, 19, 18, .18) 100%);
+}
+.room-furniture { z-index: 1; }
+.room-object { min-width: 64px; }
+.room-object.selected .object-art {
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, .24)) drop-shadow(0 0 8px rgba(215, 255, 117, .13));
+}
+.room-object:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 7px;
+  border-radius: 8px;
+}
+.room-object.selected .object-label {
+  background: rgba(10, 16, 20, .88);
+  box-shadow: 0 0 0 1px rgba(215, 255, 117, .26);
+}
+.avatar-placement { z-index: 3; }
+@media (max-width: 620px) {
+  .room-stage::after {
+    background:
+      radial-gradient(ellipse at 17% 24%, rgba(245, 218, 157, .1), transparent 29%),
+      linear-gradient(180deg, transparent 0 61%, rgba(20, 19, 18, .08) 62%, rgba(20, 19, 18, .18) 100%);
+  }
+}
