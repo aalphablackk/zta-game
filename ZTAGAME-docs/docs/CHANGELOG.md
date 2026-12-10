@@ -303,3 +303,9 @@
 - Added eight hair/headwear silhouettes and eight facial expression overlays as editable SVG layers.
 - Registered stable IDs in the canonical manifest; added per-family manifests, contact sheets and QA report.
 - XML and preview checks passed. Avatar face/rig calibration and in-game approval remain outstanding.
+
+
+## 2026-12-10 — ZTA City world map base
+- Added an editable 1600×1000 SVG city overview map with six district zones, roads, river, parks and landmark nodes.
+- Registered stable ID and reuse metadata in the canonical manifest; added per-family manifest and QA report.
+- XML validation passed. Route/navigation logic and selectable hit areas remain engine-owned.
