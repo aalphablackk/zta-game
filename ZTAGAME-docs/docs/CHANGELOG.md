@@ -461,3 +461,9 @@
 - Added fourteen editable SVG mechanic props using the exact documented MG-13–MG-26 names.
 - Registered stable IDs in the canonical manifest; added expanded per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. The shared game-family engines and runtime implementations remain separate work.
+
+
+## 2026-12-10 — Mini-game prop catalogue reconciled to MG-26
+- Confirmed all 26 documented mechanics have registered visual prop assets using the exact names in MINIGAMES.md.
+- Current validation: 82 PNG, 5 WebP, 325 SVG, 20 WAV; 426 source-file references resolve with zero missing paths; 538 package files.
+- Playable mechanic implementations and shared family engines remain separate work.
