@@ -130,3 +130,8 @@ Sixteen editable SVG character layers are prepared: eight hair/headwear silhouet
 ## ZTA City world map base — 2026-12-10
 
 One editable 1600×1000 SVG overview map is prepared with six district zones, a river/coastline, road network, parks and landmark nodes. XML validation passes. This is a visual map base only; district IDs, route connectivity, travel rules, hit areas and navigation integration remain outstanding.
+
+
+## Career scene props and checkpoint v3 — 2026-12-10
+
+Eleven editable SVG scene props are prepared for career archetypes A1–A11 and registered in the canonical manifest. The working package is preserved as checkpoint v3 in the ChatGPT Library. It includes source sheets, per-family manifests and QA notes. The package remains partial and generated-unintegrated; runtime loading, engine mapping, manual visual approval and multiple major asset families remain outstanding.
