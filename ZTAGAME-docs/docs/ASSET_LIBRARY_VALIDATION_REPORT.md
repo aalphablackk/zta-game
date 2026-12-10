@@ -31,10 +31,16 @@ Canonical stable IDs and planned catalogue remain in `src/content/assets/manifes
 
 
 ## Latest additions
-The current package also includes 20 city environment props, 12 modular building facades, 8 UI state indicators and 4 original background-music loops. The full validation now reports 82 PNG, 5 WebP, 272 SVG and 20 WAV files; 357 manifest source-file references resolve with zero missing paths; 470 total package files.
+The current package also includes 20 city environment props, 12 modular building facades, 8 UI state indicators and 4 original background-music loops. The full validation now reports 82 PNG, 5 WebP, 272 SVG and 20 WAV files; 436 manifest source-file references resolve with zero missing paths; 470 total package files.
 
 
 Latest refresh also includes eight facial-hair customization overlays; current validated totals are 82 PNG, 5 WebP, 272 SVG and 20 WAV, with 365 manifest sourceFile references resolving and zero missing files across 459 package files.
 
 
 The scene-flow UI batch adds eight SVG skins. Current validation: 82 PNG, 5 WebP, 272 SVG, 20 WAV; 373 manifest sourceFile references resolve with zero missing paths across 470 package files.
+
+
+## 2026-12-10 — home and location interior expansion
+- Added 13 home living furniture props and 8 reusable 16:9 location interior plates.
+- Latest package verification: 77 PNG, 5 WebP, 311 SVG and 20 WAV assets; 436 manifest source-file references resolve with zero missing paths; 520 package files total.
+- All SVG XML, PNG/WebP decode and WAV frame checks passed. These are structural checks only; no manual art or runtime acceptance is claimed.
