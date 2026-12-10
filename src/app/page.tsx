@@ -28,7 +28,7 @@ export default function HomePage() {
       <section className="opening" aria-labelledby="opening-title">
         <div className="opening-meta"><span>AN OPEN-ENDED LIFE SIMULATION</span><span>EST. 2026&nbsp; / &nbsp;BUILD 001</span></div>
         <div className="opening-title-wrap">
-          <p className="overline">THERE'S MORE THAN ONE WAY TO LIVE IT.</p>
+          <p className="overline">THERE&apos;S MORE THAN ONE WAY TO LIVE IT.</p>
           <h1 id="opening-title">ZERO<br /><span>TO</span> ALPHA<span className="period">.</span></h1>
         </div>
         <div className="opening-bottom">
@@ -42,7 +42,7 @@ export default function HomePage() {
       <section className="world-section" id="world">
         <div className="section-topline"><span>01 — THE WORLD</span><span>EVERY DAY OPENS A NEW DOOR</span></div>
         <div className="world-intro">
-          <h2>Life doesn't<br /><i>follow a script.</i></h2>
+          <h2>Life doesn&apos;t<br /><i>follow a script.</i></h2>
           <p>Some days are about getting somewhere. Others are about who you meet along the way. In ZTA, the small moments matter as much as the big ones.</p>
         </div>
         <div className="dayline" aria-label="Examples of moments in a day">
@@ -56,7 +56,7 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-        <p className="section-footnote">A DAY ISN'T A CHECKLIST. IT'S A SERIES OF CHOICES.</p>
+        <p className="section-footnote">A DAY ISN&apos;T A CHECKLIST. IT'S A SERIES OF CHOICES.</p>
       </section>
 
       <section className="life-section" id="your-life">
@@ -79,7 +79,7 @@ export default function HomePage() {
         <div className="manifesto-copy">
           <p className="overline">03 — WHAT WE BELIEVE</p>
           <h2>There is no<br />perfect run.<br /><i>Just your life.</i></h2>
-          <p>Progress isn't always a promotion or a bigger number. Sometimes it's showing up. Sometimes it's knowing when to stop. ZTA is being built around the freedom to find your own measure of a life well lived.</p>
+          <p>Progress isn&apos;t always a promotion or a bigger number. Sometimes it&apos;s showing up. Sometimes it&apos;s knowing when to stop. ZTA is being built around the freedom to find your own measure of a life well lived.</p>
         </div>
       </section>
 
