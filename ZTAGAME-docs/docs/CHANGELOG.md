@@ -397,3 +397,9 @@
 - Added 20 city props, 12 building facades, 8 UI state indicators and 4 original BGM loops.
 - Updated canonical/per-family manifests and QA reports.
 - Validation refreshed: 82 PNG, 5 WebP, 256 SVG, 20 WAV; 357 source-file references resolve with no missing paths; 448 package files.
+
+
+## 2026-12-10 — Facial hair customization layers
+- Added eight editable SVG facial-hair overlays and registered stable IDs in the canonical manifest.
+- Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
+- Face fit, parity, occlusion and runtime validation remain outstanding.
