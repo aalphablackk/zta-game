@@ -2,7 +2,7 @@
 
 Last verified: 2026-12-10  
 Active branch: `feature/phase-2-visual-asset-integration`  
-Verified starting HEAD: `612e8e5b87cd16cb5391e5394bf8001498db0a09`
+Verified starting HEAD: `b1429e72d85a66d5180b5531b75b0f064aea8fd4`
 
 This tracker separates asset delivery from runtime integration and acceptance. A checkbox is complete only when evidence exists in the repository or a recorded QA run.
 
@@ -16,17 +16,17 @@ This tracker separates asset delivery from runtime integration and acceptance. A
 
 ## B. PixiJS scene runtime
 
-- [ ] Install PixiJS 8.23.x using npm in a real Node 22.13+ checkout.
-- [ ] Commit the npm-generated `package-lock.json`; never hand-author lockfile entries.
-- [ ] Add a client-only reusable Pixi scene component with lifecycle-safe init/destroy and resize handling.
-- [ ] Load the room plate and registered sprite assets through one shared asset-loading path.
-- [ ] Implement scene coordinate scaling, stable depth ordering, anchors and independent hit regions.
-- [ ] Cap renderer resolution/device pixel ratio for mobile performance.
+- [x] Install PixiJS 8.23.0 using npm in GitHub Actions on Node 22.13+.
+- [x] Commit the npm-generated `package-lock.json`; never hand-author lockfile entries.
+- [x] Add a client-only Pixi scene component with init/destroy lifecycle and ResizeObserver sizing.
+- [x] Load the room plate, furniture sprites and avatar bases through Pixi Assets.
+- [x] Implement responsive logical-coordinate scaling, depth ordering, sprite anchors and independent rectangular hit regions (initial calibration).
+- [x] Cap renderer resolution/device pixel ratio at 2.
 - [ ] Provide a graceful fallback when WebGL/WebGPU or texture loading fails.
 
 ## C. Gameplay and state boundary
 
-- [ ] Emit typed presentation intents from scene hit targets (for example, select a stable home-object instance ID).
+- [x] Emit stable home-object instance IDs from Pixi hit targets; React handles selection.
 - [ ] Route intents through existing React handlers and the existing engine APIs.
 - [ ] Preserve `zta.local-save.v2`, `loadGame`, `serializeGame`, game state schema and current action IDs.
 - [ ] Keep all simulation, clock, money, needs and progression changes in the pure TypeScript engine.
@@ -52,4 +52,4 @@ This tracker separates asset delivery from runtime integration and acceptance. A
 
 ## Current gate
 
-The current scene is still DOM/React-based. PixiJS is absent from both `package.json` and `package-lock.json`. The next code gate is a real npm installation and generated lockfile in a connected Node environment. The latest recorded CI success belongs to the starting HEAD above and must not be represented as verification of later commits.
+PixiJS 8.23.0 is installed and the first client-side renderer is implemented. The existing DOM scene remains behind the canvas as fallback. The dependency commit passed lint, typecheck, tests, coverage and production build. Renderer CI and browser QA are pending; do not mark Phase 2.5 complete yet.

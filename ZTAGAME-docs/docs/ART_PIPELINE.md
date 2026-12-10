@@ -1,6 +1,6 @@
 # ZTA Art Production & Rendering Pipeline
 
-Status: interior-first generated source batch prepared (16 furniture sprites + 20 home-object sprites + one starter-room environment plate); production review and runtime integration remain outstanding.
+Status: PixiJS 8.23.0 is installed and a first client-side PixiJS starter-room renderer is committed. Renderer CI and browser acceptance are pending.
 
 ## 1. Purpose
 
@@ -155,6 +155,14 @@ The manifest is a planning catalogue. It deliberately does not pretend that unge
 
 The current feature branch has the starter-room background, four furniture sprite paths, and male/female base sprite paths registered in `src/content/assets.ts`; the React scene renders these through DOM `img` elements and CSS positioning in `src/app/game-client.tsx`. This is a useful first visual slice, but it is not the A3 PixiJS scene milestone.
 
-The repository's current `package.json` and `package-lock.json` do not contain PixiJS. The next implementation gate is to install the selected PixiJS 8.23.x release with npm in a real Node 22.13+ checkout and commit the actual generated lockfile. Never fabricate lockfile metadata. After installation, implement the renderer behind the documented React/engine boundary, add tests and a non-WebGL fallback, then run CI and browser acceptance.
+The repository pins `pixi.js` at `8.23.0` in `package.json` and the npm-generated lockfile. `src/components/scene/pixi-home-scene.tsx` creates the client-side PixiJS canvas, loads the room plate and registered object/avatar textures, applies responsive scene scaling and independent rectangular hit regions, and emits object-selection intents to React. The existing DOM scene remains underneath as a fallback. React still owns actions, engine state and persistence. Renderer CI and browser acceptance remain outstanding.
 
 The full public asset library is present in the repository, but generated/unreviewed assets must remain labelled as such until their visual quality, metadata, anchors, hit areas and gameplay wiring are accepted. Refer to `PHASE_TRACKER.md` and `VISUAL_QA_REPORT.md` for the evidence-based status.
+
+## 11. First PixiJS runtime slice
+
+- PixiJS 8.23.0 initializes client-side only, preserving the Next.js static-export boundary.
+- Scene uses a 1600×900 logical coordinate space, container-fit scaling, device-pixel-ratio cap of 2, local texture loading, depth ordering and independent rectangular pointer hit areas.
+- Pixi emits stable home-object IDs only. React remains responsible for selection state; the pure engine remains authoritative for simulation and actions.
+- Existing DOM room remains behind the Pixi canvas as fallback if initialization or texture loading fails.
+- This is an initial placement pass. Furniture anchors/footprints, mobile crop, WebGL-unavailable behavior and browser screenshots still require QA.

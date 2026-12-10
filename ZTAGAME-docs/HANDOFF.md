@@ -1021,3 +1021,14 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Expanded the asset registry test to verify that every referenced room, furniture and player-base asset resolves to a committed file under `public/`, not merely a plausible URL string.
 - Clarified D-049/D-051 through D-052: PixiJS remains the accepted renderer target; the first DOM integration is transitional and does not reverse that decision.
 - GitHub Actions is the authoritative automated verification for this remote commit. Browser visual QA and owner acceptance remain outstanding; do not mark Phase 2.5 complete.
+
+
+## 2026-12-10 — PixiJS runtime integration checkpoint
+
+- Branch: `feature/phase-2-visual-asset-integration`.
+- PixiJS 8.23.0 is pinned in package.json and package-lock.json; the temporary installer workflow was removed.
+- Dependency commit `3186faadea3f48d85f5c3df1f5c6a95ae10781b1` passed lint, typecheck, tests, coverage and production build.
+- Renderer implementation is in `src/components/scene/pixi-home-scene.tsx`; it loads the room plate, furniture sprites and male/female avatar bases, and routes pointer selection to React using stable home-object IDs.
+- Existing DOM scene remains underneath the canvas as fallback. Simulation, actions and save behavior remain engine/React-owned.
+- Pending: renderer CI, placement calibration, keyboard/touch and reduced-motion QA, WebGL fallback verification, responsive browser screenshots at 320/390/768/1024/1440, console/overflow and save/reload regression.
+- Do not merge PR #1 or touch main/master without explicit approval.
