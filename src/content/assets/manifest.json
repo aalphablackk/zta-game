@@ -5053,5 +5053,334 @@
     "preview": "career-wardrobe-contact-sheet.jpg",
     "qaReport": "docs/CAREER_WARDROBE_GEAR_QA.md",
     "notes": "Career-specific clothing starter set; avatar fit and layer composition require validation."
+  },
+  "specializedUpgradeSprites": [
+    {
+      "id": "upgrade-music-studio-entry",
+      "family": "music-studio",
+      "label": "Entry Music Gear",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/specialized/music-studio-entry.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-music-studio-home-recording",
+      "family": "music-studio",
+      "label": "Home Recording Setup",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/specialized/music-studio-home-recording.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-music-studio-treated",
+      "family": "music-studio",
+      "label": "Treated Recording Studio",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/specialized/music-studio-treated.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-creator-phone-kit",
+      "family": "creator-equipment",
+      "label": "Phone Creator Kit",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/specialized/creator-phone-kit.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-creator-kit",
+      "family": "creator-equipment",
+      "label": "Creator Kit",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/specialized/creator-kit.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-creator-studio-kit",
+      "family": "creator-equipment",
+      "label": "Creator Studio Kit",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/specialized/creator-studio-kit.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-fitness-basic-set",
+      "family": "fitness-equipment",
+      "label": "Basic Fitness Set",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/specialized/fitness-basic-set.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-fitness-home-gym",
+      "family": "fitness-equipment",
+      "label": "Home Gym Set",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/specialized/fitness-home-gym.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-fitness-specialist",
+      "family": "fitness-equipment",
+      "label": "Specialist Training Equipment",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/specialized/fitness-specialist.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-business-stall",
+      "family": "business-premises",
+      "label": "Market Stall",
+      "tierOrder": 1,
+      "sourceFile": "public/assets/home/upgrades/specialized/business-stall.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-business-shop",
+      "family": "business-premises",
+      "label": "Retail Shop",
+      "tierOrder": 2,
+      "sourceFile": "public/assets/home/upgrades/specialized/business-shop.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    },
+    {
+      "id": "upgrade-business-multi-site",
+      "family": "business-premises",
+      "label": "Multi-site Business",
+      "tierOrder": 3,
+      "sourceFile": "public/assets/home/upgrades/specialized/business-multi-site.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.92
+      },
+      "scaleClass": "home-upgrade-object",
+      "provenance": "Project-authored original SVG upgrade sprite",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "upgrade-shop",
+        "property-preview",
+        "career-scenes"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-upgrade"
+    }
+  ],
+  "specializedUpgradeBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 12,
+    "manifest": "public/assets/home/upgrades/specialized/manifest.json",
+    "preview": "specialized-upgrade-contact-sheet.jpg",
+    "qaReport": "docs/SPECIALIZED_UPGRADE_QA.md",
+    "families": [
+      "music-studio",
+      "creator-equipment",
+      "fitness-equipment",
+      "business-premises"
+    ],
+    "notes": "Three visual tiers for each specialized upgrade family; purchase/effect logic remains engine-owned."
   }
 }
