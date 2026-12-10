@@ -403,3 +403,8 @@
 - Added eight editable SVG facial-hair overlays and registered stable IDs in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
 - Face fit, parity, occlusion and runtime validation remain outstanding.
+
+
+## 2026-12-10 — Facial-hair layer and validation refresh
+- Added eight facial-hair overlays.
+- Refreshed package validation: 82 PNG, 5 WebP, 264 SVG, 20 WAV; 365 manifest sourceFile references with zero missing paths; 459 package files.
