@@ -719,3 +719,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable frame IDs, anchors, loop/FPS metadata, source sheet, contact sheet and QA report.
 - Frames are generated static poses, not skeletal animation. Gait continuity, foot placement, alpha edges and scale require manual review; runtime playback remains unintegrated.
 - Refreshed the durable checkpoint as `ZTA_Asset_Library_Checkpoint_2026-12-10_v4.zip` in ChatGPT Library. The package now contains 344 entries including 10 new raster files (8 frames, 2 atlases) and 4 new support files.
+
+
+## 43. City environment prop starter batch — 2026-12-10
+
+- Added twenty editable 512×512 SVG modular props for streets, parks, transport, schools, hospitals, business and venues.
+- Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report in the working package; registered all twenty in the canonical manifest.
+- XML parsing and preview rendering passed for all twenty.
+- Scene scale, anchors, occlusion, local location IDs, interaction hit areas and in-game placement remain outstanding. These are props, not complete location scenes or functional services.
