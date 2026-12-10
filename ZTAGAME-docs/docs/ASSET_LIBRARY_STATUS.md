@@ -200,3 +200,8 @@ Eight editable SVG indicators are prepared for owned, equipped, locked, disabled
 ## Original BGM starter batch — 2026-12-10
 
 Four original 20-second stereo BGM loops are prepared for home, city, career and mini-game contexts. Combined audio catalogue contains 20 WAV assets including SFX and ambience. Format checks pass; listening review, loop/mix QA, playback integration and accessibility remain outstanding.
+
+
+## Latest validated package — 2026-12-10
+
+The working package contains 82 PNG, 5 WebP, 256 SVG and 20 WAV files. Automated checks pass; 357 manifest source-file references resolve with zero missing paths; package total is 448 files. Added city props, building facades, UI state indicators and original BGM loops. Assets remain generated-unintegrated pending manual art/audio review and runtime acceptance.
