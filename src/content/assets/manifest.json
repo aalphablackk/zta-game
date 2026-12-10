@@ -1110,5 +1110,31 @@
     "preview": "public/assets/characters/previews/npc-portrait-contact-sheet.jpg",
     "qaReport": "docs/NPC_PORTRAIT_QA.md",
     "notes": "Eight supporting NPC portrait starters, not the full named 20–30 NPC cast. Binary files prepared in working package, not committed to repository."
+  },
+  "environmentSceneBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 4,
+    "manifest": "public/assets/environments/manifest.json",
+    "sourceSheet": "source-environment-scenes-sheet.png",
+    "assets": [
+      "environment-residential-street",
+      "environment-music-studio",
+      "environment-public-library",
+      "environment-modern-gym"
+    ],
+    "notes": "16:9 scene background plates. Binary files remain in working package; no runtime loader or in-game acceptance yet."
+  },
+  "gameplayIconBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 31,
+    "manifest": "public/assets/ui/gameplay-icons/manifest.json",
+    "groups": {
+      "minigameMechanics": 12,
+      "careerArchetypes": 11,
+      "vfxFeedback": 8
+    },
+    "notes": "Project-authored 256x256 SVG icon assets aligned to documented MG-01..MG-12 and A1..A11 catalogues. Binary files remain in working package."
   }
 }
