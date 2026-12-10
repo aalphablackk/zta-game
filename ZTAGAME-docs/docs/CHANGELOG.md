@@ -244,3 +244,9 @@
 - Added 33 project-authored SVG icons: 11 career props, 16 inventory objects and 6 life-system UI symbols.
 - Registered stable IDs and batch metadata in the canonical manifest and created a per-family manifest.
 - All 74 SVG files in the working package passed XML parsing; the new icon family uses a 256×256 viewBox. Runtime integration and visual/accessibility approval remain outstanding.
+
+
+## 2026-12-10 — Durable asset checkpoint v2
+- Consolidated the current generated work into a 166-file checkpoint ZIP with README, source sheets, per-family manifests, QA reports and the visual-direction PDF.
+- Automated checks passed for ZIP integrity, 61 PNG files, 5 WebP environment files and 74 SVG files.
+- This is a working checkpoint, not the final library. Runtime integration, manual visual approval and multiple major asset families remain outstanding.
