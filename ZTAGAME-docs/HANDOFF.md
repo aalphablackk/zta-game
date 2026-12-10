@@ -892,3 +892,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Mini-game prop visuals cover MG-01–MG-26 using the exact names in MINIGAMES.md Section 14.1.
 - Latest validation: 82 PNG, 5 WebP, 345 SVG and 20 WAV; 446 manifest sourceFile references resolve with zero missing paths; 564 total package files.
 - Structural checks pass. Material tiling, room fit, collision/placement, animation, visual/audio review and runtime acceptance remain outstanding.
+
+
+## 59. Wardrobe accessory expansion — 2026-12-10
+
+- Added twelve editable 512×512 SVG accessories: earrings, necklace, wristwatch, crossbody bag, backpack, headphones, sunglasses, scarf, hairband, wristband and tote bag.
+- Registered stable IDs, equipment slots, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report in the canonical manifest/package.
+- XML parsing and preview rendering passed for all twelve.
+- Fit, anchor, occlusion, body/hair compatibility, clipping, parity and animation behavior remain outstanding.
