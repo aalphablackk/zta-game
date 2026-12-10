@@ -1,3 +1,12 @@
+## 2026-12-10 — Phase 2 core-engine acceptance completed
+- Strengthened the seeded 30-day simulation bot to exercise daily work, learning, skill growth, integer-cent income, setbacks, periodic wins, sleep recovery and bounded-state invariants.
+- Added engine boundary tests for identity/appearance validation, scene selection/outcomes, RNG ranges, day transitions, sleep, offline catch-up, save validation and career archetype lifecycles.
+- Fixed a real appearance validation defect caused by plural catalogue keys being used to index singular appearance fields.
+- Added a Vitest V8 coverage configuration and CI gate enforcing at least 80% statements, branches, functions and lines for the pure TypeScript engine.
+- Verified coverage: 97.27% statements, 96.59% branches, 100% functions and 96.82% lines.
+- Latest CI on `feature/phase-2-core-engine` passed lint, typecheck, all tests, coverage and production build. Phase 2 acceptance is complete; Phase 2.5 remains the active product focus.
+- No changes to `main` or `master`; no deployment or cloud resources created.
+
 # Changelog
 
 ## 2026-12-10 — Interior-first asset library batch prepared
