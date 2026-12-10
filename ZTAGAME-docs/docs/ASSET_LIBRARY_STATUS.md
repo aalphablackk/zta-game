@@ -293,3 +293,8 @@ The package now includes 26 background plates and 26 foreground prop visuals for
 ## Latest validated mini-game asset coverage
 
 All 26 documented mini-game mechanics now have a background plate and foreground prop visual. Expanded manifest paths resolve correctly. The working package validation is 82 PNG, 5 WebP, 395 SVG and 20 WAV; 557 manifest sourceFile references resolve with zero missing paths; 626 package files. Playable mechanics and runtime behavior remain separate outstanding work.
+
+
+## Audio technical checks
+
+All 20 WAV files passed automated format/sample checks with zero full-scale clipped samples and a maximum normalized peak of 0.65. This does not replace human listening, loop seam, mix, device playback or accessibility review.
