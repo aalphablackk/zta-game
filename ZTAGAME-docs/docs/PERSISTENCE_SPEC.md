@@ -1,6 +1,6 @@
 # Persistence & Cloud Save Specification
 
-**Status:** Approved design baseline; implementation not started.  
+**Status:** Approved design baseline; local engine serialization/validation is implemented incrementally. Browser storage integration and cloud persistence remain unimplemented.  
 **Local-first:** mandatory. **Cloud provider:** Supabase Free, when Phase 10 is reached.
 
 ## 1. Persistence goals
@@ -37,7 +37,7 @@ Supabase Free does not include automatic database backups. Keep migrations in Gi
 
 ## 9. Migration strategy
 
-Every schema change has a numbered migration, forward compatibility notes, rollback/recovery plan and tests. Save payloads use explicit migration functions from version N to N+1. Never silently drop unknown fields or downgrade a newer save. Preserve old saves and provide a clear unsupported-version recovery path.
+Every schema change has a numbered migration, forward compatibility notes, rollback/recovery plan and tests. Save payloads use explicit migration functions from version N to N+1. Never silently drop unknown fields or downgrade a newer save. Preserve old saves and provide a clear unsupported-version recovery path. The local engine currently uses save schema version 2: version-one saves are migrated by preserving their existing state and adding the canonical starter home only when the old payload has no home. Version-two saves are loaded without replacing their home. This migration is covered by tests; browser storage, export/import, checksums, atomic snapshots and cloud sync are still outstanding.
 
 ## 10. Deletion and privacy
 
