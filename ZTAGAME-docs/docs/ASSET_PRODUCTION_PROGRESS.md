@@ -290,3 +290,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added eight facial-hair overlays with stable IDs and per-family manifest.
 - Latest automated validation: 82 PNG, 5 WebP, 264 SVG, 20 WAV; 365 sourceFile references resolve with zero missing paths; 459 package files.
 - Face/rig fit, manual visual acceptance and runtime integration remain outstanding.
+
+
+### 2026-12-10 — scene flow UI component starters
+- Added eight editable SVG skins for scene-flow and mini-game UI panels.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: dynamic state/text, accessible controls, responsive scaling, reduced motion and application integration.
