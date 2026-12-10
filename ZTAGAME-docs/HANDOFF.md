@@ -528,3 +528,7 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - These are static visual bases only. Outfits are baked into the art; separate wardrobe layers, modular skin/face/hair customisation, NPC identities, rigs and directional animation atlases remain outstanding.
 - Working files are prepared locally and are **not yet committed as binary assets**. Do not claim renderer integration or production acceptance.
 - Current branch remains `feature/phase-2-core-engine`; no main/master changes.
+
+
+- Derived eight transparent 256×256 portrait crops from the eight base sprites for character-selector, profile-card and social-list reuse. These are derivative presentation assets, not additional character identities.
+- Registered the portrait IDs and derivation relationships in the canonical asset manifest. Both base sprites and portraits remain generated-unintegrated until the binary files are committed and reviewed in-game.
