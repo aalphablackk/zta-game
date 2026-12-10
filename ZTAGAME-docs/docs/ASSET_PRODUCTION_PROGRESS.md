@@ -329,3 +329,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifests, contact sheets and QA documentation; registered all 21 assets in the canonical manifest.
 - Structural checks passed: 77 PNG, 5 WebP, 311 SVG, 20 WAV; 436 manifest source-file references with zero missing paths; 520 package files total.
 - Not complete: manual visual review, object footprints, scene composition, collision/navigation, responsive rendering and runtime integration.
+
+
+### 2026-12-10 — home living/dining/workstation prop batch
+- Added thirteen editable 512×512 SVG home props with stable IDs.
+- Added per-family manifest, contact sheet and QA report; registered all thirteen in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: footprints, anchors, depth order, hit areas, collision/placement compatibility and runtime integration.
