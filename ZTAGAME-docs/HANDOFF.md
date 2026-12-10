@@ -955,3 +955,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 
 - Added `ZTAGAME-docs/docs/ASSET_INDEX.md` to link the asset families, manifests and QA reports by system.
 - The index distinguishes visual starters from runtime-complete assets and points to the canonical manifest and provenance/validation records.
+
+
+## 67. Character animation gap tracker — 2026-12-10
+
+- Added `public/assets/characters/animations/manifest.json` to track the exact 25-animation shared vocabulary.
+- Registered the tracker in the canonical asset manifest and added `CHARACTER_ANIMATION_GAP_REPORT.md`.
+- All 25 animations are explicitly marked `not-produced`; frame counts, views and anchors are intentionally unspecified. No sprite frames or rig atlases are claimed to exist.
+- Production requires consistent player/NPC rigs, directional/interaction loops, frame metadata, parity, renderer integration and in-game visual review.
