@@ -663,3 +663,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added family/tier ordering, stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all fifteen in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all fifteen sprites.
 - Engine remains authoritative for price, ownership, prerequisites and functional modifiers. Object footprints, placement compatibility, depth order, installed-state changes, responsive scene QA and runtime integration remain outstanding.
+
+
+## 37. UI frame starter batch — 2026-12-10
+
+- Created twelve editable 512×512 SVG UI frame skins: panel, modal, primary/secondary button, active/inactive tab, inventory slot, progress meter, dialogue bubble, notification toast, achievement badge and item card.
+- Added stable IDs, anchors, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all twelve assets.
+- These are visual skins only. Nine-slice/scalable rendering, responsive behavior, text, focus/hover/disabled states, accessibility, keyboard/touch behavior and application integration remain outstanding.
