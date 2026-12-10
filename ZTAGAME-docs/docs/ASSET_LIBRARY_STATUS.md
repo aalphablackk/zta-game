@@ -115,3 +115,8 @@ Six editable SVG location backdrops are prepared for city center, university cam
 ## VFX and weather overlay batch — 2026-12-10
 
 Fourteen editable SVG overlays are prepared: eight feedback/reward effects and six weather/lighting layers. XML validation and preview rendering pass. These are static overlays; animation timing, blend modes, scene compositing, reduced-motion behavior and runtime integration remain outstanding.
+
+
+## Career scene prop batch — 2026-12-10
+
+Eleven editable SVG scene props are prepared, one per documented career archetype A1–A11. XML validation and preview rendering pass. These are starter props only; complete career kits, variants, character actions, interaction hit areas and runtime mapping remain outstanding.
