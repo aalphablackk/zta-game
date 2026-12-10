@@ -384,3 +384,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Fixed expanded background manifest source paths/count and registered the new stable IDs in the canonical manifest.
 - Combined visual coverage now includes 26 mini-game backgrounds and 26 foreground props.
 - Not complete: playable family engines, accessible controls, deterministic scoring, result/aftermath behavior and runtime integration.
+
+
+### 2026-12-10 — mini-game manifest and validation correction
+- Fixed expanded background paths and set the background family manifest count to 26.
+- Registered MG-13–MG-26 backgrounds in the canonical manifest; all 26 mechanics now have a background and foreground prop visual.
+- Latest validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 sourceFile references resolve with zero missing paths; 626 package files.
+- Not complete: playable mechanic engines, controls, accessibility, scoring and runtime integration.
