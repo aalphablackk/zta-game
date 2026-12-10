@@ -280,3 +280,9 @@
 - Added 16 original WAV assets: 12 UI/gameplay sound effects and 4 ambient beds.
 - Registered stable IDs and audio metadata in the canonical asset manifest and added a per-family manifest and QA report.
 - Automated WAV validation passed. Listening review, loop/mix quality, playback integration and accessibility remain outstanding.
+
+
+## 2026-12-10 — City location scene starter pack
+- Added six editable 1600×900 SVG backdrops for city center, university, market, nightlife, hospital and racing circuit locations.
+- Registered stable IDs and location metadata in the canonical manifest; added per-family manifest, contact sheet and QA report.
+- XML and preview checks passed. Complete neighbourhood maps, NPCs, local props, variants and runtime integration remain outstanding.
