@@ -180,3 +180,8 @@ Eight transparent 512×512 frames are prepared for player-male-casual-01 (four i
 ## City environment prop batch — 2026-12-10
 
 Twenty editable SVG modular props are prepared for streets, parks, transport, schools, hospitals, business and venues. XML validation and preview rendering pass. Scene scale, anchors, occlusion, local IDs, hit areas and runtime placement remain outstanding.
+
+
+## v4 structural reference audit
+
+All 26 package JSON files parse successfully. A total of 312 asset/document references were checked with zero missing paths after correcting the new player animation atlas references. This is structural validation only; visual quality, audio listening, animation continuity and runtime integration are not approved by this audit.
