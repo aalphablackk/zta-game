@@ -166,3 +166,12 @@ Observed visual defects to guard against:
 8. Reduced-motion, keyboard focus, touch interaction and responsive layout remain supported.
 
 Do not mark the first-room visual slice accepted based solely on lint/build or because the controls function. Visual owner review is a separate required gate.
+
+
+## 13. Art pipeline and current implementation gate
+
+The owner rejected further attempts to achieve final game art by accumulating CSS geometry and primitive SVG shapes. Use the zero-cost pipeline in `ART_PIPELINE.md`: PixiJS 8.23.x for 2D scene rendering, Krita for painting/cleanup, and optional Blender for 2.5D asset production. Keep Next.js/React for semantic HUD, menus and accessible controls; keep the pure TypeScript engine authoritative for all simulation state.
+
+A first original empty 16:9 starter-room environment plate has been prepared and delivered in `zta-art-direction-pack.zip` for extraction into `public/assets/world/starter-room-background.webp`. The current CSS scene now references that local path and hides its fake CSS window/posters/plants/floor/rug overlays when the image is present. The pack is not yet committed as a binary repository asset; until it is copied into the repository, the room background falls back to its existing colour treatment.
+
+This is only the environment-plate milestone. The avatar and furniture are still prototype vector/CSS artwork. PixiJS has been selected but is not yet installed or integrated. Do not mark the art slice accepted until independent furniture sprites, consistent Male/Female character sprites, responsive Pixi composition, engine-connected hit targets and owner visual approval are complete.
