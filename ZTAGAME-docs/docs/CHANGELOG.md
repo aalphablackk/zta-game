@@ -408,3 +408,9 @@
 ## 2026-12-10 — Facial-hair layer and validation refresh
 - Added eight facial-hair overlays.
 - Refreshed package validation: 82 PNG, 5 WebP, 264 SVG, 20 WAV; 365 manifest sourceFile references with zero missing paths; 459 package files.
+
+
+## 2026-12-10 — Scene flow UI component starters
+- Added eight editable SVG visual skins for scene intro, readiness, choice, safe option, mini-game HUD, outcome, lesson and aftermath.
+- Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
+- XML and preview checks passed. Dynamic state, controls and accessibility remain application-owned.
