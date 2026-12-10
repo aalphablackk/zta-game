@@ -497,3 +497,9 @@
 - Added 14 SVG background plates for MG-13–MG-26 and registered them in the canonical manifest.
 - Corrected expanded background manifest paths and count; combined background and foreground prop coverage now spans MG-01–MG-26.
 - XML/preview checks pass. Playable mechanic behavior remains engine-owned and outstanding.
+
+
+## 2026-12-10 — Mini-game background manifest correction
+- Corrected MG-13–MG-26 background source paths and family count; registered all expanded background IDs in the canonical manifest.
+- All 26 documented mini-games now have a background plate and a foreground prop visual.
+- Latest validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 sourceFile references resolve with zero missing; 626 package files.
