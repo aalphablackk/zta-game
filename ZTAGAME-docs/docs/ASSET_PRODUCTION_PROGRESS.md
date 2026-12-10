@@ -397,3 +397,8 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Checked all 20 WAV files for sample rate, channels, non-empty sample data and clipping; zero clipped samples.
 - Added per-file technical metrics to the working package and summary documentation.
 - Not complete: human listening, loop seams, mix balance, device playback, volume/mute and accessibility QA.
+
+
+### 2026-12-10 — final package/audio validation refresh
+- Current validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 sourceFile references resolve with zero missing paths; 629 package files.
+- Audio structural checks passed with zero full-scale clipped samples. Human listening, visual QA, runtime integration and owner acceptance remain outstanding.
