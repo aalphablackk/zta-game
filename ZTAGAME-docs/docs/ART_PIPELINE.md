@@ -1,0 +1,125 @@
+# ZTA Art Production & Rendering Pipeline
+
+Status: approved technical direction; first environment artwork prepared; PixiJS runtime integration and production character/furniture asset sets remain outstanding.
+
+## 1. Purpose
+
+The starter room must read as an illustrated life-simulation environment, not CSS furniture arranged inside a web dashboard. The art pipeline separates environment plates and parallax layers, independent furniture/prop sprites, player and NPC character sprites, animation states and outfit layers, and React interface overlays with engine-owned interactions.
+
+Generated concept art is not automatically production-ready. Review every asset for anatomy, perspective, cropping, legibility, consistency and provenance before shipping.
+
+## 2. Zero-cost toolchain
+
+| Concern | Tool | Decision |
+|---|---|---|
+| 2D rendering | PixiJS 8.23.x | MIT-licensed renderer for scene composition, sprites, hit areas, pointer/touch input and animation |
+| Interface | Next.js + React | Keep HUD, contextual action panel, navigation, dialogs and accessible semantic controls in React |
+| Simulation | Existing pure TypeScript engine | Remains authoritative for time, money, needs, skills, object actions and save state |
+| UI state | Existing Zustand/React state | Bridge engine snapshots to scene presentation; never let Pixi mutate game state directly |
+| Painting and asset cleanup | Krita | Free/open-source artwork authoring and cleanup |
+| Optional 2.5D modelling | Blender | Free/open-source room/prop/pose rendering when useful; not required for first pass |
+| Persistence | Existing versioned local save | No new cloud service or paid infrastructure |
+
+No paid plugins, subscriptions, API calls, hosted asset pipelines, cloud rendering or billing accounts are required.
+
+## 3. Runtime boundaries
+
+1. React owns the application shell and accessible controls.
+2. PixiJS owns the visual scene canvas and presentation-only sprite transforms.
+3. Pixi pointer events emit typed intent such as select-home-object(objectId).
+4. React routes that intent to existing engine interaction/query functions.
+5. Engine results are validated and persisted through the existing save serializer.
+6. React passes the updated state snapshot back to the scene renderer.
+7. No Pixi ticker, browser timer or wall-clock callback may advance the game clock.
+
+The scene must degrade gracefully if WebGL/WebGPU is unavailable or a texture fails to load. Provide an accessible fallback state and retain a working React interaction route.
+
+## 4. Asset structure and naming
+
+Use stable content IDs and local assets. Do not persist arbitrary remote URLs.
+
+```text
+public/
+  assets/
+    world/
+      starter-room-background.webp
+    characters/
+      player/
+        male/
+        female/
+    furniture/
+      bed/
+      wardrobe/
+      desk/
+      computer/
+      sofa/
+    props/
+    ui/
+```
+
+Asset names should describe content and state, for example avatar-male-idle-front-v01.webp, avatar-female-idle-front-v01.webp, avatar-male-walk-cycle-v01.png, furniture-bed-starter-v01.webp and furniture-sofa-starter-v01.webp.
+
+A sprite atlas must include a machine-readable manifest with frame bounds, anchor points, scale reference and animation frame timing. Keep hit areas independent from transparent sprite bounds.
+
+## 5. Art direction rules
+
+- Match the canonical ZTA Game Experience - Current Visual Direction.pdf.
+- Stylised 2D/2.5D illustration, expressive characters, cinematic but readable lighting, coherent perspective and material treatment.
+- Character artwork must preserve identity across room, wardrobe and gameplay scenes.
+- Male and Female avatar bases must have equal visual quality, customisation depth and gameplay access.
+- Character artwork is separate from environment art; no character should be baked into the reusable room background.
+- Interactive furniture is separate from the environment plate.
+- Never bake labels, HUD, player balances, action buttons or illustrative fake gameplay values into a reusable scene asset.
+- Avoid emoji as essential interface icons.
+- Generated images are starting artwork; review and revise before calling them production assets.
+
+## 6. First art milestones
+
+### A0 — Starter environment plate
+- One original, empty starter-room background at 16:9.
+- No avatar or interactive furniture baked into the background.
+- Local WebP asset, responsive cover/crop behaviour and a non-broken fallback.
+- Record provenance and review at desktop/mobile aspect ratios.
+
+### A1 — Furniture sprite set
+- Bed, wardrobe, desk, computer and sofa as separate transparent sprites.
+- Shared perspective, floor plane, scale and light direction.
+- Independent hit targets and selection feedback.
+- No CSS geometric furniture as the final art.
+
+### A2 — Character base set
+- Male and Female idle full-body sprites with comparable detail and silhouette quality.
+- Transparent background, stable anchor/foot baseline and consistent camera angle.
+- Neutral, happy and tired expression variants where feasible.
+- At least one basic walk cycle and object-use pose before claiming movement/interaction animation.
+
+### A3 — Scene composition
+- PixiJS stage with responsive scaling and clear object depth ordering.
+- Scene coordinates mapped to responsive hit regions.
+- Furniture selection connected to existing engine object IDs.
+- Avatar positioning/animation driven by presentation state; simulation state remains engine-owned.
+
+### A4 — Polish and acceptance
+- Lighting/time-of-day treatment, subtle ambient motion, sound only if authored and optional.
+- Reduced-motion support, keyboard-equivalent controls, touch targets and low-power fallback.
+- Visual owner approval at 320, 390, 768, 1024 and 1440 CSS px.
+- Lint, typecheck, full tests, production build and manual browser QA.
+
+## 7. Performance and accessibility
+
+- Prefer WebP/AVIF for static plates; transparent WebP or PNG for sprites depending on alpha/quality.
+- Avoid oversized source textures and unnecessary duplicate texture loads.
+- Cap device pixel ratio for the scene renderer on high-density mobile displays.
+- Resize with the canvas container, not the full browser window, when the scene is in a panel.
+- Respect prefers-reduced-motion; no essential information is animation-only.
+- Keep semantic React controls available for every important scene action.
+- Ensure object selection is possible by keyboard and touch, not hover alone.
+- Do not let the Pixi scene create horizontal overflow or block mobile scrolling.
+
+## 8. Current asset status
+
+- Original empty starter-room environment plate prepared at 1600×900 and compressed to WebP.
+- A separate generated life-hub image exists as a visual concept reference only; its embedded text and sample numbers are not live UI content.
+- The asset pack is delivered separately for the owner to extract into the repository. It is not yet committed as a binary Git asset.
+- The current CSS/vector furniture and SVG avatar remain prototypes until replaced by independent production-quality art assets.
+- PixiJS is selected, but package installation and runtime integration are not yet complete. Do not claim PixiJS is installed or rendering until dependency lockfile, component, tests and browser QA are verified.
