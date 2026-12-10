@@ -671,3 +671,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, anchors, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all twelve assets.
 - These are visual skins only. Nine-slice/scalable rendering, responsive behavior, text, focus/hover/disabled states, accessibility, keyboard/touch behavior and application integration remain outstanding.
+
+
+## 38. NPC cast portrait expansion — 2026-12-10
+
+- Added twelve distinct editable 512×512 SVG NPC portrait illustrations for employer, teacher, doctor, trainer, landlord, musician, shopkeeper, public service officer, student, journalist/creator, mechanic and career rival roles.
+- Registered stable IDs, role labels, anchors and reuse/provenance metadata in a per-family manifest and the canonical asset manifest; added contact sheet and QA report.
+- XML parsing and PNG preview rendering passed for all twelve.
+- Together with the earlier eight NPC raster portraits, the package now contains twenty NPC portrait assets, not twenty complete NPC characters. Style normalization, identity/relationship data, expressions/animations, full-body sprites and runtime integration remain outstanding.
