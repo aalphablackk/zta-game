@@ -56,7 +56,7 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-        <p className="section-footnote">A DAY ISN&apos;T A CHECKLIST. IT'S A SERIES OF CHOICES.</p>
+        <p className="section-footnote">A DAY ISN&apos;T A CHECKLIST. IT&apos;S A SERIES OF CHOICES.</p>
       </section>
 
       <section className="life-section" id="your-life">
