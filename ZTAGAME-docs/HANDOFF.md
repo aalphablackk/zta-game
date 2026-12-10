@@ -1,14 +1,14 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-09 by ChatGPT (Claude content reconciliation: 26 mini-games, 21-domain supplemental event set)
+> Last updated: 2026-12-10 by ChatGPT (Phase 2 save migration and starter wardrobe hardening; Phase 1/2 status reconciled)
 
 ## 0. Instructions for the next contributor
 
 1. Read this file completely.
 2. Read `docs/GAME_DESIGN.md`, `docs/SIMULATION_SPEC.md`, `docs/PATH_SYSTEM.md`, `docs/CAREERS.md`, `docs/LIFE_SYSTEMS.md`, `docs/HEALTH_SYSTEM.md`, `docs/ECONOMY_SPEC.md`, `docs/EVENTS.md`, `docs/EVENT_CATALOG_EXPANSION.md`, `docs/MINIGAMES.md`, `docs/CONTENT_CATALOG.md`, `docs/WORLD_SYSTEMS.md`, `docs/VISUALS.md`, `docs/ARCHITECTURE.md`, `docs/PERSISTENCE_SPEC.md`, `docs/TESTING_STRATEGY.md`, `docs/INFRASTRUCTURE.md`, `docs/DEPLOYMENT.md`, `docs/KEEP_ALIVE.md`, `docs/ENVIRONMENT_SETUP.md`, `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ROADMAP.md`, `docs/DECISIONS.md` and `docs/GLOSSARY.md`.
 3. Treat the latest accepted decision log entries as authoritative. Preserve old decisions as history; do not silently delete or reverse them.
-4. Phase 1 is **NOT STARTED**. Do not scaffold or write application code until the owner explicitly asks to begin.
+4. Work only on the active feature branch; never commit directly to `main` or `master`. The scaffold and initial engine already exist. Verify the current phase tracker and local checks before changing status.
 5. Update this handoff, `docs/CHANGELOG.md` and decision log before ending a session.
 
 ## 1. Project purpose
@@ -101,10 +101,11 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 
 ## 5. Current status
 
-**Current phase:** Phase 0 — documentation and design consolidation.  
-**Phase 1:** NOT STARTED.  
-**Application code:** none.  
-**Cloud projects/resources:** none.  
+**Current focus:** Phase 2.5 — first playable home and everyday-life slice.  
+**Phase 1:** scaffold/tooling implemented; local lint, typecheck, 27 tests and production build have been verified by the owner. Firebase deployment remains unverified.  
+**Phase 2:** core engine implemented incrementally; local checks were verified before the latest save-migration increment. Full phase acceptance remains open.  
+**Phase 2.5:** starter-home engine foundation implemented; visible room UI, local browser persistence and end-to-end acceptance remain open.  
+**Cloud projects/resources:** none created.  
 **Deployment:** none.
 
 ### Phase tracker
@@ -112,8 +113,8 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 | # | Phase | Status |
 |---|---|---|
 | 0 | Foundation, game design and documentation | 🟦 Expanded package prepared; owner review/acceptance pending |
-| 1 | Project scaffold and tooling | ⬜ NOT STARTED |
-| 2 | Core pure TypeScript simulation engine | ⬜ NOT STARTED |
+| 1 | Project scaffold and tooling | 🟨 Implemented locally; Firebase deployment verification open |
+| 2 | Core pure TypeScript simulation engine | 🟨 In progress; local baseline verified, acceptance work open |
 | 3 | Path Line system | ⬜ NOT STARTED |
 | 4 | Musician vertical slice and first scenes | ⬜ NOT STARTED |
 | 5 | Musician full career and career pivot | ⬜ NOT STARTED |
@@ -126,7 +127,7 @@ See `docs/CHARACTER_CUSTOMIZATION.md`, `docs/ECONOMY_SPEC.md`, `docs/VISUALS.md`
 | 12 | Social features | ⬜ NOT STARTED |
 | 13 | Balance, PWA, accessibility, analytics and launch | ⬜ NOT STARTED |
 
-The roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
+| 2.5 | First playable home and everyday-life slice | 🟨 Engine foundation in progress; playable UI not started |\n\nThe roadmap contains the detailed tasks and acceptance criteria. Do not mark a phase complete based on documentation alone if its implementation acceptance criteria require working code.
 
 ## 6. Documentation deliverables in this package
 
@@ -199,7 +200,7 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - Firebase Hosting Spark has monthly storage/transfer limits and may disable hosting at quota exhaustion.
 - Static Next.js export excludes request-time server features; features must be designed for client + Supabase RLS/RPC.
 - The event catalogue is broad but still needs narrative playtesting, cultural review and balance tuning.
-- No implementation has validated actual engine complexity or performance yet.
+- The current implementation is still an early prototype; the home engine is not yet connected to a rendered room. No cloud resources or production deployment have been created.
 
 ## 11. Session log
 
@@ -360,3 +361,4 @@ The first home-engine increment has now been added on `feature/phase-2-core-engi
 This is a first engine increment, not yet a playable visual home. The room renderer, object selection UI, local browser storage integration, food/hunger system, furniture placement and upgrade loop remain outstanding. Do not describe the home slice as complete until those parts and the acceptance criteria in `docs/HOME_SIMULATION.md` are met.
 
 **Next:** run local lint/typecheck/tests/build. If green, implement the responsive starter-room scene and wire its object selection/actions to this engine module. Expand tests before adding more objects.
+\n\n### Session 12: 2026-12-10, ChatGPT\n- Owner pulled commit `6aad80e` on `feature/phase-2-core-engine`; local ESLint, TypeScript, 27 tests and Next.js production build all passed.\n- Reviewed the home engine, persistence specification and character customization requirements. Identified that pre-home schema-version-1 saves would be rejected because the loader required `home`.\n- Added schema version 2 migration for version-1 saves, preserving existing progress and existing home data; legacy saves without home receive the canonical starter home.\n- Centralized starter-home creation and made both starter hoodie options available to either avatar base, preserving wardrobe parity. Added migration and both-avatar wardrobe tests.\n- Latest save-migration changes are committed on `feature/phase-2-core-engine`; owner must pull and run the full local verification suite before these changes are considered verified.\n- Next: reconcile roadmap checkboxes against verified implementation, then build the illustrated interactive starter room and local persistence UI.\n
