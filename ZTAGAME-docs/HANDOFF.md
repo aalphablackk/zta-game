@@ -758,3 +758,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Tracks are procedurally composed/synthesized from generated chords, melody, bass and percussion; no samples or third-party compositions are used.
 - Added a music submanifest and registered all four stable IDs in the canonical manifest; combined audio catalogue now contains 20 WAV assets (12 SFX, 4 ambience, 4 BGM).
 - WAV header/sample checks pass. Human listening review, loop/mix QA, playback integration, volume/mute controls and accessibility remain outstanding.
+
+
+## 47. Environment kit, UI states and BGM validation update — 2026-12-10
+
+- Added twenty modular city environment props, twelve building facade modules, eight UI state indicators and four original 20-second stereo BGM loops.
+- Updated the canonical asset manifest and per-family manifests; added QA reports and preview sheets for the new visual families.
+- Latest package validation: 82 PNG, 5 WebP, 256 SVG and 20 WAV files; 357 manifest sourceFile references resolve with zero missing paths; 448 package files total.
+- Automated file checks pass. All assets remain generated-unintegrated pending manual art/audio review and runtime acceptance.
