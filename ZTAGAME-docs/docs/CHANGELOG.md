@@ -262,3 +262,9 @@
 - Added twelve editable 1600×900 SVG backgrounds aligned to the twelve named mini-game mechanics (MG-01–MG-12).
 - Registered stable IDs and mechanic-family metadata in the canonical manifest; added a per-family manifest, contact sheet and QA report.
 - All twelve SVGs parse and render successfully. Foreground assets, HUD, results, accessibility, mobile safe-zone checks and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Housing progression room shells
+- Added seven editable 1600×900 SVG room shells covering all seven documented housing tiers.
+- Kept furniture separate for shared reuse across property tiers; registered stable IDs, tier order, preview and QA references in the canonical manifest.
+- XML validation passed. These are empty room shells; object placement, complete furnished states, upgrade behavior and runtime integration remain outstanding.
