@@ -344,3 +344,9 @@
 - Added twelve editable SVG career outfit overlays and registered stable IDs/slots in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
 - Avatar fit, parity, clipping, layering and runtime validation remain outstanding.
+
+
+## 2026-12-10 — Specialized home upgrade sprites
+- Added twelve editable SVG sprites with three tiers for music studio, creator equipment, fitness equipment and business premises.
+- Registered IDs and tier order in canonical/per-family manifests; added contact sheet and QA report.
+- XML and preview checks passed. Engine mapping and placement/in-game validation remain outstanding.
