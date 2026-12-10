@@ -155,3 +155,10 @@ Reason: event variety must serve ZTA's purpose of building capability, agency an
 
 **D-046, 2026-12-10, Accepted.** The player's home is a first-class gameplay location and must be included in the first playable life-simulation slice, not deferred until after the career-first prototype. The home must support meaningful object interactions, contextual actions, visible character presence, local persistence and a satisfying home-only play session. Housing upgrades and furnishing progression grow from this foundation. The first slice is intentionally constrained to one starter room and a small set of functional objects; free-form construction, large properties and full household simulation remain later increments. The detailed contract is in `HOME_SIMULATION.md`.
 Reason: the owner wants the personal ownership, everyday activity and home progression that make a life simulation feel lived-in, rather than a career simulator with a static home menu. Alternatives: defer housing to Phase 6 (rejected for first-slice experience), or build a full 3D house editor immediately (rejected as disproportionate to the first playable scope).
+
+
+**D-047, 2026-12-10, Accepted.** Local game saves use explicit forward migrations; schema version 2 migrates version-one payloads by preserving all existing state and adding the canonical starter home only when missing. Newer unsupported versions are rejected rather than downgraded.
+Reason: introducing home state must not invalidate existing player progress; migration behaviour must be deterministic and testable.
+
+**D-048, 2026-12-10, Accepted.** Both Male and Female avatar bases can equip the same two starter hoodie cosmetics. Avatar base determines the default starter look, not exclusive wardrobe access. These are starter options only; a full owned-item catalogue, slot compatibility and saved outfit presets remain later implementation work.
+Reason: wardrobe parity is a core character requirement and cosmetic choice must not restrict expression or content access.
