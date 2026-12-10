@@ -186,3 +186,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added contact sheet and QA report.
 - Consolidated the current package into a durable checkpoint v3 stored in the ChatGPT Library, with updated README and checkpoint manifest.
 - Automated raster/vector/audio checks are recorded in the package manifest. This remains partial/generated-unintegrated; runtime integration and manual acceptance are outstanding.
+
+
+### 2026-12-10 — home functional upgrade sprite batch
+- Created 15 editable 512×512 SVG sprites with three visual tiers for five functional home upgrade families.
+- Added stable IDs, tier order, per-family manifest, contact sheet and QA report; registered all assets in the canonical manifest.
+- Automated XML parsing and preview rendering passed for all fifteen.
+- Not complete: footprints, placement compatibility, depth order, installed-state mapping, engine functional modifiers and in-game validation.
