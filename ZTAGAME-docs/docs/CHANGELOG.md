@@ -215,3 +215,10 @@
 - Uploaded the PDF and concept asset bundle to the user's Library under `/ZTA/`.
 - Expanded the master asset catalogue and machine-readable manifest with housing progression, furniture quality tiers, workstation/computer upgrades, kitchen/bathroom, entertainment, lighting/decor, music/creator/fitness equipment and business-premises upgrade families.
 - Concept boards remain references only; production-ready sprites, metadata, runtime integration and owner QA are not yet complete.
+
+
+## 2026-12-10 — Initial isolated player base sprite batch
+- Prepared eight static full-body player base illustrations (four male-presenting and four female-presenting) as individual transparent 512×768 PNGs.
+- Added stable IDs, a character manifest, contact sheet and QA report to the working asset package.
+- Rejected the first background-removal pass and retained a refined foreground-segmentation pass after checking transparent corners and canvas dimensions.
+- These sprites are generated-unintegrated visual bases, not rigged characters or modular wardrobe assets. Manual edge review, broader customization, binary repository commit, renderer mapping and in-game acceptance remain outstanding.
