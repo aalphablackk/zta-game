@@ -244,3 +244,8 @@ Eight editable 1600×900 SVG interior plates are prepared for classroom, clinic,
 ## Latest working package — 2026-12-10
 
 Added 13 home living furniture objects and 8 location interior plates. Current working package verification: 77 PNG, 5 WebP, 311 SVG and 20 WAV; 436 manifest source-file references resolve with zero missing paths; 520 package files total. Structural checks pass. The package is not final or runtime-integrated; see the validation report for outstanding character, minigame, scene, accessibility, and runtime work.
+
+
+## Home living/dining/workstation prop batch — 2026-12-10
+
+Thirteen editable SVG home props are prepared for dining, bedside, workstation, storage and living-room use. XML validation and preview rendering pass. Footprints, anchors, depth order, hit areas and placement across housing tiers remain outstanding.
