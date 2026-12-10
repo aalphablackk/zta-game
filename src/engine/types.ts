@@ -6,5 +6,7 @@ export type GameStats={confidence:number;discipline:number;reputation:number;ins
 export type GameClock={day:number;minuteOfDay:number;remainingMinutes:number;ageYears:number;transitionId:string|null};
 export type ActivityDefinition={id:string;title:string;durationMinutes:number;energyCost:number;fatigueGain:number;moneyCostCents:number;moneyRewardCents:number;skillId?:string;skillXp?:number;category:"work"|"rest"|"creative"|"social"|"learning"|"care"};
 export type ScheduledActivity=ActivityDefinition&{status:"completed";startedAtMinute:number};
-export type GameState={schemaVersion:number;seed:number;identity:PlayerIdentity;clock:GameClock;health:HealthState;stats:GameStats;skills:Record<string,number>;moneyCents:number;completedActivities:ScheduledActivity[];flags:Record<string,boolean|string|number>;lastWorldCatchUpUtc:string|null};
+export type HomeObjectInstance={id:string;definitionId:string;roomId:string;};
+export type HomeState={propertyId:string;tier:"starter-room"|"shared-room"|"rented-room"|"apartment"|"house"|"mansion";rooms:{id:string;name:string}[];objects:HomeObjectInstance[];};
+export type GameState={schemaVersion:number;seed:number;identity:PlayerIdentity;clock:GameClock;health:HealthState;stats:GameStats;skills:Record<string,number>;moneyCents:number;completedActivities:ScheduledActivity[];home:HomeState;flags:Record<string,boolean|string|number>;lastWorldCatchUpUtc:string|null};
 export type OutcomeTier="flawless"|"success"|"scraped"|"setback"; export type ReadinessFactor={id:string;label:string;value:number;weight:number;explanation:string};
