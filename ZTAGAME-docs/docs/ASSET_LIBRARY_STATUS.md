@@ -80,3 +80,8 @@ Thirty-three project-authored SVG icons are prepared: eleven career props, sixte
 The working package is preserved as a 166-file ZIP checkpoint. It contains 16 furniture sprites, 20 additional home objects, 5 environment plates, 74 SVG icons, 8 player full-body bases, 8 derived player portraits and 8 NPC portrait starters, plus source sheets, manifests, QA notes and the visual-direction PDF. Automated checks passed for ZIP integrity, 61 PNG decodes, 5 WebP decodes and 74 SVG XML parses.
 
 This remains a partial generated library. Binary files are not committed to the repository, and the assets are not runtime-integrated or visually approved in-game. Major production families remain outstanding; see the package README and checkpoint manifest.
+
+
+## Wardrobe starter batch — 2026-12-10
+
+Sixteen independent transparent 512×512 wardrobe sprites are prepared across tops, outerwear, bottoms, footwear and accessories. Stable IDs and slot assignments are registered in both the per-family and canonical manifests. Automated image/alpha checks pass. They remain generated-unintegrated and require avatar fit, occlusion/slot compatibility, manual edge review and in-game acceptance.
