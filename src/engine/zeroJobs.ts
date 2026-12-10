@@ -1,0 +1,3 @@
+import type{ActivityDefinition}from"./types";
+export const ZERO_JOBS:readonly ActivityDefinition[]=[{id:"zero-job-errand",title:"Neighbourhood errands",durationMinutes:120,energyCost:12,fatigueGain:8,moneyCostCents:0,moneyRewardCents:1800,category:"work",skillId:"reliability",skillXp:2},{id:"zero-job-cleanup",title:"Local clean-up shift",durationMinutes:180,energyCost:18,fatigueGain:12,moneyCostCents:0,moneyRewardCents:2600,category:"work",skillId:"reliability",skillXp:3},{id:"zero-job-helper",title:"Event setup helper",durationMinutes:150,energyCost:15,fatigueGain:10,moneyCostCents:0,moneyRewardCents:2200,category:"work",skillId:"teamwork",skillXp:2}];
+export function getZeroJobs():readonly ActivityDefinition[]{return ZERO_JOBS}
