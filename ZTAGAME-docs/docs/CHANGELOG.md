@@ -309,3 +309,10 @@
 - Added an editable 1600×1000 SVG city overview map with six district zones, roads, river, parks and landmark nodes.
 - Registered stable ID and reuse metadata in the canonical manifest; added per-family manifest and QA report.
 - XML validation passed. Route/navigation logic and selectable hit areas remain engine-owned.
+
+
+## 2026-12-10 — Career scene props and durable checkpoint v3
+- Added eleven editable SVG scene props aligned to career archetypes A1–A11 and registered their stable IDs.
+- Added per-family manifest, contact sheet and QA report.
+- Preserved the expanded working package as durable checkpoint v3 in the ChatGPT Library; see its README and CHECKPOINT_MANIFEST.json for exact contents and validation.
+- This remains a partial, generated-unintegrated package; runtime and in-game acceptance are outstanding.
