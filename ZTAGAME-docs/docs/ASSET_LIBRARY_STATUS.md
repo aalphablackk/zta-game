@@ -283,3 +283,8 @@ The working package includes 13 home living props, 12 wall/floor material tiles,
 ## Wardrobe accessory expansion — 2026-12-10
 
 Twelve editable SVG accessory overlays are prepared for earrings, necklaces, wristwear, bags, headphones, sunglasses, scarves and hair accessories. XML validation and preview rendering pass. Avatar fit, clipping, occlusion, parity and animation compatibility remain outstanding.
+
+
+## Mini-game background and prop coverage — MG-01–MG-26
+
+The package now includes 26 background plates and 26 foreground prop visuals for the 26 documented mini-game mechanics. MG-13–MG-26 use the exact names/settings in MINIGAMES.md Section 14.1. These are visual assets only; playable family engines, controls, accessible alternatives, scoring, outcomes and runtime integration remain outstanding.
