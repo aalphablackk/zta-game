@@ -298,3 +298,8 @@ All 26 documented mini-game mechanics now have a background plate and foreground
 ## Audio technical checks
 
 All 20 WAV files passed automated format/sample checks with zero full-scale clipped samples and a maximum normalized peak of 0.65. This does not replace human listening, loop seam, mix, device playback or accessibility review.
+
+
+## Latest package validation — 2026-12-10
+
+The working package contains 82 PNG, 5 WebP, 395 SVG and 20 WAV files. All 557 manifest sourceFile references resolve with zero missing paths; package total is 629 files. Automated audio scan found zero full-scale clipped samples. Manual visual/audio review, runtime integration and owner acceptance remain outstanding.
