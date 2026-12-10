@@ -193,3 +193,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, tier order, per-family manifest, contact sheet and QA report; registered all assets in the canonical manifest.
 - Automated XML parsing and preview rendering passed for all fifteen.
 - Not complete: footprints, placement compatibility, depth order, installed-state mapping, engine functional modifiers and in-game validation.
+
+
+### 2026-12-10 — UI frame starter batch
+- Created twelve editable SVG frame skins for reusable UI components.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered the assets in the canonical manifest.
+- Automated XML parsing and preview rendering passed.
+- Not complete: scalable/nine-slice rendering, responsive states, typography, focus/hover/disabled states, accessibility and application integration.
