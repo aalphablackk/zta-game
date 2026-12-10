@@ -295,3 +295,12 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - Added root `AGENTS.md` with project guardrails.
 - Firebase CLI initialization, npm dependency installation, lockfile generation, local validation and deployment are still pending. Phase 1 is IN PROGRESS, not complete.
 - Next owner action: pull this branch, run `npm install`, then run lint, typecheck, tests and build; send the first failing output if any.
+
+
+### Local verification feedback — 2026-12-10
+- Owner completed `npm install`: 404 packages added; audit reported 0 vulnerabilities. The install emitted an ESLint deprecation warning; investigate dependency maintenance during Phase 1 hardening.
+- `npm run typecheck` passed.
+- `npm test` passed: 1 test file, 2 tests. Vitest emitted a config-loader warning; changed the config filename from `vitest.config.ts` to `vitest.config.mts` for ESM semantics. Re-run to confirm warning is resolved.
+- `npm run build` passed and statically prerendered `/` and `/_not-found`.
+- `npm run lint` found one Next.js rule violation from a plain anchor on the home route. Replaced it with `next/link`; re-run lint to confirm.
+- `package-lock.json` should now exist locally after npm install. Owner must commit and push it to this feature branch after pulling latest changes; do not overwrite the branch with a stale local checkout.
