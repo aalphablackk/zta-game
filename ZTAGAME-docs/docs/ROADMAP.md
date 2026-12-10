@@ -253,7 +253,7 @@ Implementation acceptance in the relevant later phases must include economy test
 - [x] npm scripts for dev, build, test, typecheck, lint and format
 - [x] TypeScript strict mode
 - [x] GitHub Actions CI workflow
-- [x] Placeholder home page "ZTA: Zero to Alpha"
+- [x] Initial scaffold placeholder page (superseded by the Phase 2.5 playable home interface)
 - [x] Configure Next.js static export and Firebase Hosting target directory `out/`
 - [ ] Run local npm install, generate package-lock.json, and verify clean reproducible install
 - [ ] Run lint, typecheck, tests and production build locally; verify `out/`
@@ -275,12 +275,18 @@ This milestone is the next experience proof after the existing engine foundation
 - [x] Add a starter room with stable object IDs and five initial objects (bed, wardrobe, desk, computer and sofa).
 - [ ] Expand typed contextual commands and add explicit ownership, funds and action-requirement validation. Current interactions validate object/action availability and time through the activity engine.
 - [x] Connect bed, desk, computer, sofa and wardrobe actions to existing time, health, skill or appearance state.
-- [ ] Add visible home scene with the persistent avatar and selected-object interactions; use the approved 2D/2.5D direction, not a generic dashboard.
-- [x] Add engine save/load coverage for home, placed objects, outfit and completed actions, including version-one migration. Browser localStorage integration remains open.
+- [x] Add first visible home scene with avatar presentation and selected-object interactions; original vector/CSS room art is an initial prototype, not final production character art.
+- [x] Add engine save/load coverage for home, placed objects, outfit and completed actions, including version-one migration. Browser localStorage save/load wiring is implemented; owner browser verification remains open.
 - [ ] Add responsive and accessibility checks for 320px, 390px, tablet and desktop.
-- [ ] Verify a complete home-only session in browser without requiring career progression or AI.\n- [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
+- [ ] Verify a complete home-only session in browser without requiring career progression or AI.
+- [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
+- [ ] Add automated UI/component coverage and end-to-end persistence/recovery tests.
 - [ ] Add a small upgrade/furnishing progression design hook without implementing a full building editor.
 
-**Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.\n\n**Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
+**Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.
+
+**Current implementation:** first room UI, character-base selection, five selectable objects, contextual action preview/confirmation, engine-dispatched interactions and local save/load wiring are committed. **Verification status:** pending owner-side lint, typecheck, test, production build and manual browser QA.
+
+**Acceptance:** A new player enters a visible starter home, interacts with at least four objects, completes at least three actions with tested state/time effects, changes outfit, saves/reloads, and can spend a complete session at home. All actions preserve the 1,440-minute day and reject invalid transactions atomically. Core play works offline without AI or cloud services.
 
 **Sequencing note:** Home simulation is now a first-slice requirement. The Musician remains the reference career, but the first player-facing prototype must not force a career event as the only meaningful activity. See `HOME_SIMULATION.md` and decision D-046.
