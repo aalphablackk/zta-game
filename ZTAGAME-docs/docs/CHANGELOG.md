@@ -479,3 +479,9 @@
 - Added eight editable SVG door, window, staircase and room-divider modules.
 - Registered stable IDs in canonical/per-family manifests; added contact sheet and QA report.
 - XML and preview checks passed. Room fit and navigation validation remain outstanding.
+
+
+## 2026-12-10 — Home material/architecture expansion and validation refresh
+- Added 12 wall/floor surface tiles and 8 interior architecture modules; included 8 location interiors and 13 home living props in the catalogue.
+- Mini-game visual props now cover MG-01–MG-26.
+- Latest validation: 82 PNG, 5 WebP, 345 SVG, 20 WAV; 446 manifest sourceFile references with zero missing; 564 package files.
