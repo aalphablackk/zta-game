@@ -274,3 +274,9 @@
 - Added twelve editable SVG foreground props aligned to MG-01 through MG-12, with per-family and canonical manifest entries.
 - Added a contact sheet and QA report; all twelve SVGs parse and render successfully.
 - Controls, hit regions, animation, HUD, result states and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Original procedural audio starter batch
+- Added 16 original WAV assets: 12 UI/gameplay sound effects and 4 ambient beds.
+- Registered stable IDs and audio metadata in the canonical asset manifest and added a per-family manifest and QA report.
+- Automated WAV validation passed. Listening review, loop/mix quality, playback integration and accessibility remain outstanding.
