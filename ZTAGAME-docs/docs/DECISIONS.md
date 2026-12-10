@@ -167,3 +167,11 @@ Reason: wardrobe parity is a core character requirement and cosmetic choice must
 **D-049, 2026-12-10, Accepted.** ZTA's 2D scene renderer will use PixiJS 8.23.x (MIT) alongside the existing Next.js/React interface and pure TypeScript simulation engine. Krita is the primary free/open-source 2D authoring tool; Blender is optional for 2.5D asset production. No paid asset, hosted rendering or cloud service is required. React owns accessible interface controls; PixiJS owns scene presentation; engine state remains authoritative. Dependency installation, lockfile update and runtime integration must be verified before this decision is marked implemented.
 
 Reason: the current CSS/SVG room prototype cannot reach the approved illustrated visual quality or provide a sustainable sprite/scene workflow. Alternatives: continue expanding CSS geometry (rejected), or replace the application with a full 3D engine (rejected as unnecessary cost and scope for the current 2D/2.5D target). See ART_PIPELINE.md.
+
+
+### D-050 — One shared whole-game asset library
+**Decision:** ZTA uses one canonical reusable asset catalogue and manifest for all characters, clothing, furniture, props, environments, animations, effects and UI. Each asset receives a stable ID and is reused across home, locations, careers, events and mini-games. New screens must not duplicate existing art. Asset IDs are saved as data; saves never persist file paths or remote URLs.
+
+**Rationale:** consistent character identity, coherent art direction, smaller runtime footprint and cheaper expansion across the documented career/world universe.
+
+**Status:** catalogue and manifest created. Binary art production, renderer integration and visual acceptance remain outstanding. See `ART_ASSET_CATALOG.md` and `ART_PIPELINE.md`.
