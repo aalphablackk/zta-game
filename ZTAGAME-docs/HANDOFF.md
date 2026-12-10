@@ -304,3 +304,16 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - `npm run build` passed and statically prerendered `/` and `/_not-found`.
 - `npm run lint` found one Next.js rule violation from a plain anchor on the home route. Replaced it with `next/link`; re-run lint to confirm.
 - `package-lock.json` should now exist locally after npm install. Owner must commit and push it to this feature branch after pulling latest changes; do not overwrite the branch with a stale local checkout.
+
+
+## Phase 2 implementation session — 2026-12-10
+
+- Owner directed the team to pause landing-page work and focus on building the game; landing-page redesign remains isolated on its own feature branch.
+- Created `feature/phase-2-core-engine` from the Phase 1 foundation branch. No work was made on `main`.
+- Added pure TypeScript engine foundations: canonical state/types, identity and appearance model, seeded RNG, 24-hour integer-minute calendar, validated activity resolution, health/sleep recovery, explicit idempotent day transition, confidence/Insight XP, explainable readiness, capped world-only offline catch-up, versioned save validation, scene selection/outcome tiers, and three free-entry Zero Jobs.
+- Added A1 Craft & Release and A2 Performance & Stage starter mechanics, plus the Musician reference CareerPack registry and validation.
+- Character data follows `docs/CHARACTER_CUSTOMIZATION.md`: Male/Female are avatar-base choices with equal gameplay state; pronouns are independent; appearance uses stable catalogue IDs rather than arbitrary asset URLs; changing base preserves appearance selections and progression, while clearing facial hair on the Female base. Both bases currently use the same structured feature catalogue; finished illustrated character assets and the responsive creation/wardrobe UI are not yet implemented.
+- Added unit tests for the core state transitions and catalogue integrity tests. Independently inspected the two JSON catalogues: primary 344 records, 0 missing required fields/invalid mini-game refs, 0 duplicate IDs; supplemental 344 records, 64 core flags, 26 mini-game definitions, 0 invalid safe-option/approach/mini-game references.
+- Local lint, typecheck, Vitest, build and 30-day simulation have **not** yet been run on this branch. No completion or coverage claim is made.
+- Phase 2 remains IN PROGRESS. Remaining acceptance work includes formal event/requirement/reward contracts, save migrations, 30-day bot simulation, coverage target, full scene pacing/mercy/auto-resolve, A3–A11 archetypes, HustlePack validation and semantic duplicate review.
+- Next action: owner checks out this branch and runs the full local validation commands; fix any failures before continuing the Phase 2 acceptance gates.
