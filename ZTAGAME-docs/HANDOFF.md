@@ -742,3 +742,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
 - XML parsing and preview rendering passed for all twelve.
 - These are facade modules only. Interiors, wall/door/window components, collision geometry, signage, location IDs and responsive scene composition remain outstanding.
+
+
+## 45. UI state indicator starter batch — 2026-12-10
+
+- Added eight editable 512×512 SVG indicators for owned, equipped, locked, disabled, error, success, warning and loading states.
+- Registered stable IDs, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all eight in the canonical manifest.
+- XML parsing and preview rendering passed for all eight.
+- Contrast, semantic labels, non-color cues, focus behavior, reduced-motion loading and responsive placement remain outstanding; application state and announcements remain application-owned.
