@@ -273,3 +273,8 @@ Twelve editable SVG material tiles are prepared for six wall and six floor finis
 ## Home interior architecture modules — 2026-12-10
 
 Eight editable SVG interior modules are prepared for doors, windows, stairs and room division. XML validation and preview rendering pass. Room shell fit, collision/navigation, anchors, depth order and housing-tier compatibility remain outstanding.
+
+
+## Latest home/environment coverage — 2026-12-10
+
+The working package includes 13 home living props, 12 wall/floor material tiles, 8 interior architecture modules and 8 location interior plates. Mini-game visual props cover all 26 documented mechanics. Latest validation is 82 PNG, 5 WebP, 345 SVG and 20 WAV; 446 manifest sourceFile references resolve with zero missing paths; 564 package files. All remain generated-unintegrated pending manual review and runtime acceptance.
