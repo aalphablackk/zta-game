@@ -1,6 +1,6 @@
 # Home Simulation — First Playable Life Slice
 
-Status: owner-approved; starter-home engine foundation implemented on `feature/phase-2-core-engine`; visible room UI and local browser persistence remain outstanding.
+Status: owner-approved; starter-home engine, first playable room interface and browser-local save/load wiring implemented on `feature/phase-2-core-engine`; owner-side verification and full acceptance remain outstanding.
 
 ## 1. Purpose
 
@@ -12,7 +12,9 @@ The home belongs to the same simulation as the player's clock, needs, money, inv
 
 ## 2. First playable scope
 
-Build one compact starter home/room with a small set of clearly readable, interactive objects. The first slice should prove the complete loop:
+Build one compact starter home/room with a small set of clearly readable, interactive objects. The current feature-branch increment now provides the first room presentation, Male/Female avatar-base choice, five selectable objects, contextual action preview/confirmation and engine-dispatched interactions. The CSS/vector scene is prototype art direction, not final production character artwork. Browser-local persistence is wired through the versioned engine serializer; browser recovery and responsive behaviour still require owner-side verification.
+
+The first slice should prove the complete loop:
 
 1. Create a character and enter their starter home.
 2. See the character represented consistently in the room.
