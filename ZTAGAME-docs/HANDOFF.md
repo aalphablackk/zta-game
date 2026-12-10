@@ -592,3 +592,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Shells vary window scale, wall/floor finish, trim and room proportions; furniture is intentionally separate so the same bed, sofa, desk and storage assets can be reused across properties.
 - Added stable IDs, tier ordering, reuse/fallback metadata, per-family manifest, contact sheet and QA report; registered all seven in the canonical asset manifest.
 - All seven SVGs parse as XML and declare 1600×900 viewBoxes. These are empty environment shells, not fully furnished scenes or functional upgrade states. Furniture footprints, object placement, renderer mapping, responsive crop and in-game review remain outstanding.
+
+
+## 29. Mini-game foreground prop starter pack — 2026-12-10
+
+- Created twelve editable 512×512 SVG foreground props aligned one-to-one with MG-01 through MG-12: dodge barrier, rhythm note, sweet-spot target, memory tile board, dialogue choice cards, racing kart, boxing gloves, cooking pan, repair toolkit, tension spring, search magnifier and choice signpost.
+- Added stable IDs, anchors, provenance and reuse metadata in a per-family manifest; registered all twelve in the canonical manifest.
+- All twelve SVGs parse and render successfully; contact sheet and QA report included.
+- These are foreground prop sprites only. Interaction hit areas, mechanic-specific controls, animations, HUD, result states and engine mapping remain outstanding.
