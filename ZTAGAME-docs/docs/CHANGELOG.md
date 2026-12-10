@@ -225,3 +225,9 @@
 
 
 - Derived eight 256×256 transparent portrait crops from the player base sprites for selector/profile/social-list reuse; registered their stable IDs and `derivedFrom` links in the canonical manifest. They do not count as additional character identities.
+
+
+## 2026-12-10 — NPC portrait starter batch
+- Prepared eight transparent 384×384 NPC portrait assets with stable IDs, a batch manifest, contact sheet and QA report.
+- Registered the batch in the canonical asset manifest for dialogue, relationships, career scenes and events.
+- These are supporting-cast portrait starters only; the full named NPC cast, full-body sprites, expression sets, runtime integration and manual visual approval remain outstanding.
