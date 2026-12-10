@@ -160,3 +160,12 @@
 - Preserved engine ownership of object interactions: selected actions still resolve through `interactWithHome`, and browser-local versioned save/load remains in place. No new gameplay effects were invented.
 - The environment and avatar remain CSS/SVG prototype artwork, not final illustrated production assets. The redesign is a visual implementation increment, not a claim of pixel-perfect PDF parity or completed gameplay.
 - Owner must pull and run lint, typecheck, tests and production build, then inspect 320/390/tablet/desktop layouts and all five connected object interactions before acceptance.
+
+
+## 2026-12-10 — Visual QA correction after owner screenshot
+- Reviewed the owner's 1174×796 browser screenshot against pages 2–4 of the canonical visual PDF. The previous life-hub pass did not meet the approved art direction: the avatar was too rudimentary, furniture sat at inconsistent heights, the room read as flat CSS shapes, HUD meters were not visibly rendering as full-width bars, and several labels were too small.
+- Replaced the basic avatar paths with a more detailed inline SVG character treatment, including skin/clothing shading, facial features, separate Male afro and Female braid silhouettes, hoodie folds and footwear. This is an interim vector illustration, not final production character art or a layered animation rig.
+- Corrected desktop furniture anchors so the bed, sofa, wardrobe, desk and computer align to a shared floor plane; increased avatar scale and adjusted scene framing.
+- Improved HUD meter rendering and raised label/action typography for readability. Added responsive overrides to preserve the composition on narrow screens.
+- These are visual QA corrections, not an acceptance claim. The room remains below the PDF's illustrated concept-art quality and requires a dedicated asset-production pass, final placement tuning and owner review.
+- Documentation remains actively maintained: this finding and its limitations are recorded in HANDOFF and CHANGELOG; VISUALS remains the canonical implementation specification.
