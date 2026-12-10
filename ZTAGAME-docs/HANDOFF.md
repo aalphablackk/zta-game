@@ -632,3 +632,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Added stable IDs, archetype mapping, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report; registered all eleven in the canonical manifest.
 - XML parsing and PNG preview rendering passed for all eleven props.
 - These are starter scene props, not complete career visual kits. Additional role-specific props, scene layouts, animations, character actions, interaction hit areas and engine mappings remain outstanding.
+
+
+## 34. Character hair and expression layer starter batch — 2026-12-10
+
+- Created sixteen editable 512×512 SVG character layers: eight hair/headwear silhouettes (short curls, afro, braids, locs, bun, fade, waves and headwrap) plus eight facial expression overlays (neutral, happy, sad, angry, surprised, thinking, tired and excited).
+- Added per-family manifests, contact sheets, stable IDs and reuse/provenance metadata; registered all sixteen IDs in the canonical manifest.
+- XML parsing and PNG preview rendering passed for all sixteen SVGs.
+- These are modular visual layers, not fitted character rigs. Face geometry/anchor calibration, occlusion, parity across avatar bases and in-game review remain outstanding.
