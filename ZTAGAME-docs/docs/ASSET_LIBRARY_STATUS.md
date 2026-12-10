@@ -150,3 +150,8 @@ Twelve editable SVG UI frame skins are prepared for panels, modals, buttons, tab
 ## NPC cast portrait expansion — 2026-12-10
 
 Twelve additional editable SVG NPC portrait illustrations are prepared for supporting roles. Combined with the earlier eight raster NPC portraits, the working library contains twenty portrait assets, not twenty complete NPC characters. Style normalization, named identity/relationship data, full-body art, expressions/animations and runtime integration remain outstanding.
+
+
+## NPC roster index — 2026-12-10
+
+The package now indexes twenty NPC portrait assets against twenty provisional role slots. This is not a completed 20-character cast: full profiles, schedules, locations, relationships, memories, availability, story flags, full-body sprites, expression/animation and visual style normalization remain outstanding.
