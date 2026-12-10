@@ -150,3 +150,13 @@
 - Deferred browser hydration and save-status state updates to microtasks to avoid synchronous state updates inside React effects; no lint suppression was added.
 - Added subtle room lighting/depth and clearer selected-object feedback while preserving keyboard focus visibility and reduced-motion support.
 - These fixes are committed but not yet owner-verified. Re-run lint, typecheck, tests and build, then inspect object placement at desktop and mobile widths. The cross-origin HMR warning only concerns accessing the dev server through the LAN IP; localhost remains the preferred local QA URL unless LAN testing is needed.
+
+
+## 2026-12-10 — Illustrated starter-home life-hub redesign
+- Reframed the first playable room as the entry location inside ZTA's life-hub experience, rather than a standalone dark dashboard with a room illustration.
+- Reworked the in-game shell around the canonical PDF visual language: charcoal/navy surfaces, luminous teal active states, violet secondary accents, amber opportunity accents, compact status HUD, illustrated environment composition, and game navigation.
+- Added layered room-scene details (window light, skyline, posters, shelf, plants, floor lamp, rug and floor treatment) while retaining the existing interactive furniture and avatar layer.
+- Added a desktop navigation rail and responsive mobile bottom navigation. Only Home is enabled; Day, Career, People, Inventory and More are explicitly disabled with future-update explanations until their screens are genuinely implemented.
+- Preserved engine ownership of object interactions: selected actions still resolve through `interactWithHome`, and browser-local versioned save/load remains in place. No new gameplay effects were invented.
+- The environment and avatar remain CSS/SVG prototype artwork, not final illustrated production assets. The redesign is a visual implementation increment, not a claim of pixel-perfect PDF parity or completed gameplay.
+- Owner must pull and run lint, typecheck, tests and production build, then inspect 320/390/tablet/desktop layouts and all five connected object interactions before acceptance.
