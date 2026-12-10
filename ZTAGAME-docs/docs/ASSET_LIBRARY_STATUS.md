@@ -68,3 +68,8 @@ Eight 384×384 transparent NPC portrait starters are prepared in the working pac
 ## Environment and gameplay icon batch — 2026-12-10
 
 Four 16:9 WebP scene plates are prepared for a residential street, music studio, public library and modern gym. Thirty-one 256×256 project-authored SVG icons cover all twelve named mini-game mechanic IDs, eleven career archetypes and eight VFX/feedback states. Per-family manifests and QA notes are included in the working package. The canonical manifest registers both batches. Binary files are not yet committed or loaded in the runtime; manual visual review and in-game acceptance remain outstanding.
+
+
+## Career props, inventory and life-system icon batch — 2026-12-10
+
+Thirty-three project-authored SVG icons are prepared: eleven career props, sixteen inventory objects and six life-system symbols. The batch is registered in the canonical manifest and has its own per-family manifest. These icons are generated-unintegrated; engine/item ID mapping, accessible contrast review, runtime loading and in-game approval remain outstanding.
