@@ -155,3 +155,8 @@ Twelve additional editable SVG NPC portrait illustrations are prepared for suppo
 ## NPC roster index — 2026-12-10
 
 The package now indexes twenty NPC portrait assets against twenty provisional role slots. This is not a completed 20-character cast: full profiles, schedules, locations, relationships, memories, availability, story flags, full-body sprites, expression/animation and visual style normalization remain outstanding.
+
+
+## Career wardrobe gear batch — 2026-12-10
+
+Twelve editable SVG career outfit overlays are prepared for business, lab, chef, mechanic, fitness, stage, service, public service, graduation, creator, racing and healthcare roles. XML validation and preview rendering pass. These are not rig-fitted; avatar sizing, parity, clipping, layer order and in-game validation remain outstanding.
