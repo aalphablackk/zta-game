@@ -349,3 +349,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Confirmed and registered visual prop assets for all 26 documented mini-game mechanics (MG-01–MG-26), using exact names from MINIGAMES.md.
 - Current validation: 82 PNG, 5 WebP, 325 SVG, 20 WAV; 426 sourceFile references resolve with zero missing paths; 538 package files.
 - Not complete: playable family engines, accessible controls, deterministic scoring, outcomes and runtime integration.
+
+
+### 2026-12-10 — home wall and floor material tiles
+- Added twelve editable 512×512 SVG wall/floor material tiles with stable IDs.
+- Added per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- XML parsing and preview rendering passed.
+- Not complete: seamless tiling, multi-scale behavior, room lighting/shadows, perspective and upgrade mapping.
