@@ -112,3 +112,10 @@
 - Re-sequenced the next implementation milestone so home and everyday life are proven alongside the core engine before the musician career becomes the only playable loop.
 - Kept the first scope constrained: one room and a small set of functional objects; free-form construction, full household simulation, large properties and 3D remain deferred.
 - No home engine code or rendered gameplay scene has been implemented by this documentation update.
+
+## 2026-12-10 — Starter home engine foundation
+- Added typed home/property state to the player save model and initialised a starter room with a bed, wardrobe, desk, computer and sofa.
+- Added a pure TypeScript home interaction module with contextual actions for rest, outfit changes, study, writing, learning, music creation and relaxation.
+- Connected timed home activities to the existing activity engine so time, energy, fatigue and skill XP use the established rules.
+- Added home-state validation to save loading and focused tests for starter objects, actions, time/state effects, invalid interactions and save round-trips.
+- Implementation remains engine-only: no rendered room, furniture art, UI action panel or visual avatar scene has been built yet.
