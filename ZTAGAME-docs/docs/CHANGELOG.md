@@ -322,3 +322,8 @@
 - Added fifteen editable SVG sprites with three visual tiers for computer setup, kitchen, bathroom, entertainment and lighting/decor.
 - Registered stable IDs and tier order in the canonical manifest; added per-family manifest, contact sheet and QA report.
 - XML and preview checks passed. Engine mapping, placement compatibility and in-game validation remain outstanding.
+
+
+## 2026-12-10 — UI frame starter batch
+- Added twelve editable SVG UI frame skins with stable IDs, canonical/per-family manifest entries, contact sheet and QA report.
+- XML parsing and preview rendering passed. Responsive scaling and interactive/accessibility states remain application-owned.
