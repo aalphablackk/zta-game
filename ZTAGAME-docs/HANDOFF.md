@@ -518,3 +518,13 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Extended `ART_ASSET_CATALOG.md` with explicit housing tiers, three-tier furniture upgrades, functional technology/career upgrades, visible upgrade states and stable ID examples.
 - Extended `src/content/assets/manifest.json` with 14 planned upgrade families and the upgrade asset contract.
 - **Not complete:** concept boards are flattened references, not finished independent sprite files or working screens. Full art extraction, clean alpha, production animation atlases, registry entries, renderer integration, engine-linked upgrade behaviour and visual QA remain outstanding.
+
+
+## 21. Player base sprite production checkpoint — 2026-12-10
+
+- Created eight individual full-body player base illustrations in the working asset package: four male-presenting and four female-presenting visual presets.
+- Each export is a 512×768 transparent RGBA PNG with bottom-centre anchor metadata, stable IDs, a contact sheet, source sheet and QA report.
+- The first automated cutout attempt was rejected because its background fringe was not acceptable. The retained exports use a refined foreground mask; transparent corners and dimensions were checked. Hair, hand, shoe and clothing edges still require manual native-size review.
+- These are static visual bases only. Outfits are baked into the art; separate wardrobe layers, modular skin/face/hair customisation, NPC identities, rigs and directional animation atlases remain outstanding.
+- Working files are prepared locally and are **not yet committed as binary assets**. Do not claim renderer integration or production acceptance.
+- Current branch remains `feature/phase-2-core-engine`; no main/master changes.
