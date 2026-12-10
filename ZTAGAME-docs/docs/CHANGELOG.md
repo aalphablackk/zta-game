@@ -256,3 +256,9 @@
 - Added 16 independent transparent wardrobe sprites across tops, outerwear, bottoms, footwear and accessories.
 - Registered stable IDs and slot metadata in the canonical asset manifest and added a per-family manifest, source sheet, contact sheet and QA report.
 - Automated PNG/alpha checks passed. Avatar fit, layering, compatibility, visual review and runtime integration remain outstanding.
+
+
+## 2026-12-10 — Mini-game scene background starter pack
+- Added twelve editable 1600×900 SVG backgrounds aligned to the twelve named mini-game mechanics (MG-01–MG-12).
+- Registered stable IDs and mechanic-family metadata in the canonical manifest; added a per-family manifest, contact sheet and QA report.
+- All twelve SVGs parse and render successfully. Foreground assets, HUD, results, accessibility, mobile safe-zone checks and runtime integration remain outstanding.
