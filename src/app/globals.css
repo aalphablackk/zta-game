@@ -183,3 +183,13 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+.action-button.action-selected { border-color: rgba(215,255,117,.72); background: rgba(215,255,117,.075); }
+.action-preview { display: grid; gap: 10px; margin-top: 15px; padding: 14px; border: 1px solid rgba(215,255,117,.22); border-radius: 11px; background: rgba(215,255,117,.045); }
+.preview-title { color: var(--accent); font-size: .58rem; font-weight: 750; letter-spacing: .16em; }
+.action-preview > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .7rem; }
+.action-preview > div strong { color: var(--foreground); font-size: .68rem; font-weight: 650; text-align: right; }
+.confirm-action { display: flex; align-items: center; justify-content: space-between; min-height: 42px; margin-top: 4px; padding: 0 13px; border: 0; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-size: .72rem; font-weight: 750; cursor: pointer; }
+.confirm-action:hover { filter: brightness(1.06); }
+.save-error { color: #ffb0a2; }
+.save-error i { background: #ff8f7d; box-shadow: 0 0 10px rgba(255,143,125,.45); }
