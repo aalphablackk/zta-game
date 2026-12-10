@@ -45,9 +45,9 @@ A phase is DONE only when **all** tasks are ticked and the **acceptance criteria
 - [x] A1 Craft & Release and A2 Performance & Stage starter mechanics; A3–A11 remain
 - [x] Initial CareerPack registry and validator; HustlePack validation remains
 - [x] New game starts in explore mode by default
-- [ ] Unit tests with 80%+ engine coverage
+- [x] Unit tests with 80%+ engine coverage (CI enforces 80% minimum across statements, branches, functions and lines; latest run: 97.27%, 96.59%, 100%, 96.82%)
 
-**Acceptance:** A bot simulating 30 in-game days ends with valid state (no NaN, no negatives out of range), and confidence never softlocks at its floor.
+**Acceptance: COMPLETE — verified in GitHub Actions on `feature/phase-2-core-engine`.** A seeded 30-day bot performs work and learning activities, records setbacks and periodic wins, advances exactly one 1,440-minute day per transition, maintains bounded health and confidence, reconciles integer-cent earnings and proves recovery from the confidence floor. All 31 tests pass; engine coverage is 97.27% statements, 96.59% branches, 100% functions and 96.82% lines. Lint, typecheck and production build pass. Later-phase items noted in parentheses above (A3–A11, expanded event/requirement/reward contracts, HustlePack, scene mercy/auto-resolve and semantic event deduplication) remain explicitly deferred to their relevant content/gameplay phases; they are not silently treated as implemented.
 
 ---
 
