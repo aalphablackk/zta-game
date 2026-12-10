@@ -312,3 +312,10 @@ The roadmap contains the detailed tasks and acceptance criteria. Do not mark a p
 - The illustration is an original inline SVG/CSS composition, not a production character asset. Gameplay systems remain unimplemented; the page labels the project as in development.
 - Work is isolated on `feature/landing-page-experience-redesign`; it does not modify `main` or the Phase 1 foundation branch.
 - Owner must pull this branch and run lint, typecheck, tests and static build before updating the Firebase preview.
+
+
+### Landing page art-direction revision — 2026-12-10
+- Reviewed current game-site patterns and the canonical ZTA visual direction. Replaced the previous pseudo-cinematic vector character and floating UI treatment with a restrained editorial game identity: oversized title typography, clear in-development status, a daily-life narrative sequence, concise life-path sections and strong negative space.
+- Avoids invented gameplay screenshots, fake platform/store CTAs, fabricated social proof and generic SaaS conversion language. The page describes the intended experience without claiming playable features exist.
+- Mobile layout collapses the editorial sequence into a vertical reading flow; reduced-motion and visible keyboard focus are retained.
+- Work is isolated on `feature/landing-page-art-direction`; `main` and the foundation branch remain untouched. Local lint, typecheck, tests and static build have not yet been run for this revision.
