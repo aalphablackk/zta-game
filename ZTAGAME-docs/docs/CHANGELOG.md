@@ -104,3 +104,11 @@
 - Added three free-entry Zero Jobs, A1 Craft & Release and A2 Performance & Stage, plus the initial Musician career pack registry.
 - Added tests for core invariants and both authored event catalogues. Direct catalogue inspection: 344 primary entries with unique IDs and valid required references; 344 supplemental entries, 64 core flags and 26 mini-game definitions.
 - Implementation is on `feature/phase-2-core-engine`; no landing-page changes or `main` changes. Local verification is pending. Phase 2 is in progress, not complete.
+
+
+## 2026-12-10 — Home simulation promoted into first playable slice
+- Added `docs/HOME_SIMULATION.md` defining the starter home as a persistent, interactive gameplay location rather than a static dashboard or late housing feature.
+- Accepted D-046: the first playable life slice must include a visible avatar, starter room, contextual object interactions, meaningful time/state changes, local persistence and a viable home-only play session.
+- Re-sequenced the next implementation milestone so home and everyday life are proven alongside the core engine before the musician career becomes the only playable loop.
+- Kept the first scope constrained: one room and a small set of functional objects; free-form construction, full household simulation, large properties and 3D remain deferred.
+- No home engine code or rendered gameplay scene has been implemented by this documentation update.
