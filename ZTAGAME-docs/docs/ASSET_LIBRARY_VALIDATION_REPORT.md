@@ -10,7 +10,7 @@ Status: partial generated library; not final; not runtime-integrated.
 - 216 SVG files parsed as XML successfully.
 - 16 WAV files passed header/sample checks (mono, 22.05 kHz, 16-bit PCM, non-empty).
 - 313 manifest `sourceFile` references checked; zero missing files.
-- 392 files in the working package, including artwork, source sheets, previews, manifests, documentation and QA notes.
+- 393 files in the working package, including artwork, source sheets, previews, manifests, documentation and QA notes.
 
 ## Qualification
 These are automated file/structure checks only. They do not prove artistic quality, clean edges at native size, character rig fit, correct in-game scale, placement compatibility, accessibility, audio mix quality, runtime loading or engine behavior. Generated assets remain `generated-unintegrated` until manual and runtime acceptance gates pass.
