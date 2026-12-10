@@ -310,3 +310,8 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered all thirteen in the canonical manifest.
 - XML parsing and PNG preview rendering passed.
 - Not complete: perspective normalization, footprints, scale/anchors, occlusion, hit areas, housing-tier placement and runtime review.
+
+
+### 2026-12-10 — provenance and licensing register
+- Added a provenance/licensing register and distribution guardrails for generated artwork, authored SVGs, procedural audio and supplied reference material.
+- External commercial release still requires terms review; no legal clearance is claimed.
