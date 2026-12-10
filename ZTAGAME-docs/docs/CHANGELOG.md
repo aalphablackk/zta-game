@@ -1,3 +1,10 @@
+## 2026-12-10 — Phase 2.5 visual integration handoff and acceptance tracking
+- Re-verified the active branch as `feature/phase-2-visual-asset-integration` at `612e8e5b87cd16cb5391e5394bf8001498db0a09` before this documentation commit.
+- Clarified that the existing starter-room integration is DOM/React-based and transitional; PixiJS is not yet installed in the current package manifest or lockfile.
+- Added a phase tracker and visual QA evidence log so renderer implementation, engine interaction wiring, fallback, accessibility, responsive checks and manual browser review cannot be conflated with asset-library delivery.
+- Updated the handoff and art pipeline to reflect the actual branch, repository asset state and current verification limits.
+- No source runtime behavior changed in this documentation-only checkpoint. No local npm install, tests, build or browser QA were run in this session because no project shell/Node runtime is connected.
+
 ## 2026-12-10 — Phase 2 core-engine acceptance completed
 - Strengthened the seeded 30-day simulation bot to exercise daily work, learning, skill growth, integer-cent income, setbacks, periodic wins, sleep recovery and bounded-state invariants.
 - Added engine boundary tests for identity/appearance validation, scene selection/outcomes, RNG ranges, day transitions, sleep, offline catch-up, save validation and career archetype lifecycles.

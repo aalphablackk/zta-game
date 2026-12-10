@@ -149,3 +149,12 @@ A sprite atlas must include a machine-readable manifest with frame bounds, ancho
 The whole-game asset scope is now catalogued in `ART_ASSET_CATALOG.md`, with a machine-readable planning manifest at `src/content/assets/manifest.json`. These are the source of truth for stable asset IDs, reuse families, animation vocabulary, career archetypes, scene families, metadata and production status. Add new asset IDs there before producing artwork. Do not create screen-specific duplicates of existing assets.
 
 The manifest is a planning catalogue. It deliberately does not pretend that ungenerated artwork files exist. The first complete production pack must establish the shared character rig and Male/Female parity, starter wardrobe, environment plate, five independent furniture sprites, atlas metadata and runtime validation. Subsequent packs reuse the same art bible and rig.
+
+
+## 10. Verified runtime status — 2026-12-10
+
+The current feature branch has the starter-room background, four furniture sprite paths, and male/female base sprite paths registered in `src/content/assets.ts`; the React scene renders these through DOM `img` elements and CSS positioning in `src/app/game-client.tsx`. This is a useful first visual slice, but it is not the A3 PixiJS scene milestone.
+
+The repository's current `package.json` and `package-lock.json` do not contain PixiJS. The next implementation gate is to install the selected PixiJS 8.23.x release with npm in a real Node 22.13+ checkout and commit the actual generated lockfile. Never fabricate lockfile metadata. After installation, implement the renderer behind the documented React/engine boundary, add tests and a non-WebGL fallback, then run CI and browser acceptance.
+
+The full public asset library is present in the repository, but generated/unreviewed assets must remain labelled as such until their visual quality, metadata, anchors, hit areas and gameplay wiring are accepted. Refer to `PHASE_TRACKER.md` and `VISUAL_QA_REPORT.md` for the evidence-based status.

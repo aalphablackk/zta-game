@@ -1,7 +1,20 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-10 — interior asset library expansion; generated assets remain unintegrated pending review.
+> Last updated: 2026-12-10 — Phase 2.5 visual integration handoff refreshed; PixiJS runtime is still pending.
+
+## CURRENT VERIFIED WORKING STATE — 2026-12-10
+
+- Active implementation branch: `feature/phase-2-visual-asset-integration`.
+- Verified HEAD before this documentation update: `612e8e5b87cd16cb5391e5394bf8001498db0a09`.
+- The initial starter-room art integration is present in `src/app/game-client.tsx` and `src/content/assets.ts`. This is a transitional DOM/React scene, not the PixiJS renderer.
+- The repository contains the shared asset library under `public/assets/`; do not describe the complete asset library as fully integrated into gameplay.
+- `package.json` and `package-lock.json` currently do not include PixiJS. Do not add a hand-authored or guessed lockfile entry. Install PixiJS 8.23.x using npm in a real Node 22.13+ checkout, commit the generated lockfile, and verify CI before marking the dependency installed.
+- The latest recorded CI run for the pre-update HEAD passed lint, typecheck, tests, coverage and production build. This does not verify changes made after that run.
+- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion and renderer-failure fallback remain open.
+- Keep the existing pure engine, save key/schema, local-save serializer, React HUD/action panel and object/action IDs authoritative. Do not move simulation logic into Pixi.
+- PR #1 remains draft and unmerged. Do not merge without explicit owner approval.
+- The GitHub connector can update repository files but this session has no connected project shell/Node runtime. Therefore no honest npm install, local test, screenshot, or browser QA can be claimed from this session. Resume those steps in a real checkout or connected development environment.
 
 ## 0. Instructions for the next contributor
 
@@ -19,6 +32,10 @@
 - This artwork is **generated, unintegrated source art**, not proof that the runtime art pipeline is complete. It has not yet been reviewed in-game, connected to engine object IDs, or validated across responsive scene sizes.
 - Production character bases/rigs, NPC identity library, layered clothing, walk/use animation atlases, full environment set, and minigame/effect/UI production atlases remain outstanding. Do not mark these complete or create fake completion counts.
 - See `docs/ASSET_LIBRARY_STATUS.md`, `docs/ART_PIPELINE.md`, `docs/ASSET_PRODUCTION_PROGRESS.md` and `public/assets/home/generated-object-manifest.json` in the delivered asset package for the current batch.
+
+## 0B. Phase 2.5 visual integration status
+
+See `docs/PHASE_TRACKER.md` and `docs/VISUAL_QA_REPORT.md` for the current acceptance checklist and evidence. The latest repo state supersedes older handoff paragraphs that describe the asset pack as uncommitted or the core-engine branch as the active visual branch.
 
 ## 1. Project purpose
 
