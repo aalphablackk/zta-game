@@ -245,3 +245,9 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, per-family manifest, contact sheet and QA report; registered all twenty in the canonical manifest.
 - XML parsing and preview rendering passed for all twenty.
 - Not complete: scene scale/anchors, occlusion, local IDs, hit areas, placement and runtime integration.
+
+
+### 2026-12-10 — v4 package reference audit
+- Parsed 26 JSON files and checked 312 referenced paths; zero missing references.
+- Corrected the player idle/walk atlas paths and added a structural audit report.
+- ZIP integrity passed. Manual visual/audio review and runtime integration remain outstanding.
