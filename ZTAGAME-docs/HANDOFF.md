@@ -908,3 +908,11 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Fixed the expanded background manifest paths to resolve under `public/assets`, updated its count to 26, and registered all fourteen new IDs in the canonical asset manifest.
 - Combined mini-game visual coverage now includes 26 backgrounds and 26 foreground props.
 - XML parsing and preview rendering pass. These are visual assets only; the seven family engines, controls, accessible alternatives, deterministic scoring, outcomes and runtime behavior remain separate implementation work.
+
+
+## 61. Final mini-game manifest correction and package validation — 2026-12-10
+
+- Corrected the expanded MG-13–MG-26 background manifest paths to `public/assets/minigames/backgrounds/...` and set the background family count to 26.
+- Registered all fourteen expanded background IDs in the canonical asset manifest; combined mini-game coverage is now 26 backgrounds and 26 foreground props.
+- Latest validation: 82 PNG, 5 WebP, 395 SVG, 20 WAV; 557 manifest sourceFile references resolve with zero missing paths; 626 package files total.
+- Mini-game visual coverage does not imply playable mechanics, family engines, controls, accessibility, scoring or outcome behavior.
