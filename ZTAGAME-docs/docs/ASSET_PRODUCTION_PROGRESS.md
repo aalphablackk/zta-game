@@ -130,3 +130,10 @@ For every future session, record date, branch/commit, files changed, asset IDs/f
 - Added stable IDs, tier ordering, per-family manifest, contact sheet and QA report; registered all seven in the canonical asset manifest.
 - Automated checks passed: all seven SVGs parse and render to preview images.
 - Not complete: furniture placement/footprints, lighting/time variants, upgrade state mapping, responsive crop and runtime integration.
+
+
+### 2026-12-10 — mini-game foreground prop starter pack
+- Created twelve editable 512×512 SVG foreground props aligned one-to-one to MG-01 through MG-12.
+- Added stable IDs, per-family manifest, contact sheet and QA report; registered all twelve in the canonical manifest.
+- Automated checks passed: XML parsing and preview rendering for all twelve props.
+- Not complete: interactive controls/hit regions, animations, HUD, result states, accessibility and engine mapping.
