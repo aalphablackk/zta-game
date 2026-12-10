@@ -249,3 +249,8 @@ Added 13 home living furniture objects and 8 location interior plates. Current w
 ## Home living/dining/workstation prop batch — 2026-12-10
 
 Thirteen editable SVG home props are prepared for dining, bedside, workstation, storage and living-room use. XML validation and preview rendering pass. Footprints, anchors, depth order, hit areas and placement across housing tiers remain outstanding.
+
+
+## Expanded mini-game props — MG-13 to MG-26 — 2026-12-10
+
+Fourteen editable SVG mechanic props are prepared for the supplemental types explicitly listed in MINIGAMES.md (MG-13–MG-26). XML validation and preview rendering pass. These are presentation assets only; family engines, accessible controls, deterministic scoring, outcomes and runtime integration remain outstanding.
