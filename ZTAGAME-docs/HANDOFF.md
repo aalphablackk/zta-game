@@ -727,3 +727,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Registered stable IDs, anchors, reuse/provenance metadata, per-family manifest, contact sheet and QA report in the working package; registered all twenty in the canonical manifest.
 - XML parsing and preview rendering passed for all twenty.
 - Scene scale, anchors, occlusion, local location IDs, interaction hit areas and in-game placement remain outstanding. These are props, not complete location scenes or functional services.
+
+
+## 35. v4 package reference audit — 2026-12-10
+
+- Ran a structural audit across all package JSON manifests: 26 JSON files parsed, 312 asset/document references checked and zero missing references after correcting the new idle/walk atlas paths.
+- Added `docs/ASSET_PACKAGE_REFERENCE_AUDIT.md` to the package.
+- ZIP integrity passed. This is a path/schema check only; visual, audio and runtime acceptance remain separate gates.
