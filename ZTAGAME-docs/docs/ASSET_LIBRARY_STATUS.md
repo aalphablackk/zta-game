@@ -63,3 +63,8 @@ The player-base batch also includes eight 256×256 portrait crops derived from t
 ## NPC portrait starter batch — 2026-12-10
 
 Eight 384×384 transparent NPC portrait starters are prepared in the working package and registered in the canonical manifest. They cover professional mentor, creative partner, elder craftsman, athlete competitor, medical professional, creator/musician, community leader and elder community mentor roles. This is not the full 20–30 important NPC cast. Full-body sprites, relationship identity mapping, expression sets, binary repository commit and renderer integration remain outstanding.
+
+
+## Environment and gameplay icon batch — 2026-12-10
+
+Four 16:9 WebP scene plates are prepared for a residential street, music studio, public library and modern gym. Thirty-one 256×256 project-authored SVG icons cover all twelve named mini-game mechanic IDs, eleven career archetypes and eight VFX/feedback states. Per-family manifests and QA notes are included in the working package. The canonical manifest registers both batches. Binary files are not yet committed or loaded in the runtime; manual visual review and in-game acceptance remain outstanding.
