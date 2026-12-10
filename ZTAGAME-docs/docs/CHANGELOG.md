@@ -333,3 +333,8 @@
 - Added twelve editable SVG NPC portrait illustrations for additional supporting roles and registered them in the canonical manifest.
 - Added per-family manifest, contact sheet and QA report; XML and preview checks passed.
 - Combined portrait asset count is twenty, but this does not represent twenty complete NPC characters; identity data, full-body art and runtime integration remain outstanding.
+
+
+## 2026-12-10 — NPC roster completeness index
+- Added a twenty-slot NPC portrait roster index and registered it in the canonical manifest.
+- Added explicit completeness guardrails for missing identity/profile/schedule/relationship data, full-body art and animation; portraits are not counted as completed NPCs.
