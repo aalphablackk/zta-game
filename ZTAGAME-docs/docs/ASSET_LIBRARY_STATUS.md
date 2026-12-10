@@ -58,3 +58,8 @@ Do not count promotional concept boards as assets, and do not infer completion f
 
 
 The player-base batch also includes eight 256×256 portrait crops derived from those same eight identities for selector/profile/social-list reuse. They are derivative presentation assets and must not be counted as additional characters.
+
+
+## NPC portrait starter batch — 2026-12-10
+
+Eight 384×384 transparent NPC portrait starters are prepared in the working package and registered in the canonical manifest. They cover professional mentor, creative partner, elder craftsman, athlete competitor, medical professional, creator/musician, community leader and elder community mentor roles. This is not the full 20–30 important NPC cast. Full-body sprites, relationship identity mapping, expression sets, binary repository commit and renderer integration remain outstanding.
