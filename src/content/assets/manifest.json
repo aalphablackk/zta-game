@@ -6803,5 +6803,327 @@
     "preview": "scene-ui-contact-sheet.jpg",
     "qaReport": "docs/SCENE_UI_QA.md",
     "notes": "Scene intro, readiness, choice, safe option, minigame HUD, outcome, lesson and aftermath visual skins. Engine state and accessible controls remain application-owned."
+  },
+  "homeLivingFurniture": [
+    {
+      "id": "home-dining-table-v01",
+      "title": "Dining Table",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-dining-table-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-dining-chair-v01",
+      "title": "Dining Chair",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-dining-chair-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-nightstand-v01",
+      "title": "Bedside Nightstand",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-nightstand-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-bedside-lamp-v01",
+      "title": "Bedside Lamp",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-bedside-lamp-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-desk-chair-v01",
+      "title": "Ergonomic Desk Chair",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-desk-chair-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-laptop-v01",
+      "title": "Laptop Computer",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-laptop-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-desktop-monitor-v01",
+      "title": "Desktop Monitor",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-desktop-monitor-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-keyboard-v01",
+      "title": "Computer Keyboard",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-keyboard-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-mouse-v01",
+      "title": "Wireless Mouse",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-mouse-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-bookshelf-v01",
+      "title": "Bookshelf",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-bookshelf-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-coffee-table-v01",
+      "title": "Coffee Table",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-coffee-table-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-armchair-v01",
+      "title": "Accent Armchair",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-armchair-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    },
+    {
+      "id": "home-wall-clock-v01",
+      "title": "Wall Clock",
+      "category": "home-furniture",
+      "sourceFile": "public/assets/home/furniture/living/home-wall-clock-v01.svg",
+      "format": "svg",
+      "width": 512,
+      "height": 512,
+      "alpha": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "scaleClass": "home-interior-object",
+      "provenance": "Project-authored original SVG vector illustration",
+      "licence": "project-authored-original-art",
+      "reuse": [
+        "home-simulation",
+        "property-preview",
+        "inventory-catalogue"
+      ],
+      "status": "generated-unintegrated",
+      "fallback": "generic-home-object"
+    }
+  ],
+  "homeLivingFurnitureBatch": {
+    "date": "2026-12-10",
+    "status": "generated-unintegrated",
+    "count": 13,
+    "manifest": "public/assets/home/furniture/living/manifest.json",
+    "preview": "home-living-prop-contact-sheet.jpg",
+    "notes": "Dining, bedside, desk, computing, storage and living-room objects; object placement, depth ordering and scene scale require runtime validation."
   }
 }
