@@ -18,12 +18,15 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
  useEffect(()=>{selectedIdRef.current=selectedId;},[selectedId]);
  useEffect(()=>{
   let cancelled=false;let app:Application|undefined;let observer:ResizeObserver|undefined;
+  let initialized=false;let destroyed=false;
+  const destroyApp=()=>{if(!initialized||destroyed||!app)return;destroyed=true;app.destroy(true,{children:true,texture:false,textureSource:false});};
   const root=host.current;if(!root)return;
   const start=async()=>{
    const instance=new Application();app=instance;
    try{
     await instance.init({background:"#202a34",backgroundAlpha:0,antialias:true,autoDensity:true,resolution:Math.min(window.devicePixelRatio||1,2),preference:"webgl",width:root.clientWidth||800,height:root.clientHeight||450});
-    if(cancelled){instance.destroy(true,{children:true,texture:false,textureSource:false});return;}
+    initialized=true;
+    if(cancelled){destroyApp();return;}
     instance.canvas.style.width="100%";instance.canvas.style.height="100%";instance.canvas.setAttribute("aria-hidden","true");root.appendChild(instance.canvas);
     const stage=new Container();stage.sortableChildren=true;instance.stage.addChild(stage);
     const [room,male,female,...textures]=await Promise.all([Assets.load(HOME_SCENE_ASSETS.room),Assets.load(PLAYER_BASE_ASSETS.male),Assets.load(PLAYER_BASE_ASSETS.female),...Object.values(HOME_OBJECT_ASSET_BY_INSTANCE).map(url=>Assets.load(url))]);
@@ -59,11 +62,11 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     observer=new ResizeObserver(resize);observer.observe(root);resize();
     onReadyChange(true);
    }catch{
-    root.dataset.renderer="fallback";onReadyChange(false);instance.destroy(true,{children:true,texture:false,textureSource:false});
+    root.dataset.renderer="fallback";onReadyChange(false);destroyApp();
    }
   };
   void start();
-  return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;app?.destroy(true,{children:true,texture:false,textureSource:false});onReadyChange(false);};
+  return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;destroyApp();onReadyChange(false);};
  },[objects,avatarBase,onSelectObject,onReadyChange]);
  return <div className="pixi-home-scene">
   <div ref={host} className="pixi-home-canvas" aria-label="Interactive starter room"/>
