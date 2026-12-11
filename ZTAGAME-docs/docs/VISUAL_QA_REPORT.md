@@ -37,3 +37,9 @@ The repository contains an initial functional DOM-based starter-room art integra
 ## Environment limitation
 
 This review used the GitHub repository connector only. It did not have a checked-out working tree, Node/npm shell or browser session. No dependency installation, local test run, production build, screenshot capture or manual browser QA was performed as part of this review.
+
+## 2026-12-11 — Pixi scene review follow-up
+
+- Code review identified that selection outlines were inserted beneath sprites, which could hide the highlight, and the hidden DOM fallback also meant object-name labels were not visible after Pixi became ready.
+- The renderer now places the selection outline above each object sprite and renders object-name labels directly in Pixi, with the label included in the hit region.
+- Automated CI verifies compilation and existing tests only. These fixes still require owner/browser confirmation at the listed viewport sizes; this report does not mark visual QA complete.

@@ -1041,3 +1041,10 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Follow-up changes on this branch add a Pixi-drawn workstation/computer and prevent stale selection state during asynchronous texture loading.
 - Keep the PR open and do not merge without explicit owner approval. Do not touch `main` or `master`.
 - Browser QA remains outstanding: inspect 320, 390, 768, 1024 and 1440 CSS px, touch/keyboard selection, reduced motion, WebGL failure fallback and persistence after reload. Do not mark these complete based on CI alone.
+
+
+## 0D. Scene legibility follow-up — 2026-12-11
+
+- Pixi selection outlines now render above the furniture/computer sprites rather than underneath them.
+- Object names are drawn in the Pixi scene so hiding the DOM fallback does not remove the labels. Label regions are included in the scene hit area.
+- Latest changes require fresh CI. Browser layout, touch target and label legibility remain unverified until real browser QA.

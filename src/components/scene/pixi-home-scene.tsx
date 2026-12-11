@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
-import { Application, Assets, Container, Rectangle, Sprite, Graphics } from "pixi.js";
+import { Application, Assets, Container, Rectangle, Sprite, Graphics, Text } from "pixi.js";
 import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../../content/assets";
 import type { AvatarBase } from "../../engine/types";
 
@@ -34,7 +34,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     const outlines=new Map<string,Graphics>();
     for(const object of objects){
      const p=PLACEMENT[object.id];if(!p)continue;
-     const node=new Container();node.position.set(p.x,p.y);node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";node.hitArea=new Rectangle(0,0,p.w,p.h+34);
+     const node=new Container();node.position.set(p.x,p.y);node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";node.hitArea=new Rectangle(0,0,p.w,p.h+48);
      const index=assetIds.indexOf(object.id);
      if(index>=0){const sprite=new Sprite(textures[index]);sprite.width=p.w;sprite.height=p.h;node.addChild(sprite);}
      if(object.id==="computer-01"){
@@ -47,7 +47,11 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
       const keyboard=new Graphics().roundRect(8,112,134,8,3).fill({color:0x8e9a98}).stroke({color:0x34424a,width:1});
       computer.addChild(frame,screen,glow,stand,base,keyboard);node.addChild(computer);
      }
-     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedIdRef.current?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
+     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedIdRef.current?1:0;node.addChild(outline);outlines.set(object.id,outline);
+     const label=new Text({text:object.name,style:{fontFamily:"Arial",fontSize:22,fontWeight:"600",fill:0xe7e8e3}});
+     label.anchor.set(0.5);label.position.set(p.w/2,p.h+24);
+     const labelBackground=new Graphics().roundRect((p.w-label.width-28)/2,p.h+7,label.width+28,34,17).fill({color:0x0d131a,alpha:0.82});
+     node.addChild(labelBackground,label);
      node.on("pointertap",()=>selectRef.current(object.id));stage.addChild(node);
     }
     selectRef.current=(id)=>{for(const [key,outline] of outlines)outline.alpha=key===id?1:0;onSelectObject(id);};
