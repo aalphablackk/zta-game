@@ -1,6 +1,6 @@
 # ZTA Art Production & Rendering Pipeline
 
-Status: interior-first generated source batch prepared (16 furniture sprites + 20 home-object sprites + one starter-room environment plate); production review and runtime integration remain outstanding.
+Status: PixiJS 8.23.0 is installed and the client-side starter-room renderer is committed. CI is green; browser acceptance remains pending.
 
 ## 1. Purpose
 
@@ -149,3 +149,29 @@ A sprite atlas must include a machine-readable manifest with frame bounds, ancho
 The whole-game asset scope is now catalogued in `ART_ASSET_CATALOG.md`, with a machine-readable planning manifest at `src/content/assets/manifest.json`. These are the source of truth for stable asset IDs, reuse families, animation vocabulary, career archetypes, scene families, metadata and production status. Add new asset IDs there before producing artwork. Do not create screen-specific duplicates of existing assets.
 
 The manifest is a planning catalogue. It deliberately does not pretend that ungenerated artwork files exist. The first complete production pack must establish the shared character rig and Male/Female parity, starter wardrobe, environment plate, five independent furniture sprites, atlas metadata and runtime validation. Subsequent packs reuse the same art bible and rig.
+
+
+## 10. Verified runtime status — 2026-12-10
+
+The current feature branch has the starter-room background, four furniture sprite paths, and male/female base sprite paths registered in `src/content/assets.ts`; the React scene renders these through DOM `img` elements and CSS positioning in `src/app/game-client.tsx`. This is a useful first visual slice, but it is not the A3 PixiJS scene milestone.
+
+The repository pins `pixi.js` at `8.23.0` in `package.json` and the npm-generated lockfile. `src/components/scene/pixi-home-scene.tsx` creates the client-side PixiJS canvas, loads the room plate and registered object/avatar textures, applies responsive scene scaling and independent rectangular hit regions, and emits object-selection intents to React. The existing DOM scene remains underneath as a fallback. React still owns actions, engine state and persistence. Renderer CI and browser acceptance remain outstanding.
+
+The full public asset library is present in the repository, but generated/unreviewed assets must remain labelled as such until their visual quality, metadata, anchors, hit areas and gameplay wiring are accepted. Refer to `PHASE_TRACKER.md` and `VISUAL_QA_REPORT.md` for the evidence-based status.
+
+## 11. First PixiJS runtime slice
+
+- PixiJS 8.23.0 initializes client-side only, preserving the Next.js static-export boundary.
+- Scene uses a 1600×900 logical coordinate space, container-fit scaling, device-pixel-ratio cap of 2, local texture loading, depth ordering and independent rectangular pointer hit areas.
+- Pixi emits stable home-object IDs only. React remains responsible for selection state; the pure engine remains authoritative for simulation and actions.
+- Existing DOM room remains behind the Pixi canvas as fallback if initialization or texture loading fails.
+- This is an initial placement pass. Furniture anchors/footprints, mobile crop, WebGL-unavailable behavior and browser screenshots still require QA.
+
+
+## 10A. Renderer follow-up — 2026-12-11
+
+- Latest GitHub Actions validation passed lint, typecheck, tests, coverage and production build.
+- The computer object is rendered with Pixi Graphics primitives until a dedicated production computer sprite is approved and registered. This avoids silently leaving an invisible selectable object when the DOM fallback is hidden.
+- Selection state is sampled after asynchronous texture loading so a selection made during startup is not lost.
+- The current renderer requests WebGL; when initialization or texture loading fails, the React/DOM scene remains the fallback. Actual WebGL-disabled/browser fallback behaviour still requires manual QA.
+- No browser screenshot or responsive visual acceptance is claimed from CI.

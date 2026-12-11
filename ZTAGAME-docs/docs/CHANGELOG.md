@@ -1,3 +1,10 @@
+## 2026-12-10 — Phase 2.5 visual integration handoff and acceptance tracking
+- Re-verified the active branch as `feature/phase-2-visual-asset-integration` at `612e8e5b87cd16cb5391e5394bf8001498db0a09` before this documentation commit.
+- Clarified that the existing starter-room integration is DOM/React-based and transitional; PixiJS is not yet installed in the current package manifest or lockfile.
+- Added a phase tracker and visual QA evidence log so renderer implementation, engine interaction wiring, fallback, accessibility, responsive checks and manual browser review cannot be conflated with asset-library delivery.
+- Updated the handoff and art pipeline to reflect the actual branch, repository asset state and current verification limits.
+- No source runtime behavior changed in this documentation-only checkpoint. No local npm install, tests, build or browser QA were run in this session because no project shell/Node runtime is connected.
+
 ## 2026-12-10 — Phase 2 core-engine acceptance completed
 - Strengthened the seeded 30-day simulation bot to exercise daily work, learning, skill growth, integer-cent income, setbacks, periodic wins, sleep recovery and bounded-state invariants.
 - Added engine boundary tests for identity/appearance validation, scene selection/outcomes, RNG ranges, day transitions, sleep, offline catch-up, save validation and career archetype lifecycles.
@@ -552,3 +559,40 @@
 - Added `docs/PERFORMANCE_BUDGET.md` with mobile-first Web Vitals, initial transfer, route JavaScript/CSS, frame pacing, asset-loading, memory, reduced-motion and release budgets.
 - Updated the project handoff to distinguish completed Phase 2 engine acceptance from the still-open Phase 2.5 browser, responsive and performance gates.
 - Performance values are acceptance targets only; no production Lighthouse or field Web Vitals results are claimed yet.
+
+
+## 2026-12-10 — Phase 2.5 starter-room asset integration
+- Added a typed presentation registry that maps stable starter-home instance IDs and Male/Female avatar bases to existing public asset paths; save data and pure engine types remain URL-independent.
+- Replaced the temporary inline SVG player placeholder with the approved player-base sprites for both avatar choices.
+- Replaced CSS-drawn bed, wardrobe, desk and sofa placeholders with their reusable transparent furniture sprites; the computer remains a CSS illustration because no dedicated computer sprite is mapped in this first room slice.
+- Applied the existing starter-room environment plate as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
+- Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
+
+- Clarification: this is a first DOM-based integration step only. It does not change the accepted PixiJS renderer decision (D-049); PixiJS installation/runtime integration remains a separate unverified task.
+
+
+### 2026-12-10 — starter-room composition and asset integrity
+- Removed prototype CSS room architecture/decor overlays from the active room scene so the committed environment plate is not visually duplicated.
+- Added filesystem-backed contract coverage for every runtime room, furniture and avatar asset path.
+- Added D-052 to clarify that PixiJS remains the accepted scene renderer; DOM integration is an incremental bridge, not a renderer reversal.
+
+
+## 2026-12-11 — Pixi starter-room follow-up
+
+- Added a Pixi Graphics workstation/computer presentation for the existing `computer-01` object, keeping its engine ID and hit target unchanged.
+- Read the latest selected object after async texture loading to avoid a stale startup highlight.
+- Latest pre-change renderer commit passed lint, typecheck, tests, coverage and production build. This follow-up requires a fresh CI run.
+
+## 2026-12-11 — Pixi scene legibility and verification
+
+- Fixed selection outlines to render above their sprites and added Pixi-native object labels so names remain visible when the DOM fallback is hidden; labels are included in object hit regions.
+- GitHub Actions push run 48755026123 and PR run 48755036315 passed lint, typecheck, tests, coverage and production build for 92fc038e96904fc945a80460eb8ae2e6225d1451.
+- Updated the visual QA report and handoff to distinguish automated validation from outstanding browser acceptance. Responsive viewport, keyboard/touch, reduced-motion, WebGL fallback, console/network and save/reload checks remain unverified.
+
+
+## 2026-12-11 — Starter-room visual composition correction
+- Reviewed the owner's browser screenshot: the room background looked strong, but furniture and player scale were too small and the wardrobe selection rectangle was disproportionate.
+- Updated the Pixi scene with larger furniture/player bounds, floor-contact selection glow, a portrait-specific mobile composition, viewport-matched landscape logical dimensions and responsive workstation alignment.
+- The lifecycle fix remains verified by green push and PR CI; the latest composition commit is undergoing fresh CI.
+- Browser visual acceptance remains pending owner retest; no manual screenshot QA is claimed.

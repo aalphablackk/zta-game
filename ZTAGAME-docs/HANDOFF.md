@@ -1,7 +1,21 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-10 — interior asset library expansion; generated assets remain unintegrated pending review.
+> Last updated: 2026-12-11 — Pixi lifecycle fix and responsive room composition updated; owner browser acceptance remains open.
+
+## CURRENT VERIFIED WORKING STATE — 2026-12-11
+
+- Active implementation branch: `feature/phase-2-visual-asset-integration`.
+- Latest implementation HEAD: `9dc4323936e06a2f3670795b9997387b6e8ec7eb` (docs-only follow-up; latest scene code is `7f2e6dca53cab7c1d23b5696b82aa3088dffacef`).
+- PixiJS 8.23.0 is pinned in `package.json` and `package-lock.json`; the client-side renderer is in `src/components/scene/pixi-home-scene.tsx`.
+- The renderer loads the starter-room plate, four registered furniture sprites and Male/Female player-base sprites. The `computer-01` object is drawn with Pixi Graphics until a dedicated computer sprite is registered.
+- Selection is indicated with a floor-contact glow rather than a large rectangular outline; object-name labels are drawn in Pixi and included in hit regions. The room uses separate landscape and portrait logical layouts with larger furniture/player sizing. The DOM/React room remains the fallback until Pixi reports successful initialization and texture loading.
+- React owns accessible controls, HUD, actions and persistence; the pure engine remains authoritative for simulation.
+- Lifecycle fix commit `589baa3611a1f801c5399f2d307b83001ce62e36` passed push run `48756816654` and PR run `48756824672`. Latest scene composition commit `7f2e6dca53cab7c1d23b5696b82aa3088dffacef` passed push run `48757947648` and PR run `48757956923` (install, lint, typecheck, tests, coverage and production build).
+- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion, WebGL failure fallback, console/overflow and save/reload checks remain open. See `docs/VISUAL_QA_REPORT.md`.
+- Keep the existing engine, save key/schema, serializer, React HUD/action panel and object/action IDs authoritative. Do not move simulation logic into Pixi.
+- PR #1 remains draft and unmerged. Do not merge without explicit owner approval.
+- GitHub source updates and Actions validation are available in this session; no connected browser/Node shell is available, so no local browser screenshot or manual visual QA is claimed.
 
 ## 0. Instructions for the next contributor
 
@@ -19,6 +33,10 @@
 - This artwork is **generated, unintegrated source art**, not proof that the runtime art pipeline is complete. It has not yet been reviewed in-game, connected to engine object IDs, or validated across responsive scene sizes.
 - Production character bases/rigs, NPC identity library, layered clothing, walk/use animation atlases, full environment set, and minigame/effect/UI production atlases remain outstanding. Do not mark these complete or create fake completion counts.
 - See `docs/ASSET_LIBRARY_STATUS.md`, `docs/ART_PIPELINE.md`, `docs/ASSET_PRODUCTION_PROGRESS.md` and `public/assets/home/generated-object-manifest.json` in the delivered asset package for the current batch.
+
+## 0B. Phase 2.5 visual integration status
+
+See `docs/PHASE_TRACKER.md` and `docs/VISUAL_QA_REPORT.md` for the current acceptance checklist and evidence. The latest repo state supersedes older handoff paragraphs that describe the asset pack as uncommitted or the core-engine branch as the active visual branch.
 
 ## 1. Project purpose
 
@@ -986,3 +1004,48 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Coverage provider note for local runs: run `npm install --no-save @vitest/coverage-v8@4.0.15` before `npm run test:coverage`. CI performs this installation automatically.
 - Deferred items remain assigned to their later roadmap phases: A3–A11 archetypes, expanded career/hustle packs, richer event requirement/reward content, semantic event deduplication, full scene pacing/mercy/auto-resolve, Path Line, and full life systems.
 - **Next:** continue Phase 2.5 — responsive starter-home visual experience, object interactions, local save/reload, and owner browser acceptance. The asset library checkpoint is separate and remains generated-unintegrated; it is not evidence of runtime art integration.
+
+
+## 2026-12-10 — Phase 2.5 starter-room asset integration
+- Added a typed presentation registry that maps stable starter-home instance IDs and Male/Female avatar bases to existing public asset paths; save data and pure engine types remain URL-independent.
+- Replaced the temporary inline SVG player placeholder with the approved player-base sprites for both avatar choices.
+- Replaced CSS-drawn bed, wardrobe, desk and sofa placeholders with their reusable transparent furniture sprites; the computer remains a CSS illustration because no dedicated computer sprite is mapped in this first room slice.
+- Applied the existing starter-room environment plate through the typed scene registry as the room-stage background and added responsive sprite sizing with contain-fit and reduced dependence on fixed dimensions.
+- Clarification: this is a first DOM-based integration step only. It does not change the accepted PixiJS renderer decision (D-049); PixiJS installation/runtime integration remains a separate unverified task.
+
+- Added registry contract tests. Asset files remain source-controlled originals; no duplicate asset copies were introduced.
+- Verification boundary: source and test changes were committed through GitHub. Local lint, typecheck, Vitest, production build, browser interaction and responsive visual QA have not been run in this remote-only session. Do not mark Phase 2.5 complete until those checks pass.
+
+
+## 2026-12-10 — Starter-room scene composition hardening
+- Removed the remaining CSS-drawn window, posters, shelf, plants, floor lamp, rug and floor overlays from the live starter-room JSX. The committed 16:9 environment plate now supplies the room architecture/decor; only independently selectable furniture and the player are layered above it.
+- Expanded the asset registry test to verify that every referenced room, furniture and player-base asset resolves to a committed file under `public/`, not merely a plausible URL string.
+- Clarified D-049/D-051 through D-052: PixiJS remains the accepted renderer target; the first DOM integration is transitional and does not reverse that decision.
+- GitHub Actions is the authoritative automated verification for this remote commit. Browser visual QA and owner acceptance remain outstanding; do not mark Phase 2.5 complete.
+
+
+## 2026-12-10 — PixiJS runtime integration checkpoint
+
+- Branch: `feature/phase-2-visual-asset-integration`.
+- PixiJS 8.23.0 is pinned in package.json and package-lock.json; the temporary installer workflow was removed.
+- Dependency commit `3186faadea3f48d85f5c3df1f5c6a95ae10781b1` passed lint, typecheck, tests, coverage and production build.
+- Renderer implementation is in `src/components/scene/pixi-home-scene.tsx`; it loads the room plate, furniture sprites and male/female avatar bases, and routes pointer selection to React using stable home-object IDs.
+- Existing DOM scene remains underneath the canvas as fallback. Simulation, actions and save behavior remain engine/React-owned.
+- Pending: renderer CI, placement calibration, keyboard/touch and reduced-motion QA, WebGL fallback verification, responsive browser screenshots at 320/390/768/1024/1440, console/overflow and save/reload regression.
+- Do not merge PR #1 or touch main/master without explicit approval.
+
+
+## 0C. Latest Pixi renderer checkpoint — 2026-12-11
+
+- Active branch: `feature/phase-2-visual-asset-integration`.
+- Latest known green validation before this checkpoint: commit `d2384fbacf990f8a281f92fb10168e7d1d5b832d`; lint, typecheck, tests, coverage and production build passed.
+- Follow-up changes on this branch add a Pixi-drawn workstation/computer and prevent stale selection state during asynchronous texture loading.
+- Keep the PR open and do not merge without explicit owner approval. Do not touch `main` or `master`.
+- Browser QA remains outstanding: inspect 320, 390, 768, 1024 and 1440 CSS px, touch/keyboard selection, reduced motion, WebGL failure fallback and persistence after reload. Do not mark these complete based on CI alone.
+
+
+## 0D. Scene legibility follow-up — 2026-12-11
+
+- Pixi selection outlines now render above the furniture/computer sprites rather than underneath them.
+- Object names are drawn in the Pixi scene so hiding the DOM fallback does not remove the labels. Label regions are included in the scene hit area.
+- Latest changes require fresh CI. Browser layout, touch target and label legibility remain unverified until real browser QA.
