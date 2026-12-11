@@ -1,17 +1,18 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-11 — PixiJS starter-room renderer integrated; browser acceptance remains open.
+> Last updated: 2026-12-11 — PixiJS starter-room renderer integrated; latest CI green; browser acceptance remains open.
 
 ## CURRENT VERIFIED WORKING STATE — 2026-12-11
 
 - Active implementation branch: `feature/phase-2-visual-asset-integration`.
-- Latest implementation HEAD: `e35b173deb2fc0cde1bc115e312b5e841da56647`.
-- PixiJS 8.23.0 is pinned in `package.json` and the generated `package-lock.json`; the client-side renderer is in `src/components/scene/pixi-home-scene.tsx`.
-- The renderer loads the starter-room plate, four registered furniture sprites and Male/Female player-base sprites. The existing `computer-01` object is rendered with Pixi Graphics until a dedicated computer sprite is registered.
-- The DOM/React room remains as a fallback until Pixi reports successful initialization and texture loading. React owns accessible controls, HUD, actions and persistence; the pure engine remains authoritative for simulation.
-- The prior renderer commit `d2384fbacf990f8a281f92fb10168e7d1d5b832d` passed lint, typecheck, tests, coverage and production build. Follow-up commit `e35b173deb2fc0cde1bc115e312b5e841da56647` is awaiting its own CI result.
-- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion, WebGL failure fallback, console/overflow and save/reload checks remain open.
+- Latest implementation HEAD: `92fc038e96904fc945a80460eb8ae2e6225d1451`.
+- PixiJS 8.23.0 is pinned in `package.json` and `package-lock.json`; the client-side renderer is in `src/components/scene/pixi-home-scene.tsx`.
+- The renderer loads the starter-room plate, four registered furniture sprites and Male/Female player-base sprites. The `computer-01` object is drawn with Pixi Graphics until a dedicated computer sprite is registered.
+- Selection outlines render above sprites; object-name labels are drawn in Pixi and included in hit regions. The DOM/React room remains the fallback until Pixi reports successful initialization and texture loading.
+- React owns accessible controls, HUD, actions and persistence; the pure engine remains authoritative for simulation.
+- GitHub Actions push run `48755026123` and PR run `48755036315` both passed install, lint, typecheck, tests, coverage and production build for HEAD `92fc038e96904fc945a80460eb8ae2e6225d1451`.
+- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion, WebGL failure fallback, console/overflow and save/reload checks remain open. See `docs/VISUAL_QA_REPORT.md`.
 - Keep the existing engine, save key/schema, serializer, React HUD/action panel and object/action IDs authoritative. Do not move simulation logic into Pixi.
 - PR #1 remains draft and unmerged. Do not merge without explicit owner approval.
 - GitHub source updates and Actions validation are available in this session; no connected browser/Node shell is available, so no local browser screenshot or manual visual QA is claimed.

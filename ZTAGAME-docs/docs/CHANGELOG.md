@@ -583,3 +583,9 @@
 - Added a Pixi Graphics workstation/computer presentation for the existing `computer-01` object, keeping its engine ID and hit target unchanged.
 - Read the latest selected object after async texture loading to avoid a stale startup highlight.
 - Latest pre-change renderer commit passed lint, typecheck, tests, coverage and production build. This follow-up requires a fresh CI run.
+
+## 2026-12-11 — Pixi scene legibility and verification
+
+- Fixed selection outlines to render above their sprites and added Pixi-native object labels so names remain visible when the DOM fallback is hidden; labels are included in object hit regions.
+- GitHub Actions push run 48755026123 and PR run 48755036315 passed lint, typecheck, tests, coverage and production build for 92fc038e96904fc945a80460eb8ae2e6225d1451.
+- Updated the visual QA report and handoff to distinguish automated validation from outstanding browser acceptance. Responsive viewport, keyboard/touch, reduced-motion, WebGL fallback, console/network and save/reload checks remain unverified.

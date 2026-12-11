@@ -1,6 +1,6 @@
 # Visual QA report — Phase 2.5
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-11
 
 ## Scope
 
@@ -8,11 +8,13 @@ Starter-home visual integration on `feature/phase-2-visual-asset-integration`.
 
 ## Repository evidence
 
-- Current scene component: `src/app/game-client.tsx`.
-- Current asset registry: `src/content/assets.ts`.
-- Current renderer implementation: DOM/React elements and CSS, including an environment background image, furniture image elements and an avatar image element.
-- PixiJS: not present in `package.json` or `package-lock.json` at the verified starting HEAD.
-- Existing CI: GitHub Actions run `48660482792` for starting HEAD `612e8e5b87cd16cb5391e5394bf8001498db0a09` reported success for install, lint, typecheck, tests, coverage and production build.
+- Scene integration entry point: `src/app/game-client.tsx`.
+- Typed asset registry: `src/content/assets.ts`.
+- Renderer: PixiJS 8.23.0 client-side scene in `src/components/scene/pixi-home-scene.tsx`, using a 1600×900 logical scene and WebGL rendering.
+- Loaded visual assets include the room plate, registered furniture sprites and Male/Female player-base sprites. The computer workstation is drawn with Pixi Graphics because no dedicated computer sprite is registered.
+- Selection outlines are layered above sprites; object labels are rendered in Pixi so they remain visible after the DOM fallback is hidden. Label regions are included in object hit areas.
+- React remains responsible for the HUD, accessible controls, actions and persistence; the pure TypeScript engine remains authoritative for simulation. The DOM scene remains the initialization/texture-failure fallback.
+- GitHub Actions run `48755026123` for HEAD `92fc038e96904fc945a80460eb8ae2e6225d1451` passed install, lint, typecheck, tests, coverage and production build. PR validation run `48755036315` also passed all those steps.
 
 ## Manual QA matrix
 
@@ -26,20 +28,21 @@ Starter-home visual integration on `feature/phase-2-visual-asset-integration`.
 | Keyboard object selection | Not run | Verify every important object can be selected without a pointer |
 | Touch object selection | Not run | Verify hit regions on a touch device/emulator |
 | Reduced motion | Not run | Verify `prefers-reduced-motion` disables nonessential motion |
-| Texture/load failure | Not run | Verify accessible fallback and retained React interaction route |
+| Texture/load failure | Not run | Verify accessible DOM fallback and retained React interaction route |
+| WebGL unavailable | Not run | Force/observe unsupported WebGL and verify fallback remains usable |
 | Save regression | Not run | Verify `zta.local-save.v2` remains readable and updates after actions |
 | Console/network errors | Not run | Inspect a running browser session |
 
 ## Current conclusion
 
-The repository contains an initial functional DOM-based starter-room art integration. The available CI result validates the starting commit's automated checks, not visual quality or responsive behavior. No browser session or screenshot evidence was available during this review. Therefore the scene is **not visually accepted**, and Phase 2.5 is **not complete**.
+The PixiJS renderer and the latest selection/label corrections are present in the repository, and both the push and PR GitHub Actions validations pass. This establishes automated code/build validation only. No browser session or screenshot evidence was available during this review. The responsive composition, interaction, fallback and persistence matrix remains unverified; the scene is **not visually accepted**, and Phase 2.5 is **not complete**.
 
 ## Environment limitation
 
-This review used the GitHub repository connector only. It did not have a checked-out working tree, Node/npm shell or browser session. No dependency installation, local test run, production build, screenshot capture or manual browser QA was performed as part of this review.
+This review used the GitHub repository connector only. It did not have a checked-out working tree, Node/npm shell or browser session. No local dependency installation, screenshot capture or manual browser QA was performed.
 
 ## 2026-12-11 — Pixi scene review follow-up
 
-- Code review identified that selection outlines were inserted beneath sprites, which could hide the highlight, and the hidden DOM fallback also meant object-name labels were not visible after Pixi became ready.
-- The renderer now places the selection outline above each object sprite and renders object-name labels directly in Pixi, with the label included in the hit region.
-- Automated CI verifies compilation and existing tests only. These fixes still require owner/browser confirmation at the listed viewport sizes; this report does not mark visual QA complete.
+- Fixed selection outlines being inserted beneath sprites; outlines now render above the object artwork.
+- Added object-name labels directly to the Pixi scene, because the DOM fallback is hidden after successful Pixi initialization. Label regions are included in hit areas.
+- Automated CI verifies compilation and existing tests, not visual quality or browser behavior. Owner/browser confirmation remains required at the listed viewport sizes.
