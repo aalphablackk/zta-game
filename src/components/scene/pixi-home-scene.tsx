@@ -6,7 +6,7 @@ import type { AvatarBase } from "../../engine/types";
 
 type Props = { objects:{id:string;name:string}[];avatarBase:AvatarBase;selectedId:string;onSelectObject:(id:string)=>void;onReadyChange:(ready:boolean)=>void };
 type Placement={x:number;y:number;w:number;h:number;z:number};
-const DESKTOP_SIZE={width:1600,height:900};
+const DESKTOP_SIZE={width:1600,height:1120};
 const MOBILE_SIZE={width:900,height:1000};
 const DESKTOP:Record<string,Placement>={
  "bed-01":{x:35,y:515,w:500,h:350,z:10},
@@ -84,19 +84,19 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
      const cover=Math.max(size.width/room.width,size.height/room.height);
      background.width=room.width*cover;background.height=room.height*cover;
      avatar.texture=avatarBase==="male"?male:female;
-     avatar.position.set(portrait?465:760,portrait?955:875);
+     avatar.position.set(portrait?465:760,portrait?955:1080);
      avatar.width=portrait?250:285;avatar.height=portrait?375:425;
      for(const object of objects){
       const p=placements[object.id];const node=nodes.get(object.id);if(!p||!node)continue;
       node.position.set(p.x,p.y);node.hitArea=new Rectangle(0,0,p.w,p.h+64);
       const sprite=node.children.find(child=>child instanceof Sprite) as Sprite|undefined;
       if(sprite){sprite.x=p.w/2;sprite.y=p.h;sprite.width=p.w;sprite.height=p.h;}
-      const glow=selectionGlows.get(object.id);if(glow){glow.x=p.w/2;glow.y=p.h-2;}\n      const computer=computerNodes.get(object.id);if(computer){computer.x=p.w/2-100;computer.y=p.h-170;}
+      const glow=selectionGlows.get(object.id);if(glow){glow.clear().ellipse(p.w/2,p.h-2,p.w*.43,15).fill({color:0x55e4cb,alpha:.28});glow.alpha=object.id===selectedIdRef.current?1:0;}\n      const computer=computerNodes.get(object.id);if(computer){computer.x=p.w/2-100;computer.y=p.h-170;}
       const label=labels.get(object.id);if(label){label.x=p.w/2;label.y=p.h+35;}
       const labelBg=node.children.find(child=>child instanceof Graphics && child!==glow) as Graphics|undefined;
       if(labelBg){labelBg.clear().roundRect((p.w-(label?.width??0)-32)/2,p.h+13,(label?.width??0)+32,44,20).fill({color:0x0d131a,alpha:.9});}
      }
-     const scale=Math.max(w/size.width,h/size.height);
+     const scale=Math.min(w/size.width,h/size.height);
      stage.scale.set(scale);stage.position.set((w-size.width*scale)/2,(h-size.height*scale)/2);
     };
     observer=new ResizeObserver(resize);observer.observe(root);resize();
