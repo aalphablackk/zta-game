@@ -1,20 +1,20 @@
 # HANDOFF: ZTA (Zero to Alpha)
 
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
-> Last updated: 2026-12-10 — Phase 2.5 visual integration handoff refreshed; PixiJS runtime is still pending.
+> Last updated: 2026-12-11 — PixiJS starter-room renderer integrated; browser acceptance remains open.
 
-## CURRENT VERIFIED WORKING STATE — 2026-12-10
+## CURRENT VERIFIED WORKING STATE — 2026-12-11
 
 - Active implementation branch: `feature/phase-2-visual-asset-integration`.
-- Verified HEAD before this documentation update: `612e8e5b87cd16cb5391e5394bf8001498db0a09`.
-- The initial starter-room art integration is present in `src/app/game-client.tsx` and `src/content/assets.ts`. This is a transitional DOM/React scene, not the PixiJS renderer.
-- The repository contains the shared asset library under `public/assets/`; do not describe the complete asset library as fully integrated into gameplay.
-- `package.json` and `package-lock.json` currently do not include PixiJS. Do not add a hand-authored or guessed lockfile entry. Install PixiJS 8.23.x using npm in a real Node 22.13+ checkout, commit the generated lockfile, and verify CI before marking the dependency installed.
-- The latest recorded CI run for the pre-update HEAD passed lint, typecheck, tests, coverage and production build. This does not verify changes made after that run.
-- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion and renderer-failure fallback remain open.
-- Keep the existing pure engine, save key/schema, local-save serializer, React HUD/action panel and object/action IDs authoritative. Do not move simulation logic into Pixi.
+- Latest implementation HEAD: `e35b173deb2fc0cde1bc115e312b5e841da56647`.
+- PixiJS 8.23.0 is pinned in `package.json` and the generated `package-lock.json`; the client-side renderer is in `src/components/scene/pixi-home-scene.tsx`.
+- The renderer loads the starter-room plate, four registered furniture sprites and Male/Female player-base sprites. The existing `computer-01` object is rendered with Pixi Graphics until a dedicated computer sprite is registered.
+- The DOM/React room remains as a fallback until Pixi reports successful initialization and texture loading. React owns accessible controls, HUD, actions and persistence; the pure engine remains authoritative for simulation.
+- The prior renderer commit `d2384fbacf990f8a281f92fb10168e7d1d5b832d` passed lint, typecheck, tests, coverage and production build. Follow-up commit `e35b173deb2fc0cde1bc115e312b5e841da56647` is awaiting its own CI result.
+- Browser visual QA (320, 390, 768, 1024 and 1440 CSS px), keyboard/touch, reduced-motion, WebGL failure fallback, console/overflow and save/reload checks remain open.
+- Keep the existing engine, save key/schema, serializer, React HUD/action panel and object/action IDs authoritative. Do not move simulation logic into Pixi.
 - PR #1 remains draft and unmerged. Do not merge without explicit owner approval.
-- The GitHub connector can update repository files but this session has no connected project shell/Node runtime. Therefore no honest npm install, local test, screenshot, or browser QA can be claimed from this session. Resume those steps in a real checkout or connected development environment.
+- GitHub source updates and Actions validation are available in this session; no connected browser/Node shell is available, so no local browser screenshot or manual visual QA is claimed.
 
 ## 0. Instructions for the next contributor
 
