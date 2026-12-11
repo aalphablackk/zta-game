@@ -14,6 +14,7 @@ const PLACEMENT:Record<string,{x:number;y:number;w:number;h:number;z:number}>={
 export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObject,onReadyChange}:Props){
  const host=useRef<HTMLDivElement>(null);
  const selectRef=useRef<(id:string)=>void>(()=>undefined);
+ const initialSelectedId=useRef(selectedId);
  useEffect(()=>{
   let cancelled=false;let app:Application|undefined;let observer:ResizeObserver|undefined;
   const root=host.current;if(!root)return;
@@ -35,7 +36,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
      const node=new Container();node.position.set(p.x,p.y);node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";node.hitArea=new Rectangle(0,0,p.w,p.h+34);
      const index=assetIds.indexOf(object.id);
      if(index>=0){const sprite=new Sprite(textures[index]);sprite.width=p.w;sprite.height=p.h;node.addChild(sprite);}
-     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedId?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
+     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===initialSelectedId.current?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
      node.on("pointertap",()=>selectRef.current(object.id));stage.addChild(node);
     }
     selectRef.current=(id)=>{for(const [key,outline] of outlines)outline.alpha=key===id?1:0;onSelectObject(id);};
@@ -48,7 +49,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
   };
   void start();
   return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;app?.destroy(true,{children:true,texture:false,textureSource:false});onReadyChange(false);};
- },[objects,avatarBase,selectedId,onSelectObject,onReadyChange]);
+ },[objects,avatarBase,onSelectObject,onReadyChange]);
  return <div className="pixi-home-scene">
   <div ref={host} className="pixi-home-canvas" aria-label="Interactive starter room"/>
   <div className="scene-accessible-controls" role="group" aria-label="Select a room object">
