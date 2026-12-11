@@ -91,7 +91,8 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
       node.position.set(p.x,p.y);node.hitArea=new Rectangle(0,0,p.w,p.h+64);
       const sprite=node.children.find(child=>child instanceof Sprite) as Sprite|undefined;
       if(sprite){sprite.x=p.w/2;sprite.y=p.h;sprite.width=p.w;sprite.height=p.h;}
-      const glow=selectionGlows.get(object.id);if(glow){glow.clear().ellipse(p.w/2,p.h-2,p.w*.43,15).fill({color:0x55e4cb,alpha:.28});glow.alpha=object.id===selectedIdRef.current?1:0;}\n      const computer=computerNodes.get(object.id);if(computer){computer.x=p.w/2-100;computer.y=p.h-170;}
+      const glow=selectionGlows.get(object.id);if(glow){glow.clear().ellipse(p.w/2,p.h-2,p.w*.43,15).fill({color:0x55e4cb,alpha:.28});glow.alpha=object.id===selectedIdRef.current?1:0}
+      const computer=computerNodes.get(object.id);if(computer){computer.x=p.w/2-100;computer.y=p.h-170;}
       const label=labels.get(object.id);if(label){label.x=p.w/2;label.y=p.h+35;}
       const labelBg=node.children.find(child=>child instanceof Graphics && child!==glow) as Graphics|undefined;
       if(labelBg){labelBg.clear().roundRect((p.w-(label?.width??0)-32)/2,p.h+13,(label?.width??0)+32,44,20).fill({color:0x0d131a,alpha:.9});}
