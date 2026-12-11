@@ -48,6 +48,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     const nodes=new Map<string,Container>();
     const labels=new Map<string,Text>();
     const selectionGlows=new Map<string,Graphics>();
+    const computerNodes=new Map<string,Container>();
     for(const object of objects){
      const p=DESKTOP[object.id];if(!p)continue;
      const node=new Container();node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";
@@ -61,7 +62,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
       const stand=new Graphics().rect(91,118,18,28).fill({color:0x52616a});
       const base=new Graphics().roundRect(66,145,68,9,4).fill({color:0x35434c});
       const keyboard=new Graphics().roundRect(8,157,184,11,4).fill({color:0x8e9a98}).stroke({color:0x34424a,width:1});
-      computer.addChild(frame,screen,glow,stand,base,keyboard);computer.x=p.w/2-100;computer.y=p.h-170;node.addChild(computer);
+      computer.addChild(frame,screen,glow,stand,base,keyboard);computer.x=p.w/2-100;computer.y=p.h-170;node.addChild(computer);computerNodes.set(object.id,computer);
      }
      const glow=new Graphics().ellipse(p.w/2,p.h-2,p.w*.43,15).fill({color:0x55e4cb,alpha:.28});glow.alpha=object.id===selectedIdRef.current?1:0;node.addChildAt(glow,0);selectionGlows.set(object.id,glow);
      const label=new Text({text:object.name,style:{fontFamily:"Arial",fontSize:26,fontWeight:"600",fill:0xf7f8f5}});
@@ -90,7 +91,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
       node.position.set(p.x,p.y);node.hitArea=new Rectangle(0,0,p.w,p.h+64);
       const sprite=node.children.find(child=>child instanceof Sprite) as Sprite|undefined;
       if(sprite){sprite.x=p.w/2;sprite.y=p.h;sprite.width=p.w;sprite.height=p.h;}
-      const glow=selectionGlows.get(object.id);if(glow){glow.x=p.w/2;glow.y=p.h-2;glow.scale.set(p.w*.43/Math.max(1,p.w*.43));}
+      const glow=selectionGlows.get(object.id);if(glow){glow.x=p.w/2;glow.y=p.h-2;}\n      const computer=computerNodes.get(object.id);if(computer){computer.x=p.w/2-100;computer.y=p.h-170;}
       const label=labels.get(object.id);if(label){label.x=p.w/2;label.y=p.h+35;}
       const labelBg=node.children.find(child=>child instanceof Graphics && child!==glow) as Graphics|undefined;
       if(labelBg){labelBg.clear().roundRect((p.w-(label?.width??0)-32)/2,p.h+13,(label?.width??0)+32,44,20).fill({color:0x0d131a,alpha:.9});}
