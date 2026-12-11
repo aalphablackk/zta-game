@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { createInitialState } from "../engine/state";
 import { formatGameTime } from "../engine/calendar";
 import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
@@ -78,6 +78,14 @@ export default function GameClient() {
       });
     }
   }, [game, hydrated]);
+
+  const sceneObjects = useMemo(() => game ? game.home.objects.map((object) => ({ id: object.id, name: HOME_OBJECTS[object.definitionId]?.name ?? "Object" })) : [], [game?.home.objects]);
+  const handleSceneSelection = useCallback((id: string) => {
+    setSelectedId(id);
+    setSelectedActionId(null);
+    setError("");
+    setMessage("");
+  }, []);
 
   const selected = useMemo(() => {
     if (!game) return null;
@@ -168,10 +176,10 @@ export default function GameClient() {
       <div className="life-hub-main">
         <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
           <PixiHomeScene
-            objects={game.home.objects.map((object) => ({ id: object.id, name: HOME_OBJECTS[object.definitionId]?.name ?? "Object" }))}
+            objects={sceneObjects}
             avatarBase={game.identity.appearance.avatarBase}
             selectedId={selectedId}
-            onSelectObject={(id) => { setSelectedId(id); setSelectedActionId(null); setError(""); setMessage(""); }}
+            onSelectObject={handleSceneSelection}
           />
           <div className="scene-glow" />
           {/* The environment plate supplies the room architecture and decor.
