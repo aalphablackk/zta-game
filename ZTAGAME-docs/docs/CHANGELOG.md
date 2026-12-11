@@ -589,3 +589,10 @@
 - Fixed selection outlines to render above their sprites and added Pixi-native object labels so names remain visible when the DOM fallback is hidden; labels are included in object hit regions.
 - GitHub Actions push run 48755026123 and PR run 48755036315 passed lint, typecheck, tests, coverage and production build for 92fc038e96904fc945a80460eb8ae2e6225d1451.
 - Updated the visual QA report and handoff to distinguish automated validation from outstanding browser acceptance. Responsive viewport, keyboard/touch, reduced-motion, WebGL fallback, console/network and save/reload checks remain unverified.
+
+
+## 2026-12-11 — Starter-room visual composition correction
+- Reviewed the owner's browser screenshot: the room background looked strong, but furniture and player scale were too small and the wardrobe selection rectangle was disproportionate.
+- Updated the Pixi scene with larger furniture/player bounds, floor-contact selection glow, a portrait-specific mobile composition, viewport-matched landscape logical dimensions and responsive workstation alignment.
+- The lifecycle fix remains verified by green push and PR CI; the latest composition commit is undergoing fresh CI.
+- Browser visual acceptance remains pending owner retest; no manual screenshot QA is claimed.

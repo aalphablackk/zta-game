@@ -10,17 +10,33 @@ Starter-home visual integration on `feature/phase-2-visual-asset-integration`.
 
 - Scene integration entry point: `src/app/game-client.tsx`.
 - Typed asset registry: `src/content/assets.ts`.
-- Renderer: PixiJS 8.23.0 client-side scene in `src/components/scene/pixi-home-scene.tsx`, using a 1600×900 logical scene and WebGL rendering.
-- Loaded visual assets include the room plate, registered furniture sprites and Male/Female player-base sprites. The computer workstation is drawn with Pixi Graphics because no dedicated computer sprite is registered.
-- Selection outlines are layered above sprites; object labels are rendered in Pixi so they remain visible after the DOM fallback is hidden. Label regions are included in object hit areas.
+- Renderer: PixiJS 8.23.0 client-side scene in `src/components/scene/pixi-home-scene.tsx`.
+- The renderer loads the starter-room plate, registered furniture sprites and Male/Female player-base sprites. The computer workstation is drawn with Pixi Graphics because no dedicated computer sprite is registered.
+- A teardown guard prevents Pixi Application destruction before asynchronous initialization completes and prevents duplicate destruction.
+- The composition now has separate landscape and portrait logical layouts, larger object/player bounds, floor-contact selection glows instead of large rectangular selection boxes, and responsive workstation positioning.
 - React remains responsible for the HUD, accessible controls, actions and persistence; the pure TypeScript engine remains authoritative for simulation. The DOM scene remains the initialization/texture-failure fallback.
-- GitHub Actions run `48755026123` for HEAD `92fc038e96904fc945a80460eb8ae2e6225d1451` passed install, lint, typecheck, tests, coverage and production build. PR validation run `48755036315` also passed all those steps.
+- Lifecycle fix commit `589baa3611a1f801c5399f2d307b83001ce62e36`: push run `48756816654` and PR run `48756824672` passed install, lint, typecheck, tests, coverage and production build.
+- Latest visual composition HEAD: `7f2e6dca53cab7c1d23b5696b82aa3088dffacef`. CI validation is pending.
+
+## Owner screenshot review — 2026-12-11
+
+The owner supplied a desktop browser screenshot showing the room plate filling the scene, but the bed, wardrobe, desk, sofa and avatar appeared too small relative to the room. The wardrobe selection rectangle was visually oversized compared with the visible prop. The scene was not accepted.
+
+Changes made in response:
+- Increased logical furniture and avatar dimensions.
+- Replaced the rectangular selection outline with a floor-contact glow.
+- Added a portrait composition for narrow viewports rather than scaling the landscape layout into a tall viewport.
+- Matched the landscape logical scene ratio to the actual room viewport to reduce letterboxing/cropping.
+- Kept the workstation graphic aligned as the viewport switches between compositions.
+
+These are implementation changes, not proof of visual acceptance. The owner must inspect the latest branch build in a real browser.
 
 ## Manual QA matrix
 
 | Check | Status | Evidence / next action |
 |---|---|---|
-| 320 CSS px | Not run | Inspect scene crop, HUD stacking and horizontal overflow in a real browser |
+| Desktop screenshot / object proportions | Pending owner retest | Compare furniture and avatar size, floor placement, depth and selection feedback |
+| 320 CSS px | Not run | Inspect portrait composition, crop, HUD stacking and horizontal overflow |
 | 390 CSS px | Not run | Inspect common mobile viewport and touch targets |
 | 768 CSS px | Not run | Inspect tablet composition and scene scaling |
 | 1024 CSS px | Not run | Inspect intermediate desktop layout |
@@ -35,14 +51,8 @@ Starter-home visual integration on `feature/phase-2-visual-asset-integration`.
 
 ## Current conclusion
 
-The PixiJS renderer and the latest selection/label corrections are present in the repository, and both the push and PR GitHub Actions validations pass. This establishes automated code/build validation only. No browser session or screenshot evidence was available during this review. The responsive composition, interaction, fallback and persistence matrix remains unverified; the scene is **not visually accepted**, and Phase 2.5 is **not complete**.
+The renderer lifecycle fix has passed CI. The responsive composition and sizing changes are committed, but the latest CI is pending and no browser screenshot exists for the revised scene. Do not mark the scene visually accepted or Phase 2.5 complete until CI passes and the owner confirms the updated desktop and mobile browser views.
 
 ## Environment limitation
 
-This review used the GitHub repository connector only. It did not have a checked-out working tree, Node/npm shell or browser session. No local dependency installation, screenshot capture or manual browser QA was performed.
-
-## 2026-12-11 — Pixi scene review follow-up
-
-- Fixed selection outlines being inserted beneath sprites; outlines now render above the object artwork.
-- Added object-name labels directly to the Pixi scene, because the DOM fallback is hidden after successful Pixi initialization. Label regions are included in hit areas.
-- Automated CI verifies compilation and existing tests, not visual quality or browser behavior. Owner/browser confirmation remains required at the listed viewport sizes.
+Repository edits and CI were performed through GitHub. No connected local browser/Node shell is available in this session. No browser screenshot, responsive manual QA or visual acceptance is claimed.
