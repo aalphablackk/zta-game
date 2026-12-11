@@ -4,15 +4,16 @@ import { Application, Assets, Container, Rectangle, Sprite, Graphics } from "pix
 import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../../content/assets";
 import type { AvatarBase } from "../../engine/types";
 
-type Props = { objects: {id:string;name:string}[]; avatarBase:AvatarBase; selectedId:string; onSelectObject:(id:string)=>void };
+type Props = { objects:{id:string;name:string}[];avatarBase:AvatarBase;selectedId:string;onSelectObject:(id:string)=>void;onReadyChange:(ready:boolean)=>void };
 const WIDTH=1600,HEIGHT=900;
 const PLACEMENT:Record<string,{x:number;y:number;w:number;h:number;z:number}>={
  "bed-01":{x:65,y:590,w:340,h:235,z:10},"wardrobe-01":{x:1370,y:310,w:170,h:390,z:20},
  "desk-01":{x:690,y:570,w:300,h:240,z:30},"computer-01":{x:745,y:470,w:150,h:120,z:35},
  "sofa-01":{x:1030,y:590,w:330,h:235,z:40}
 };
-export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObject}:Props){
+export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObject,onReadyChange}:Props){
  const host=useRef<HTMLDivElement>(null);
+ const selectRef=useRef<(id:string)=>void>(()=>undefined);
  useEffect(()=>{
   let cancelled=false;let app:Application|undefined;let observer:ResizeObserver|undefined;
   const root=host.current;if(!root)return;
@@ -28,20 +29,30 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     const background=new Sprite(room);background.anchor.set(.5);background.position.set(WIDTH/2,HEIGHT/2);const cover=Math.max(WIDTH/room.width,HEIGHT/room.height);background.width=room.width*cover;background.height=room.height*cover;stage.addChild(background);
     const avatar=new Sprite(avatarBase==="male"?male:female);avatar.anchor.set(.5,1);avatar.position.set(760,835);avatar.width=155;avatar.height=235;avatar.zIndex=50;stage.addChild(avatar);
     const assetIds=Object.keys(HOME_OBJECT_ASSET_BY_INSTANCE);
+    const outlines=new Map<string,Graphics>();
     for(const object of objects){
      const p=PLACEMENT[object.id];if(!p)continue;
      const node=new Container();node.position.set(p.x,p.y);node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";node.hitArea=new Rectangle(0,0,p.w,p.h+34);
      const index=assetIds.indexOf(object.id);
      if(index>=0){const sprite=new Sprite(textures[index]);sprite.width=p.w;sprite.height=p.h;node.addChild(sprite);}
-     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedId?1:0;node.addChildAt(outline,0);
-     node.on("pointertap",()=>onSelectObject(object.id));stage.addChild(node);
+     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedId?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
+     node.on("pointertap",()=>selectRef.current(object.id));stage.addChild(node);
     }
+    selectRef.current=(id)=>{for(const [key,outline] of outlines)outline.alpha=key===id?1:0;onSelectObject(id);};
     const resize=()=>{const w=root.clientWidth,h=root.clientHeight;if(!w||!h)return;instance.renderer.resize(w,h);const scale=Math.min(w/WIDTH,h/HEIGHT);stage.scale.set(scale);stage.position.set((w-WIDTH*scale)/2,(h-HEIGHT*scale)/2);};
     observer=new ResizeObserver(resize);observer.observe(root);resize();
-   }catch{root.dataset.renderer="fallback";instance.destroy(true,{children:true,texture:false,textureSource:false});}
+    onReadyChange(true);
+   }catch{
+    root.dataset.renderer="fallback";onReadyChange(false);instance.destroy(true,{children:true,texture:false,textureSource:false});
+   }
   };
   void start();
-  return()=>{cancelled=true;observer?.disconnect();app?.destroy(true,{children:true,texture:false,textureSource:false});};
- },[objects,avatarBase,selectedId,onSelectObject]);
- return <div ref={host} className="pixi-home-canvas" aria-label="Interactive starter room" />;
+  return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;app?.destroy(true,{children:true,texture:false,textureSource:false});onReadyChange(false);};
+ },[objects,avatarBase,selectedId,onSelectObject,onReadyChange]);
+ return <div className="pixi-home-scene">
+  <div ref={host} className="pixi-home-canvas" aria-label="Interactive starter room"/>
+  <div className="scene-accessible-controls" role="group" aria-label="Select a room object">
+   {objects.map(object=><button key={object.id} type="button" aria-pressed={selectedId===object.id} onClick={()=>selectRef.current(object.id)}>Select {object.name}</button>)}
+  </div>
+ </div>;
 }

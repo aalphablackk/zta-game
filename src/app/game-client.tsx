@@ -50,6 +50,7 @@ export default function GameClient() {
   const [saveStatus, setSaveStatus] = useState<"saved" | "error">("saved");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+  const [pixiReady, setPixiReady] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -80,6 +81,7 @@ export default function GameClient() {
   }, [game, hydrated]);
 
   const sceneObjects = useMemo(() => game ? game.home.objects.map((object) => ({ id: object.id, name: HOME_OBJECTS[object.definitionId]?.name ?? "Object" })) : [], [game?.home.objects]);
+  const handlePixiReady = useCallback((ready: boolean) => setPixiReady(ready), []);
   const handleSceneSelection = useCallback((id: string) => {
     setSelectedId(id);
     setSelectedActionId(null);
@@ -180,7 +182,9 @@ export default function GameClient() {
             avatarBase={game.identity.appearance.avatarBase}
             selectedId={selectedId}
             onSelectObject={handleSceneSelection}
+            onReadyChange={handlePixiReady}
           />
+          <div className={pixiReady ? "scene-dom-fallback scene-dom-fallback-hidden" : "scene-dom-fallback"} aria-hidden={pixiReady}>
           <div className="scene-glow" />
           {/* The environment plate supplies the room architecture and decor.
               Keep only independently selectable furniture and the player layered above it. */}
@@ -195,6 +199,7 @@ export default function GameClient() {
           </div>
           <div className="scene-character-caption"><span className="caption-pulse" /> {game.identity.displayName.toUpperCase()}’S ROOM <span>·</span> STARTER HOME</div>
           <div className="scene-hint">SELECT AN OBJECT TO INTERACT</div>
+          </div>
         </div>
 
         <aside className="interaction-panel world-interaction">
