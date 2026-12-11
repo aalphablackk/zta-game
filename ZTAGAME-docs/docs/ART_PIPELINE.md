@@ -1,6 +1,6 @@
 # ZTA Art Production & Rendering Pipeline
 
-Status: PixiJS 8.23.0 is installed and a first client-side PixiJS starter-room renderer is committed. Renderer CI and browser acceptance are pending.
+Status: PixiJS 8.23.0 is installed and the client-side starter-room renderer is committed. CI is green; browser acceptance remains pending.
 
 ## 1. Purpose
 
@@ -166,3 +166,12 @@ The full public asset library is present in the repository, but generated/unrevi
 - Pixi emits stable home-object IDs only. React remains responsible for selection state; the pure engine remains authoritative for simulation and actions.
 - Existing DOM room remains behind the Pixi canvas as fallback if initialization or texture loading fails.
 - This is an initial placement pass. Furniture anchors/footprints, mobile crop, WebGL-unavailable behavior and browser screenshots still require QA.
+
+
+## 10A. Renderer follow-up — 2026-12-11
+
+- Latest GitHub Actions validation passed lint, typecheck, tests, coverage and production build.
+- The computer object is rendered with Pixi Graphics primitives until a dedicated production computer sprite is approved and registered. This avoids silently leaving an invisible selectable object when the DOM fallback is hidden.
+- Selection state is sampled after asynchronous texture loading so a selection made during startup is not lost.
+- The current renderer requests WebGL; when initialization or texture loading fails, the React/DOM scene remains the fallback. Actual WebGL-disabled/browser fallback behaviour still requires manual QA.
+- No browser screenshot or responsive visual acceptance is claimed from CI.

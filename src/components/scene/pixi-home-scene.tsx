@@ -14,7 +14,8 @@ const PLACEMENT:Record<string,{x:number;y:number;w:number;h:number;z:number}>={
 export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObject,onReadyChange}:Props){
  const host=useRef<HTMLDivElement>(null);
  const selectRef=useRef<(id:string)=>void>(()=>undefined);
- const initialSelectedId=useRef(selectedId);
+ const selectedIdRef=useRef(selectedId);
+ useEffect(()=>{selectedIdRef.current=selectedId;},[selectedId]);
  useEffect(()=>{
   let cancelled=false;let app:Application|undefined;let observer:ResizeObserver|undefined;
   const root=host.current;if(!root)return;
@@ -36,7 +37,17 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
      const node=new Container();node.position.set(p.x,p.y);node.zIndex=p.z;node.eventMode="static";node.cursor="pointer";node.hitArea=new Rectangle(0,0,p.w,p.h+34);
      const index=assetIds.indexOf(object.id);
      if(index>=0){const sprite=new Sprite(textures[index]);sprite.width=p.w;sprite.height=p.h;node.addChild(sprite);}
-     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===initialSelectedId.current?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
+     if(object.id==="computer-01"){
+      const computer=new Container();
+      const frame=new Graphics().roundRect(8,4,134,82,7).fill({color:0x25323d}).stroke({color:0x81939c,width:3});
+      const screen=new Graphics().roundRect(15,11,120,66,3).fill({color:0x102a35}).stroke({color:0x5e8d91,width:2});
+      const glow=new Graphics().roundRect(22,18,106,52,2).fill({color:0x315c63});
+      const stand=new Graphics().rect(67,86,16,20).fill({color:0x52616a});
+      const base=new Graphics().roundRect(48,104,54,7,3).fill({color:0x35434c});
+      const keyboard=new Graphics().roundRect(8,112,134,8,3).fill({color:0x8e9a98}).stroke({color:0x34424a,width:1});
+      computer.addChild(frame,screen,glow,stand,base,keyboard);node.addChild(computer);
+     }
+     const outline=new Graphics();outline.roundRect(-4,-4,p.w+8,p.h+8,14).stroke({color:0x55e4cb,width:5});outline.alpha=object.id===selectedIdRef.current?1:0;node.addChildAt(outline,0);outlines.set(object.id,outline);
      node.on("pointertap",()=>selectRef.current(object.id));stage.addChild(node);
     }
     selectRef.current=(id)=>{for(const [key,outline] of outlines)outline.alpha=key===id?1:0;onSelectObject(id);};

@@ -576,3 +576,10 @@
 - Removed prototype CSS room architecture/decor overlays from the active room scene so the committed environment plate is not visually duplicated.
 - Added filesystem-backed contract coverage for every runtime room, furniture and avatar asset path.
 - Added D-052 to clarify that PixiJS remains the accepted scene renderer; DOM integration is an incremental bridge, not a renderer reversal.
+
+
+## 2026-12-11 — Pixi starter-room follow-up
+
+- Added a Pixi Graphics workstation/computer presentation for the existing `computer-01` object, keeping its engine ID and hit target unchanged.
+- Read the latest selected object after async texture loading to avoid a stale startup highlight.
+- Latest pre-change renderer commit passed lint, typecheck, tests, coverage and production build. This follow-up requires a fresh CI run.

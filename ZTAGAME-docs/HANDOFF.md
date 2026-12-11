@@ -1032,3 +1032,12 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Existing DOM scene remains underneath the canvas as fallback. Simulation, actions and save behavior remain engine/React-owned.
 - Pending: renderer CI, placement calibration, keyboard/touch and reduced-motion QA, WebGL fallback verification, responsive browser screenshots at 320/390/768/1024/1440, console/overflow and save/reload regression.
 - Do not merge PR #1 or touch main/master without explicit approval.
+
+
+## 0C. Latest Pixi renderer checkpoint — 2026-12-11
+
+- Active branch: `feature/phase-2-visual-asset-integration`.
+- Latest known green validation before this checkpoint: commit `d2384fbacf990f8a281f92fb10168e7d1d5b832d`; lint, typecheck, tests, coverage and production build passed.
+- Follow-up changes on this branch add a Pixi-drawn workstation/computer and prevent stale selection state during asynchronous texture loading.
+- Keep the PR open and do not merge without explicit owner approval. Do not touch `main` or `master`.
+- Browser QA remains outstanding: inspect 320, 390, 768, 1024 and 1440 CSS px, touch/keyboard selection, reduced motion, WebGL failure fallback and persistence after reload. Do not mark these complete based on CI alone.

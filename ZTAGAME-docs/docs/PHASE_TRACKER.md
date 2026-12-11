@@ -1,8 +1,8 @@
 # Phase 2.5 — Visual integration tracker
 
-Last verified: 2026-12-10  
+Last verified: 2026-12-11
 Active branch: `feature/phase-2-visual-asset-integration`  
-Verified starting HEAD: `b1429e72d85a66d5180b5531b75b0f064aea8fd4`
+Verified starting HEAD: d2384fbacf990f8a281f92fb10168e7d1d5b832d
 
 This tracker separates asset delivery from runtime integration and acceptance. A checkbox is complete only when evidence exists in the repository or a recorded QA run.
 
@@ -53,3 +53,10 @@ This tracker separates asset delivery from runtime integration and acceptance. A
 ## Current gate
 
 PixiJS 8.23.0 is installed and the first client-side renderer is implemented. The existing DOM scene remains behind the canvas as fallback. The dependency commit passed lint, typecheck, tests, coverage and production build. Renderer CI and browser QA are pending; do not mark Phase 2.5 complete yet.
+
+## Latest renderer integration checkpoint — 2026-12-11
+
+- Latest Pixi renderer commit passed GitHub Actions: lint, typecheck, unit tests, coverage and production build.
+- The computer/workstation object now has a Pixi-drawn monitor, stand and keyboard because the current asset map has no dedicated computer sprite. It remains mapped to the existing `computer-01` engine object and hit target.
+- Selection state is read from a ref at texture-load completion, avoiding a stale initial selection if a player selects an object while the renderer is loading.
+- Browser visual calibration, touch/keyboard QA and renderer-failure testing remain open; CI success is not browser QA evidence.
