@@ -25,8 +25,9 @@ const MOBILE:Record<string,Placement>={
 export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObject,onReadyChange}:Props){
  const host=useRef<HTMLDivElement>(null);
  const selectRef=useRef<(id:string)=>void>(()=>undefined);
+ const glowsRef=useRef<Map<string,Graphics>>(new Map());
  const selectedIdRef=useRef(selectedId);
- useEffect(()=>{selectedIdRef.current=selectedId;},[selectedId]);
+ useEffect(()=>{selectedIdRef.current=selectedId;for(const [id,glow] of glowsRef.current)glow.alpha=id===selectedId?1:0;},[selectedId]);
  useEffect(()=>{
   let cancelled=false;let app:Application|undefined;let observer:ResizeObserver|undefined;
   let initialized=false;let destroyed=false;
@@ -47,7 +48,7 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     const assetIds=Object.keys(HOME_OBJECT_ASSET_BY_INSTANCE);
     const nodes=new Map<string,Container>();
     const labels=new Map<string,Text>();
-    const selectionGlows=new Map<string,Graphics>();
+    const selectionGlows=new Map<string,Graphics>();glowsRef.current=selectionGlows;
     const computerNodes=new Map<string,Container>();
     for(const object of objects){
      const p=DESKTOP[object.id];if(!p)continue;
@@ -103,16 +104,14 @@ export default function PixiHomeScene({objects,avatarBase,selectedId,onSelectObj
     observer=new ResizeObserver(resize);observer.observe(root);resize();
     onReadyChange(true);
    }catch{
-    root.dataset.renderer="fallback";onReadyChange(false);destroyApp();
+    if(!cancelled){root.dataset.renderer="fallback";onReadyChange(false);}destroyApp();
    }
   };
   void start();
-  return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;destroyApp();onReadyChange(false);};
+  return()=>{cancelled=true;observer?.disconnect();selectRef.current=()=>undefined;glowsRef.current=new Map();destroyApp();onReadyChange(false);};
  },[objects,avatarBase,onSelectObject,onReadyChange]);
  return <div className="pixi-home-scene">
   <div ref={host} className="pixi-home-canvas" aria-label="Interactive starter room"/>
-  <div className="scene-accessible-controls" role="group" aria-label="Select a room object">
-   {objects.map(object=><button key={object.id} type="button" aria-pressed={selectedId===object.id} onClick={()=>selectRef.current(object.id)}>Select {object.name}</button>)}
-  </div>
+
  </div>;
 }

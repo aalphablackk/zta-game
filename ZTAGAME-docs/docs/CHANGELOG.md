@@ -596,3 +596,10 @@
 - Updated the Pixi scene with larger furniture/player bounds, floor-contact selection glow, a portrait-specific mobile composition, viewport-matched landscape logical dimensions and responsive workstation alignment.
 - The lifecycle fix remains verified by green push and PR CI; the latest composition commit is undergoing fresh CI.
 - Browser visual acceptance remains pending owner retest; no manual screenshot QA is claimed.
+
+## Interface recovery — 2026-12-20
+- Dedicated branch: feature/fix-zta-interface, from visual integration HEAD 0ed5e896e147f7b60ce3d423656aa04c9817f94f. PR #1 stays untouched. Earlier landing branches contain no engine; do not replace the playable route with them.
+- Source findings: the higher-z-index Pixi host intercepted fallback interaction; hidden keyboard controls were clipped and depended on renderer initialization; selection glows were not synchronized from external React selection; onboarding used letter placeholders despite registered avatar art.
+- Changes: client-only dynamic renderer import; hide and disable renderer input until ready; visible React object picker with 44px targets, independent of Pixi; synchronize selection; ignore late cancelled initialization errors; real avatar previews; accurate day label. Engine and save format unchanged.
+- Alpha Design Intelligence UI/UX skill consulted: keyboard, touch, contrast, progressive disclosure, responsive layout. ZTA VISUALS.md remains authoritative. No design search executed, no new paid assets or hosting.
+- Browser connector unavailable (originating browser context required). Source findings are not a reproduced browser failure. Browser QA, visual calibration, WebGL/context loss, save reload, and owner acceptance remain open. Unimplemented navigation destinations remain disabled, not claimed complete.

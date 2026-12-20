@@ -7,7 +7,9 @@ import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
 import { loadGame, serializeGame } from "../engine/save";
 import type { AvatarBase, GameState } from "../engine/types";
 import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../content/assets";
-import PixiHomeScene from "../components/scene/pixi-home-scene";
+import dynamic from "next/dynamic";
+
+const PixiHomeScene = dynamic(() => import("../components/scene/pixi-home-scene"), { ssr: false });
 
 const SAVE_KEY = "zta.local-save.v2";
 const OBJECT_ART: Record<string, string> = {
@@ -133,8 +135,8 @@ export default function GameClient() {
       <input id="player-name" value={displayName} maxLength={24} onChange={(event) => setDisplayName(event.target.value)} required />
       <span className="form-label">Choose your character</span>
       <div className="avatar-choices">
-        <button type="button" className={avatarBase === "male" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("male")} aria-pressed={avatarBase === "male"}><span className="choice-avatar male-choice">M</span><span>Male</span></button>
-        <button type="button" className={avatarBase === "female" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("female")} aria-pressed={avatarBase === "female"}><span className="choice-avatar female-choice">F</span><span>Female</span></button>
+        <button type="button" className={avatarBase === "male" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("male")} aria-pressed={avatarBase === "male"}><span className="choice-avatar male-choice"><Avatar base="male" /></span><span>Male</span></button>
+        <button type="button" className={avatarBase === "female" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("female")} aria-pressed={avatarBase === "female"}><span className="choice-avatar female-choice"><Avatar base="female" /></span><span>Female</span></button>
       </div>
       <button className="primary-button" type="submit">Enter your home <span aria-hidden="true">↗</span></button>
       {error && <p className="error-message" role="alert">{error}</p>}
@@ -159,7 +161,7 @@ export default function GameClient() {
 
     <section className="world-intro">
       <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>Make yourself at home.</h1><p>A new day, a familiar space, and a life that&rsquo;s yours to shape.</p></div>
-      <div className="world-date-chip"><span className="date-spark">✦</span><span><strong>YOUR FIRST DAY</strong><small>{game.clock.remainingMinutes.toLocaleString()} minutes remaining</small></span></div>
+      <div className="world-date-chip"><span className="date-spark">✦</span><span><strong>DAY {game.clock.day}</strong><small>{game.clock.remainingMinutes.toLocaleString()} minutes remaining</small></span></div>
     </section>
 
     <section className="life-hub-layout">
@@ -177,6 +179,7 @@ export default function GameClient() {
 
       <div className="life-hub-main">
         <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
+          <div className={pixiReady ? "room-renderer ready" : "room-renderer"} aria-hidden="true">
           <PixiHomeScene
             objects={sceneObjects}
             avatarBase={game.identity.appearance.avatarBase}
@@ -184,6 +187,7 @@ export default function GameClient() {
             onSelectObject={handleSceneSelection}
             onReadyChange={handlePixiReady}
           />
+          </div>
           <div className={pixiReady ? "scene-dom-fallback scene-dom-fallback-hidden" : "scene-dom-fallback"} aria-hidden={pixiReady}>
           <div className="scene-glow" />
           {/* The environment plate supplies the room architecture and decor.
@@ -203,6 +207,7 @@ export default function GameClient() {
         </div>
 
         <aside className="interaction-panel world-interaction">
+          <div className="room-object-picker" role="group" aria-label="Select a room object">{sceneObjects.map(object => <button type="button" key={object.id} aria-pressed={selectedId === object.id} onClick={() => handleSceneSelection(object.id)}>{object.name}</button>)}</div>
           <div className="panel-heading"><div><span className="panel-kicker">YOUR SPACE</span><h2>What would you like to do?</h2></div><span className="panel-orbit">✦</span></div>
           {selected ? <><div className="selected-object-title"><span className="selected-object-icon"><ObjectIllustration id={selectedId}/></span><div><h3>{selected.definition.name}</h3><p>At home <span>·</span> Ready to use</p></div></div>
             <p className="panel-description">{selectedId === "bed-01" ? "Take a moment to rest, nap or get some proper sleep." : selectedId === "wardrobe-01" ? "Pick an outfit that feels like you. Your style, your choice." : selectedId === "desk-01" ? "Give your ideas some room. Learn, write and make plans." : selectedId === "computer-01" ? "Explore something new or spend time creating music." : "Slow down, get comfortable and enjoy a quiet moment."}</p>
