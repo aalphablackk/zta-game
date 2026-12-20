@@ -1061,3 +1061,8 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Previous interface repair cbdfbbe passed push and PR CI (50562744500, 50562756984).
 - Added Home/Day/Career/More navigation, completed-activity timeline, explicit sleep/end-day action through existing endDay, starter jobs through performActivity, skills and downloadable save backup. No engine or schema changes. People/Inventory remain disabled; backup import, wardrobe rendering and full career paths remain future work.
 - Browser visual acceptance remains open. New CI results must be checked before claiming verification. No deployment, merge or paid services.
+
+## Canonical PDF fidelity pass — 2026-12-20
+- Owner supplied the current four-page PDF again. Page 2: contextual scenes; page 3: illustrated life hub, open mic, gym and wardrobe; page 4: character identity, wardrobe, money/career and simulated investing. Reference art/sample figures are not runtime state.
+- Corrected prior CI lint error (unescaped apostrophe in life-panel). Applied canonical palette and teal primary controls; portrait-based avatar selection, player portrait HUD, daily-plan summary and illustrated day/career/profile headers, real wallet balance. Existing engine and assets retained.
+- These are initial fidelity changes, not pixel-matched screenshots. Full character appearance, wardrobe saved looks, contextual minigames, investing and browser visual acceptance remain outstanding. No simulated metrics fabricated. New CI pending; no deployment or merge.

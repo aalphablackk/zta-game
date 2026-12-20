@@ -161,10 +161,10 @@ export default function GameClient() {
     <form className="character-form" onSubmit={startNewGame}>
       <label htmlFor="player-name">What should we call you?</label>
       <input id="player-name" value={displayName} maxLength={24} onChange={(event) => setDisplayName(event.target.value)} required />
-      <span className="form-label">Choose your character</span>
+      <h2 className="identity-title">Create your character</h2><span className="form-label">Choose your character base</span>
       <div className="avatar-choices">
-        <button type="button" className={avatarBase === "male" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("male")} aria-pressed={avatarBase === "male"}><span className="choice-avatar male-choice"><Avatar base="male" /></span><span>Male</span></button>
-        <button type="button" className={avatarBase === "female" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("female")} aria-pressed={avatarBase === "female"}><span className="choice-avatar female-choice"><Avatar base="female" /></span><span>Female</span></button>
+        <button type="button" className={avatarBase === "male" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("male")} aria-pressed={avatarBase === "male"}><span className="choice-avatar male-choice"><img src="/assets/characters/portraits/character-portrait-male-average-short-v01.png" alt="" /></span><span>Male</span></button>
+        <button type="button" className={avatarBase === "female" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("female")} aria-pressed={avatarBase === "female"}><span className="choice-avatar female-choice"><img src="/assets/characters/portraits/character-portrait-female-average-bun-v01.png" alt="" /></span><span>Female</span></button>
       </div>
       <button className="primary-button" type="submit">Enter your home <span aria-hidden="true">↗</span></button>
       {error && <p className="error-message" role="alert">{error}</p>}
@@ -176,7 +176,7 @@ export default function GameClient() {
     <header className="game-topbar world-topbar">
       <div className="game-brand">ZTA<span>.</span><small>ZERO TO ALPHA</small></div>
       <div className="world-location"><span className="live-dot" /> {view === "home" ? "STARTER HOME / MAIN ROOM" : view === "day" ? "YOUR DAY" : view === "career" ? "LOCAL OPPORTUNITIES" : "YOUR PROFILE"}</div>
-      <div className="topbar-player"><span className="player-initial">{game.identity.displayName.slice(0,1).toUpperCase()}</span><span>{game.identity.displayName}</span></div>
+      <div className="topbar-player"><span className="player-initial"><img alt="" src={`/assets/characters/portraits/character-portrait-${game.identity.appearance.avatarBase === "male" ? "male-average-short" : "female-average-bun"}-v01.png`} /></span><span>{game.identity.displayName}</span></div>
     </header>
 
     <section className="world-hud" aria-label="Your life status">
@@ -235,6 +235,7 @@ export default function GameClient() {
         </div>
 
         <aside className="interaction-panel world-interaction">
+          <div className="room-day-summary"><span className="panel-kicker">TODAY’S PLAN · 24H</span><strong>{Math.floor(game.clock.remainingMinutes / 60)}h {game.clock.remainingMinutes % 60}m left</strong><progress max={1440} value={game.clock.minuteOfDay} aria-label="Daily time used" /><button type="button" onClick={() => navigate("day")}>View your day <span aria-hidden="true">↗</span></button></div>
           <div className="room-object-picker" role="group" aria-label="Select a room object">{sceneObjects.map(object => <button type="button" key={object.id} aria-pressed={selectedId === object.id} onClick={() => handleSceneSelection(object.id)}>{object.name}</button>)}</div>
           <div className="panel-heading"><div><span className="panel-kicker">YOUR SPACE</span><h2>What would you like to do?</h2></div><span className="panel-orbit">✦</span></div>
           {selected ? <><div className="selected-object-title"><span className="selected-object-icon"><ObjectIllustration id={selectedId}/></span><div><h3>{selected.definition.name}</h3><p>At home <span>·</span> Ready to use</p></div></div>
