@@ -8,6 +8,10 @@ import { loadGame, serializeGame } from "../engine/save";
 import type { AvatarBase, GameState } from "../engine/types";
 import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../content/assets";
 import dynamic from "next/dynamic";
+import { LifePanel } from "../components/life-panel";
+import { endDay } from "../engine/dayTransition";
+import { performActivity } from "../engine/activity";
+import { getZeroJobs } from "../engine/zeroJobs";
 
 const PixiHomeScene = dynamic(() => import("../components/scene/pixi-home-scene"), { ssr: false });
 
@@ -53,6 +57,7 @@ export default function GameClient() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [pixiReady, setPixiReady] = useState(false);
+  const [view, setView] = useState<"home" | "day" | "career" | "more">("home");
 
   useEffect(() => {
     let active = true;
@@ -101,6 +106,7 @@ export default function GameClient() {
     try {
       const next = createInitialState({ displayName, avatarBase, seed: Math.floor(Math.random() * 2_147_483_647) });
       setGame(next);
+      setView("home");
       setSelectedId("bed-01");
       setSelectedActionId(null);
       setError("");
@@ -125,6 +131,28 @@ export default function GameClient() {
     }
   }
 
+  function finishDay(minutes: number) {
+    if (!game) return;
+    try {
+      setGame(endDay(game, { transitionId: `day-${game.clock.day}`, sleepMinutes: minutes, sleepQuality: 1 }));
+      setSelectedActionId(null); setError(""); setMessage("A new day begins.");
+    } catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to end the day."); }
+  }
+  function workJob(id: string) {
+    if (!game) return;
+    const job = getZeroJobs().find(item => item.id === id);
+    if (!job) return;
+    try { setGame(performActivity(game, job).state); setError(""); setMessage(job.title + " completed."); }
+    catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to complete the job."); }
+  }
+  function exportSave() {
+    if (!game) return;
+    const url = URL.createObjectURL(new Blob([serializeGame(game)], {type:"application/json"}));
+    const link = document.createElement("a"); link.href = url; link.download = "zta-save.json"; link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+  function navigate(next: typeof view) { setView(next); setError(""); setMessage(""); setSelectedActionId(null); }
+
   if (!hydrated) return <main className="game-loading" aria-live="polite"><span className="loading-mark">ZTA</span><p>Preparing your home…</p></main>;
 
   if (!game) return <main className="welcome-screen">
@@ -147,7 +175,7 @@ export default function GameClient() {
   return <main className="game-shell zta-world-shell">
     <header className="game-topbar world-topbar">
       <div className="game-brand">ZTA<span>.</span><small>ZERO TO ALPHA</small></div>
-      <div className="world-location"><span className="live-dot" /> STARTER HOME <span className="location-divider">/</span> MAIN ROOM</div>
+      <div className="world-location"><span className="live-dot" /> {view === "home" ? "STARTER HOME / MAIN ROOM" : view === "day" ? "YOUR DAY" : view === "career" ? "LOCAL OPPORTUNITIES" : "YOUR PROFILE"}</div>
       <div className="topbar-player"><span className="player-initial">{game.identity.displayName.slice(0,1).toUpperCase()}</span><span>{game.identity.displayName}</span></div>
     </header>
 
@@ -160,7 +188,7 @@ export default function GameClient() {
     </section>
 
     <section className="world-intro">
-      <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>Make yourself at home.</h1><p>A new day, a familiar space, and a life that&rsquo;s yours to shape.</p></div>
+      <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>{view === "home" ? "Make yourself at home." : view === "day" ? "Make time for what matters." : view === "career" ? "Take your next step." : "A life of your own."}</h1><p>{view === "home" ? "A familiar space, and a life that is yours to shape." : "Your choices shape the days ahead."}</p></div>
       <div className="world-date-chip"><span className="date-spark">✦</span><span><strong>DAY {game.clock.day}</strong><small>{game.clock.remainingMinutes.toLocaleString()} minutes remaining</small></span></div>
     </section>
 
@@ -168,16 +196,16 @@ export default function GameClient() {
       <aside className="world-rail" aria-label="Main navigation">
         <div className="rail-avatar">{game.identity.displayName.slice(0,1).toUpperCase()}</div>
         <span className="rail-separator" />
-        <button className="rail-link active" aria-current="page" aria-label="Home"><span>⌂</span><small>HOME</small></button>
-        <button className="rail-link" disabled title="Day planner is coming in a future gameplay update"><span>▦</span><small>DAY</small></button>
-        <button className="rail-link" disabled title="Career gameplay is coming in a future gameplay update"><span>↗</span><small>CAREER</small></button>
+        <button type="button" className={`rail-link ${view === "home" ? "active" : ""}`} aria-current={view === "home" ? "page" : undefined} onClick={() => navigate("home")}><span aria-hidden="true">⌂</span><small>HOME</small></button>
+        <button type="button" className={`rail-link ${view === "day" ? "active" : ""}`} aria-current={view === "day" ? "page" : undefined} onClick={() => navigate("day")}><span aria-hidden="true">▦</span><small>DAY</small></button>
+        <button type="button" className={`rail-link ${view === "career" ? "active" : ""}`} aria-current={view === "career" ? "page" : undefined} onClick={() => navigate("career")}><span aria-hidden="true">↗</span><small>CAREER</small></button>
         <button className="rail-link" disabled title="People and relationships are coming in a future gameplay update"><span>♡</span><small>PEOPLE</small></button>
         <button className="rail-link" disabled title="Inventory is coming in a future gameplay update"><span>▣</span><small>BAG</small></button>
         <span className="rail-spacer" />
-        <button className="rail-link" disabled title="More features are coming in a future gameplay update"><span>⋯</span><small>MORE</small></button>
+        <button type="button" className={`rail-link ${view === "more" ? "active" : ""}`} aria-current={view === "more" ? "page" : undefined} onClick={() => navigate("more")}><span aria-hidden="true">⋯</span><small>MORE</small></button>
       </aside>
 
-      <div className="life-hub-main">
+      <div className="life-hub-main" hidden={view !== "home"}>
         <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
           <div className={pixiReady ? "room-renderer ready" : "room-renderer"} aria-hidden="true">
           <PixiHomeScene
@@ -219,16 +247,17 @@ export default function GameClient() {
           <div className="panel-footer"><span className={"save-indicator" + (saveStatus === "error" ? " save-error" : "")}><i /> {saveStatus === "saved" ? "SAVED ON THIS DEVICE" : "SAVE ERROR"}</span><span>DAY {game.clock.day}</span></div>
         </aside>
       </div>
+      {view !== "home" && <LifePanel view={view} game={game} onEndDay={finishDay} onWork={workJob} onExport={exportSave} message={message} error={error} />}
     </section>
 
     <nav className="mobile-game-nav" aria-label="Main navigation">
-      <button className="mobile-nav-link active" aria-current="page"><span>⌂</span><small>Home</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>▦</span><small>Day</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>↗</span><small>Career</small></button>
+      <button type="button" className={`mobile-nav-link ${view === "home" ? "active" : ""}`} aria-current={view === "home" ? "page" : undefined} onClick={() => navigate("home")}><span aria-hidden="true">⌂</span><small>Home</small></button>
+      <button type="button" className={`mobile-nav-link ${view === "day" ? "active" : ""}`} aria-current={view === "day" ? "page" : undefined} onClick={() => navigate("day")}><span aria-hidden="true">▦</span><small>Day</small></button>
+      <button type="button" className={`mobile-nav-link ${view === "career" ? "active" : ""}`} aria-current={view === "career" ? "page" : undefined} onClick={() => navigate("career")}><span aria-hidden="true">↗</span><small>Career</small></button>
       <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>♡</span><small>People</small></button>
       <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>▣</span><small>Bag</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>⋯</span><small>More</small></button>
+      <button type="button" className={`mobile-nav-link ${view === "more" ? "active" : ""}`} aria-current={view === "more" ? "page" : undefined} onClick={() => navigate("more")}><span aria-hidden="true">⋯</span><small>More</small></button>
     </nav>
-    <footer className="game-footer world-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setMessage(""); setError(""); setSaveStatus("saved"); } catch { setError("The browser would not let ZTA clear this local save. Your current game has not been reset."); } } }}>Reset local game</button></footer>
+    <footer className="game-footer world-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setView("home"); setMessage(""); setError(""); setSaveStatus("saved"); } catch { setError("The browser would not let ZTA clear this local save. Your current game has not been reset."); } } }}>Reset local game</button></footer>
   </main>;
 }

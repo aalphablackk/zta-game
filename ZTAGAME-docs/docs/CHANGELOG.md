@@ -603,3 +603,8 @@
 - Changes: client-only dynamic renderer import; hide and disable renderer input until ready; visible React object picker with 44px targets, independent of Pixi; synchronize selection; ignore late cancelled initialization errors; real avatar previews; accurate day label. Engine and save format unchanged.
 - Alpha Design Intelligence UI/UX skill consulted: keyboard, touch, contrast, progressive disclosure, responsive layout. ZTA VISUALS.md remains authoritative. No design search executed, no new paid assets or hosting.
 - Browser connector unavailable (originating browser context required). Source findings are not a reproduced browser failure. Browser QA, visual calibration, WebGL/context loss, save reload, and owner acceptance remain open. Unimplemented navigation destinations remain disabled, not claimed complete.
+
+## Playable navigation checkpoint — 2026-12-20
+- Previous interface repair cbdfbbe passed push and PR CI (50562744500, 50562756984).
+- Added Home/Day/Career/More navigation, completed-activity timeline, explicit sleep/end-day action through existing endDay, starter jobs through performActivity, skills and downloadable save backup. No engine or schema changes. People/Inventory remain disabled; backup import, wardrobe rendering and full career paths remain future work.
+- Browser visual acceptance remains open. New CI results must be checked before claiming verification. No deployment, merge or paid services.
