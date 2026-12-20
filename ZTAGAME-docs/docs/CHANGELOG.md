@@ -613,3 +613,8 @@
 - Owner supplied the current four-page PDF again. Page 2: contextual scenes; page 3: illustrated life hub, open mic, gym and wardrobe; page 4: character identity, wardrobe, money/career and simulated investing. Reference art/sample figures are not runtime state.
 - Corrected prior CI lint error (unescaped apostrophe in life-panel). Applied canonical palette and teal primary controls; portrait-based avatar selection, player portrait HUD, daily-plan summary and illustrated day/career/profile headers, real wallet balance. Existing engine and assets retained.
 - These are initial fidelity changes, not pixel-matched screenshots. Full character appearance, wardrobe saved looks, contextual minigames, investing and browser visual acceptance remain outstanding. No simulated metrics fabricated. New CI pending; no deployment or merge.
+
+## 2026-12-20 — Connected playable life slice
+- Illustrated World navigation, seven interactive catalog-derived encounters, safe and automatic outcomes.
+- Persisted milestones, song drafts/releases/royalties, stall inventory/revenue, relationships/memories, simulated market fund and savings ledger.
+- Backward-compatible optional save extension, import validation, pronouns and avatar choice; regression coverage for day settlement and seven-figure balances.

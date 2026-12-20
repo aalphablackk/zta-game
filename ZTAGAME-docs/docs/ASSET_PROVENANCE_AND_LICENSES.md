@@ -18,3 +18,6 @@ Status: working-package provenance register; legal review still required before 
 
 ## Status rule
 Generated or authored files remain `generated-unintegrated` until manual visual/audio review, runtime integration and owner acceptance are complete.
+
+### 2026-12-20 illustrated hub world plates
+`public/assets/zta-hub/{rap,gym,people,race}.webp`: original AI-generated illustrations created for ZTA, optimized to 1280px wide. No external stock asset or third-party game artwork incorporated. Distinct scene composition; the race plate represents licensed track simulation.

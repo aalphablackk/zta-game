@@ -193,3 +193,8 @@ Reason: remove ambiguity between the accepted renderer architecture and the deli
 - Owner supplied the current four-page PDF again. Page 2: contextual scenes; page 3: illustrated life hub, open mic, gym and wardrobe; page 4: character identity, wardrobe, money/career and simulated investing. Reference art/sample figures are not runtime state.
 - Corrected prior CI lint error (unescaped apostrophe in life-panel). Applied canonical palette and teal primary controls; portrait-based avatar selection, player portrait HUD, daily-plan summary and illustrated day/career/profile headers, real wallet balance. Existing engine and assets retained.
 - These are initial fidelity changes, not pixel-matched screenshots. Full character appearance, wardrobe saved looks, contextual minigames, investing and browser visual acceptance remain outstanding. No simulated metrics fabricated. New CI pending; no deployment or merge.
+
+### 2026-12-20 — Local-first connected gameplay checkpoint
+- Add optional life progress to existing v2 saves; older saves retain wallet and skills and start a ledger at their current balance. Avoid fabricated historical transactions.
+- Implement explicit daily settlement and safe/untimed encounter adaptations before full timing/reaction archetypes. Record original supplemental event IDs and test provenance. All currency is fictional integer cents. No cloud infrastructure or phase-completion claim.
+- New scene images are original generated game art; four optimized WebP plates are scoped to the illustrated hub, not a replacement for the reusable asset catalog or the long-term PixiJS renderer decision.

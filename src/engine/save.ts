@@ -1,3 +1,4 @@
+import { validateLife } from "./lifeState";
 import type { GameState } from "./types";
 import { validateAppearance } from "./character";
 import { createStarterHome } from "./home";
@@ -39,6 +40,8 @@ export function loadGame(serialized: string): GameState {
   }
   const errors = validateAppearance(parsed.identity.appearance);
   if (errors.length) throw new Error(errors.join(" "));
-  if (!Number.isSafeInteger(parsed.moneyCents)) throw new Error("Save money must be integer cents.");
+  if (parsed.life !== undefined) validateLife(parsed.life);
+  if (!Number.isSafeInteger(parsed.moneyCents) || parsed.moneyCents < 0) throw new Error("Save money must be integer cents.");
+  if (!Number.isSafeInteger(parsed.clock.day) || parsed.clock.day < 1 || !Number.isSafeInteger(parsed.clock.minuteOfDay) || !Number.isSafeInteger(parsed.clock.remainingMinutes) || parsed.clock.minuteOfDay < 0 || parsed.clock.remainingMinutes < 0 || parsed.clock.minuteOfDay + parsed.clock.remainingMinutes !== 1440 || !Array.isArray(parsed.completedActivities) || !parsed.skills || !parsed.flags) throw new Error("Invalid day or activity state.");
   return parsed;
 }

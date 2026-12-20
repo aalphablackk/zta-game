@@ -272,3 +272,33 @@
 .zg-beat-pattern>div.done span {background:#08766c;color:#fff;}
 .zg-beat-choices button {justify-content:center;padding:9px 5px;font-size:13px;}
 @media(max-width:680px) {.zg-context{grid-template-columns:1fr;gap:10px;}.zg-context-art{border-radius:15px;}.zg-context-controls h2{font-size:20px;}}
+
+/* Connected world and persistent life panels. */
+.zg-world {display:grid;gap:18px;max-width:1180px;margin:0 auto;width:100%}
+.zg-world-heading h1{margin:0;font-size:clamp(1.6rem,3vw,2.4rem)}
+.zg-world-heading p{margin:6px 0;color:var(--zg-muted)}
+.zg-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.zg-world-card{overflow:hidden;text-align:left;padding:0!important;border-radius:16px;cursor:pointer;color:inherit}
+.zg-world-card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.zg-world-card div{padding:14px;display:grid;grid-template-columns:1fr auto;gap:5px}
+.zg-world-card small{grid-row:2;opacity:.8}.zg-world-card div>span{grid-column:2;grid-row:1/3;align-self:center;color:var(--zg-gold)}
+.zg-world-card:disabled{opacity:.55;cursor:default}.zg-world-card:hover:not(:disabled){border-color:var(--zg-gold)}
+.zg-world-scene{background-position:center!important}.zg-world-scene .zg-scene-avatar{max-height:68%;left:24%;object-fit:contain;}
+.zg-relationship{display:grid;grid-template-columns:80px 1fr auto;align-items:center;gap:12px;padding:10px 0}
+.zg-relationship progress{width:100%;accent-color:#49edbd}
+.zg-milestones{display:grid;gap:8px}.zg-milestones>div{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #303547}
+.zg-milestones small{margin-left:auto;opacity:.75}.zg-milestone-done{color:#49edbd}
+.zg-release{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #303547;padding-top:12px}.zg-release small{display:block;opacity:.8}
+.zg-balance-grid,.zg-money-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.zg-balance-grid>div{padding:12px;background:#171d30;border:1px solid #303547;border-radius:10px;min-width:0}.zg-balance-grid strong{display:block;font-size:1.1rem;overflow-wrap:anywhere}
+.zg-shell input,.zg-create select{max-width:100%}.zg-create select{background:#171d30;color:inherit;border:1px solid #303547;padding:12px;border-radius:8px}
+.zg-section form{display:grid;gap:10px}.zg-section button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:780px){.zg-world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.zg-world-grid{grid-template-columns:1fr 1fr;gap:8px}.zg-world-card div{padding:10px}.zg-world-card strong{font-size:.88rem}.zg-nav button{min-width:0!important;padding-inline:4px!important}.zg-nav button strong{font-size:.65rem}}
+/* Six destinations fit one row, including the narrow mobile viewport. */
+.zg-nav{grid-template-columns:repeat(6,minmax(0,1fr));}
+.zg-nav button{min-width:0;}
+.zg-relationship progress{appearance:none;height:8px;border:none;border-radius:99px;overflow:hidden;background:#303547}
+.zg-relationship progress::-webkit-progress-bar{background:#303547;border-radius:99px}
+.zg-relationship progress::-webkit-progress-value{background:#49edbd;border-radius:99px}
+.zg-relationship progress::-moz-progress-bar{background:#49edbd;border-radius:99px}
