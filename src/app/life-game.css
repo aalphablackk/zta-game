@@ -302,3 +302,12 @@
 .zg-relationship progress::-webkit-progress-bar{background:#303547;border-radius:99px}
 .zg-relationship progress::-webkit-progress-value{background:#49edbd;border-radius:99px}
 .zg-relationship progress::-moz-progress-bar{background:#49edbd;border-radius:99px}
+.zg-music-road{display:flex;justify-content:space-between;position:relative;gap:8px;padding:10px 0}
+.zg-music-road:before{content:"";position:absolute;top:26px;left:15%;right:15%;height:2px;background:#3c4057}
+.zg-music-road>div{position:relative;display:grid;justify-items:center;gap:8px;text-align:center;flex:1;color:#abb0be;font-size:.78rem}
+.zg-music-road>div>span{background:#262b3f;border:1px solid #5e6178;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.zg-music-road .zg-road-active{color:#50edc5}.zg-music-road .zg-road-active span{border-color:#50edc5}
+.zg-gate-row{display:grid;gap:5px}.zg-gate-row>div{display:flex;justify-content:space-between;gap:8px}.zg-gate-row strong{font-size:.89rem}.zg-gate-row small{white-space:nowrap}
+.zg-gate-row progress{width:100%;height:7px;accent-color:#50edc5}
+.zg-section select{background:#171d30;color:inherit;border:1px solid #303547;padding:10px;border-radius:8px}
+.zg-release{flex-wrap:wrap}

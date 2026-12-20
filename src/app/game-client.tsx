@@ -17,6 +17,7 @@ import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
 import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
 import { CareerProgress, MoneyPanel, WorldPlay } from "../components/world-play";
 import { getLife } from "../engine/lifeState";
+import { getMusicProgress } from "../engine/musicCareer";
 import "./life-game.css";
 
 const SAVE_KEY = "zta.local-save.v2";
@@ -189,6 +190,8 @@ export default function GameClient() {
   const job = getZeroJobs().find(item => item.id === jobId);
   const currentTop = game.identity.appearance.equipped.tops;
   const musicXp = game.skills["music-production"] ?? 0;
+  const musicProgress=getMusicProgress(game);
+  const life=getLife(game);
   const recent = game.completedActivities.slice().reverse();
 
   return <main className="zg-shell">
@@ -229,7 +232,7 @@ export default function GameClient() {
       </section>
       <div className="zg-home-side">
         <DayPlan game={game} open={() => navigate("day")}/>
-        <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{musicXp ? "Building your sound" : "Beginner"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div><button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button></section>
+        <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{life.direction==="music"?musicProgress.title:life.direction==="business"?"Market entrepreneur":"Free roam"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div><button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button><button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>View path <span>→</span></button></section>
       </div>
       <section className="zg-panel zg-room-actions">
         <header className="zg-panel-head"><h2>At home</h2><span>Choose an activity</span></header>
@@ -246,6 +249,8 @@ export default function GameClient() {
       <section className="zg-detail-art" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }}><Character base={base} top={currentTop}/><div><h1>Your day</h1><p>Day {game.clock.day} · {formatGameTime(game.clock.minuteOfDay)}</p></div></section>
       <div className="zg-detail-content"><DayPlan game={game} open={() => navigate("home")} label="Back home"/>
       <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
+      <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
+      {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
       <section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
     </div>}
 
@@ -278,7 +283,7 @@ export default function GameClient() {
 
     {view === "more" && <div className="zg-detail-grid">
       <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div></section>
-      <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section><section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
+      <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
     </div>}
 
     {(message || error) && <div className={error ? "zg-feedback zg-error" : "zg-feedback"} role={error ? "alert" : "status"}>{error || message}</div>}

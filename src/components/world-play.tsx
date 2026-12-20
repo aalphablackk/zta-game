@@ -5,6 +5,7 @@ import type { GameState } from "../engine/types";
 import { LIFE_EVENTS, type LifeEvent } from "../content/life-events";
 import { getLife, transfer } from "../engine/lifeState";
 import { resolveLifeEvent, writeSong, publishSong, businessAction, pathMilestones } from "../engine/lifeActions";
+import { getMusicProgress, musicAction, PERSONAS, REPERTOIRE } from "../engine/musicCareer";
 import { hubAvatar } from "../content/hub-art";
 
 type Commit = (fn:(game:GameState)=>GameState,note:string)=>void;
@@ -48,14 +49,24 @@ export function CareerProgress({game,commit}:{game:GameState;commit:Commit}){
   const [title,setTitle]=useState("");
   const l=getLife(game);
   const milestone=pathMilestones(game);
+  const music=getMusicProgress(game);
   return <>
     <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>My path</h2><span>{milestone.filter(m=>m.done).length}/{milestone.length} milestones</span></header>
       <div className="zg-object-tabs">{(["music","business","explore"] as const).map(direction=><button key={direction} aria-pressed={l.direction===direction} onClick={()=>commit(g=>({...g,life:{...getLife(g),direction}}),"Direction updated. All skills are kept.")}>{direction==="explore"?"Free roam":direction}</button>)}</div>
       <div className="zg-milestones">{milestone.filter(m=>m.lane==="Life"||l.direction==="explore"||m.lane.toLowerCase()===l.direction).map(m=><div key={m.title}><span className={m.done?"zg-milestone-done":""}>{m.done?"✓":"○"}</span><strong>{m.title}</strong><small>{m.lane}</small></div>)}</div>
     </section>
+    <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Musician path</h2><span>Tier {music.tier}</span></header>
+      <div className="zg-music-road">{["Bedroom Dreamer","Busker","Local Act"].map((name,i)=><div key={name} className={i<=music.tier?"zg-road-active":""}><span>{i<music.tier?"✓":i===music.tier?"●":"○"}</span><strong>{name}</strong></div>)}</div>
+      <h3>{music.tier===2?"Local Act unlocked":music.tier===0?"Next: Busker":"Next: Local Act"}</h3>
+      {(music.tier===0?music.gate1:music.gate2).map(r=><div key={r.label} className="zg-gate-row"><div><strong>{r.label}</strong><small>{r.currency?money(r.current)+" / "+money(r.goal):r.current+" / "+r.goal}</small></div><progress max={r.goal} value={Math.min(r.goal,r.current)}/></div>)}
+      <h3>Rehearse your set</h3><div className="zg-money-actions">{REPERTOIRE.map(song=><button key={song} className="zg-secondary" disabled={game.clock.remainingMinutes<45} onClick={()=>commit(g=>musicAction(g,{kind:"rehearse",song}),"Rehearsal complete.")}>{l.counts["rehearse:"+song]?"✓ ":""}{song} · 45m</button>)}</div>
+      <button className="zg-primary zg-wide" disabled={!music.learned||game.clock.remainingMinutes<90} onClick={()=>commit(g=>musicAction(g,{kind:"busk"}),"Busking completed. Your earnings and fans have grown.")}>Busk at community square · 90 min</button>
+      <button className="zg-secondary zg-wide" disabled={music.tier<1||game.clock.remainingMinutes<150} onClick={()=>commit(g=>musicAction(g,{kind:"gig"}),"Paid gig completed.")}>Paid café gig · 150 min{music.tier<1?" · requires Busker":""}</button>
+      <label htmlFor="stage-persona">Stage persona</label><select id="stage-persona" value={music.persona} onChange={e=>{const persona=PERSONAS.find(p=>p===e.target.value);if(persona)commit(g=>musicAction(g,{kind:"persona",persona}),"Stage persona saved.");}}><option value="" disabled>Choose a sound</option>{PERSONAS.map(p=><option key={p}>{p}</option>)}</select>
+    </section>
     <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Music catalogue</h2><span>{l.fans} fans</span></header><p>{game.skills["music-production"]??0} production XP · {l.songs.filter(s=>s.status==="released").length} releases</p>
       <form onSubmit={e=>{e.preventDefault();commit(g=>writeSong(g,title),"Song draft created.");}}><label htmlFor="song-title">Song title</label><input id="song-title" required maxLength={60} value={title} onChange={e=>setTitle(e.target.value)}/><button className="zg-primary zg-wide" disabled={game.clock.remainingMinutes<60}>Write song · 60 min</button></form>
-      {l.songs.map(s=><div className="zg-release" key={s.id}><div><strong>{s.title}</strong><small>{s.status} · quality {s.quality}/100{s.status==="released"?" · "+s.audience+" listeners":""}</small></div>{s.status==="draft"&&<button className="zg-secondary" disabled={game.moneyCents<500||game.clock.remainingMinutes<90} onClick={()=>commit(g=>publishSong(g,s.id),"Song released. Royalties settle at day end.")}>Release · $5</button>}</div>)}
+      {l.songs.map(s=><div className="zg-release" key={s.id}><div><strong>{s.title}</strong><small>{s.status} · quality {s.quality}/100{s.status==="released"?" · "+s.audience+" listeners":""}</small></div>{s.status==="draft"&&!l.counts["demo:"+s.id]&&<button className="zg-secondary" disabled={game.moneyCents<300||game.clock.remainingMinutes<90} onClick={()=>commit(g=>musicAction(g,{kind:"demo",songId:s.id}),"Demo recorded.")}>Record demo · $3</button>}{s.status==="draft"&&<button className="zg-secondary" disabled={game.moneyCents<500||game.clock.remainingMinutes<90} onClick={()=>commit(g=>publishSong(g,s.id),"Song released. Royalties settle at day end.")}>Release · $5</button>}</div>)}
     </section>
     <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Market stall</h2><span>{l.businessStock} stock lots</span></header><p>Buy a lot of inventory and run a shift. Earn business XP.</p><button className="zg-secondary zg-wide" disabled={game.moneyCents<1000||game.clock.remainingMinutes<45} onClick={()=>commit(g=>businessAction(g,"stock"),"Stock purchased.")}>Buy stock · $10 · 45 min</button><button className="zg-primary zg-wide" disabled={!l.businessStock||game.clock.remainingMinutes<120} onClick={()=>commit(g=>businessAction(g,"sell"),"Stall shift complete.")}>Run stall · $15 revenue · 2h</button></section>
   </>;
