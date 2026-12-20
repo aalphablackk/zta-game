@@ -1,229 +1,292 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+/* The game art uses transparent sprites; native image elements preserve their
+   intrinsic proportions and avoid a canvas/accessibility fallback mismatch. */
+/* eslint-disable @next/next/no-img-element */
+import { useEffect, useState } from "react";
 import { createInitialState } from "../engine/state";
 import { formatGameTime } from "../engine/calendar";
 import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
 import { loadGame, serializeGame } from "../engine/save";
-import type { AvatarBase, GameState } from "../engine/types";
-import { HOME_OBJECT_ASSET_BY_INSTANCE, HOME_SCENE_ASSETS, PLAYER_BASE_ASSETS } from "../content/assets";
-import PixiHomeScene from "../components/scene/pixi-home-scene";
+import { STARTER_TOPS, changeAvatarBase } from "../engine/character";
+import type { AvatarBase, GameState, Pronouns } from "../engine/types";
+import { endDay } from "../engine/dayTransition";
+import { performActivity } from "../engine/activity";
+import { getZeroJobs } from "../engine/zeroJobs";
+import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
+import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
+import { CareerProgress, MoneyPanel, WorldPlay } from "../components/world-play";
+import { getLife } from "../engine/lifeState";
+import { getMusicProgress } from "../engine/musicCareer";
+import "./life-game.css";
 
 const SAVE_KEY = "zta.local-save.v2";
-const OBJECT_ART: Record<string, string> = {
-  "bed-01": "bed",
-  "wardrobe-01": "wardrobe",
-  "desk-01": "desk",
-  "computer-01": "computer",
-  "sofa-01": "sofa",
+const NAV = [
+  { id: "home", title: "Home", icon: "⌂" },
+  { id: "day", title: "Day", icon: "▦" },
+  { id: "career", title: "Career", icon: "↗" },
+  { id: "world", title: "World", icon: "◎" },
+  { id: "style", title: "Style", icon: "♧" },
+  { id: "more", title: "More", icon: "⋯" },
+] as const;
+type View = (typeof NAV)[number]["id"];
+const OBJECT_ICONS: Record<string, string> = { "bed-01": "☾", "wardrobe-01": "♧", "desk-01": "✎", "computer-01": "♫", "sofa-01": "☕" };
+const HOTSPOTS: Record<string, { left: string; top: string }> = {
+  "bed-01": { left: "12%", top: "59%" },
+  "wardrobe-01": { left: "89%", top: "32%" },
+  "desk-01": { left: "60%", top: "49%" },
+  "computer-01": { left: "68%", top: "36%" },
+  "sofa-01": { left: "87%", top: "65%" },
 };
 
-function Avatar({ base }: { base: AvatarBase }) {
-  return (
-    <img
-      className="room-avatar"
-      src={PLAYER_BASE_ASSETS[base]}
-      alt={base === "male" ? "Your male character" : "Your female character"}
-      loading="eager"
-      draggable={false}
-    />
-  );
-}
+const currency = (cents: number) => "$" + (cents / 100).toFixed(2);
+const duration = (minutes: number) => (minutes >= 60 ? Math.floor(minutes / 60) + "h " : "") + (minutes % 60) + "m";
+const formatSkill = (id: string) => id.replaceAll("-", " ");
+const clamp = (n: number) => Math.max(0, Math.min(100, n));
 
-function ObjectIllustration({ id }: { id: string }) {
-  const asset = HOME_OBJECT_ASSET_BY_INSTANCE[id as keyof typeof HOME_OBJECT_ASSET_BY_INSTANCE];
-  if (asset) {
-    return <img className={"object-sprite object-sprite-" + id} src={asset} alt="" aria-hidden="true" loading="eager" draggable={false} />;
-  }
-  return <div className={"object-art object-art-" + (OBJECT_ART[id] ?? "default")} aria-hidden="true">
-    {id === "computer-01" && <><span className="monitor" /><span className="monitor-screen" /><span className="monitor-stand" /><span className="keyboard" /></>}
-  </div>;
+function Character({ base, top, className = "" }: { base: AvatarBase; top?: string; className?: string }) {
+  return <img className={className} src={hubAvatar(base, top)} alt={base === "male" ? "Male character" : "Female character"} draggable={false}
+    onError={event => { if (!event.currentTarget.src.endsWith(PLAYER_BASE_ASSETS[base])) event.currentTarget.src = PLAYER_BASE_ASSETS[base]; }} />;
+}
+function Brand() {
+  return <div className="zg-brand"><strong>ZTA<span>.</span></strong><small>ZERO TO ALPHA</small></div>;
+}
+function Meter({ label, value, color }: { label: string; value: number; color: string }) {
+  return <div className="zg-meter"><span>{label}</span><div className="zg-meter-track"><i style={{ width: clamp(value) + "%", background: color }} /></div><strong>{value}%</strong></div>;
+}
+function DayPlan({ game, open, label = "View day" }: { game: GameState; open: () => void; label?: string }) {
+  const recent = game.completedActivities.slice(-4);
+  return <section className="zg-panel zg-plan">
+    <header className="zg-panel-head"><h2><span className="zg-gold">◷</span> Today&apos;s plan</h2><span>24h</span></header>
+    <div className="zg-time"><strong>{duration(game.clock.remainingMinutes)}</strong><small>remaining</small></div>
+    <div className="zg-meter-track"><i style={{ width: (game.clock.minuteOfDay / 1440 * 100) + "%", background: "var(--zg-gold)" }} /></div>
+    <div className="zg-timeline">
+      {recent.map((item, index) => <div key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><i className="zg-done">✓</i><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></div>)}
+      <div className="zg-now"><span>{formatGameTime(game.clock.minuteOfDay)}</span><i>•</i><strong>Choose your next move</strong></div>
+    </div>
+    <button className="zg-secondary zg-wide" onClick={open}>{label} <span>→</span></button>
+  </section>;
 }
 
 export default function GameClient() {
   const [game, setGame] = useState<GameState | null>(null);
   const [hydrated, setHydrated] = useState(false);
   const [displayName, setDisplayName] = useState("Alex");
+  const [pronouns, setPronouns] = useState<Pronouns | null>(null);
   const [avatarBase, setAvatarBase] = useState<AvatarBase>("male");
+  const [view, setView] = useState<View>("home");
   const [selectedId, setSelectedId] = useState("bed-01");
   const [selectedActionId, setSelectedActionId] = useState<string | null>(null);
+  const [jobId, setJobId] = useState("");
+  const [sleep, setSleep] = useState(480);
+  const [musicScene, setMusicScene] = useState(false);
+  const [beatIndex, setBeatIndex] = useState(0);
+  const [beatHint, setBeatHint] = useState("");
   const [saveStatus, setSaveStatus] = useState<"saved" | "error">("saved");
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
-  const [pixiReady, setPixiReady] = useState(false);
 
   useEffect(() => {
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
-      try {
-        const saved = window.localStorage.getItem(SAVE_KEY);
-        if (saved) setGame(loadGame(saved));
-      } catch {
-        setError("Your local save could not be loaded and has not been overwritten. Starting a new game will replace this saved data.");
-      }
+      try { const saved = window.localStorage.getItem(SAVE_KEY); if (saved) setGame(loadGame(saved)); }
+      catch { setError("Your previous save could not be loaded. Starting a new game will replace it."); }
       setHydrated(true);
     });
     return () => { active = false; };
   }, []);
-
   useEffect(() => {
     if (!hydrated || !game) return;
-    try {
-      window.localStorage.setItem(SAVE_KEY, serializeGame(game));
-      queueMicrotask(() => setSaveStatus("saved"));
-    } catch {
-      queueMicrotask(() => {
-        setSaveStatus("error");
-        setError("Autosave is unavailable in this browser. Your current session is still playable, but progress may not survive a refresh.");
-      });
-    }
+    try { window.localStorage.setItem(SAVE_KEY, serializeGame(game)); queueMicrotask(() => setSaveStatus("saved")); }
+    catch { queueMicrotask(() => { setSaveStatus("error"); setError("Autosave is unavailable. Export a backup before leaving."); }); }
   }, [game, hydrated]);
 
-  const sceneObjects = useMemo(() => game ? game.home.objects.map((object) => ({ id: object.id, name: HOME_OBJECTS[object.definitionId]?.name ?? "Object" })) : [], [game?.home.objects]);
-  const handlePixiReady = useCallback((ready: boolean) => setPixiReady(ready), []);
-  const handleSceneSelection = useCallback((id: string) => {
-    setSelectedId(id);
-    setSelectedActionId(null);
-    setError("");
-    setMessage("");
-  }, []);
-
-  const selected = useMemo(() => {
-    if (!game) return null;
-    try { return getHomeObject(game, selectedId); } catch { return null; }
-  }, [game, selectedId]);
-
+  function clearFeedback() { setMessage(""); setError(""); setSelectedActionId(null); }
+  function navigate(next: View) { setView(next); setJobId(""); setMusicScene(false); if (next === "home" && selectedId === "wardrobe-01") setSelectedId("bed-01"); clearFeedback(); }
+  function selectObject(id: string) { setMusicScene(false); setSelectedId(id); clearFeedback(); if (id === "wardrobe-01") setView("style"); }
+  function openMusic() { setSelectedId("computer-01"); setSelectedActionId("create-music"); setBeatIndex(0); setBeatHint(""); setMusicScene(true); setError(""); setMessage(""); }
+  function closeMusic() { setMusicScene(false); clearFeedback(); }
+  function chooseBeat(beat: string) {
+    const pattern = ["Kick", "Snare", "Kick"];
+    if (beat === pattern[beatIndex]) { setBeatIndex(index => index + 1); setBeatHint(""); }
+    else { setBeatIndex(0); setBeatHint("Try the pattern again."); }
+  }
   function startNewGame(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     try {
-      const next = createInitialState({ displayName, avatarBase, seed: Math.floor(Math.random() * 2_147_483_647) });
-      setGame(next);
-      setSelectedId("bed-01");
-      setSelectedActionId(null);
-      setError("");
-      setMessage("Welcome home. Your day begins here.");
-    } catch (reason) {
-      setError(reason instanceof Error ? reason.message : "Could not create your character.");
-    }
+      setGame(createInitialState({ displayName, avatarBase, pronouns, seed: Math.floor(Math.random() * 2_147_483_647) }));
+      setView("home"); setSelectedId("bed-01"); clearFeedback();
+    } catch (reason) { setError(reason instanceof Error ? reason.message : "Could not create your character."); }
   }
-
   function performAction(actionId: string) {
     if (!game) return;
     try {
-      const next = interactWithHome(game, selectedId, actionId);
-      setGame(next);
-      setError("");
-      const action = selected?.definition.actions.find((item) => item.id === actionId);
-      setSelectedActionId(null);
-      setMessage(action ? action.label + " completed." : "Action completed.");
-    } catch (reason) {
-      setError(reason instanceof Error ? reason.message : "That action could not be completed.");
-      setMessage("");
-    }
+      const action = getHomeObject(game, selectedId).definition.actions.find(item => item.id === actionId);
+      setGame(interactWithHome(game, selectedId, actionId));
+      setMusicScene(false); clearFeedback(); setMessage((action?.label ?? "Activity") + " completed.");
+    } catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to complete this activity."); }
+  }
+  function workJob(id: string) {
+    if (!game) return;
+    const job = getZeroJobs().find(item => item.id === id);
+    if (!job) return;
+    try { setGame(performActivity(game, job).state); setJobId(""); clearFeedback(); setMessage(job.title + " completed. Earned " + currency(job.moneyRewardCents) + "."); }
+    catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to complete the job."); }
+  }
+  function finishDay() {
+    if (!game) return;
+    const minutes = Math.min(sleep, game.clock.remainingMinutes);
+    if (!window.confirm("End today with " + minutes + " minutes of sleep?")) return;
+    try { setGame(endDay(game, { transitionId: `day-${game.clock.day}`, sleepMinutes: minutes, sleepQuality: 1 })); navigate("home"); setMessage("A new day begins."); }
+    catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to end the day."); }
+  }
+  function changeTop(top: (typeof STARTER_TOPS)[number]) {
+    if (!game) return;
+    setGame({ ...game, identity: { ...game.identity, appearance: { ...game.identity.appearance, equipped: { ...game.identity.appearance.equipped, tops: top } } } });
+    setMessage("Look saved."); setError("");
+  }
+  function commitLife(fn:(current:GameState)=>GameState,note:string) {
+    if(!game)return;
+    try {setGame(fn(game));setMessage(note);setError("");}
+    catch(reason){setError(reason instanceof Error?reason.message:"Unable to complete action.");setMessage("");}
+  }
+  async function importSave(file:File) {
+    try {if(file.size>10_000_000)throw new Error("Save file is too large.");const next=loadGame(await file.text());if(!window.confirm("Replace the current local save with this backup?"))return;setGame(next);navigate("home");setMessage("Backup restored.");}
+    catch(reason){setError(reason instanceof Error?reason.message:"Invalid backup.");}
+  }
+  function exportSave() {
+    if (!game) return;
+    const url = URL.createObjectURL(new Blob([serializeGame(game)], { type: "application/json" }));
+    const link = document.createElement("a"); link.href = url; link.download = "zta-save.json"; link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+  function resetGame() {
+    if (!window.confirm("Start a new life? This replaces the saved game on this device.")) return;
+    try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setView("home"); setSelectedId("bed-01"); clearFeedback(); setSaveStatus("saved"); }
+    catch { setError("Could not clear the local save. Your current game has not been reset."); }
   }
 
-  if (!hydrated) return <main className="game-loading" aria-live="polite"><span className="loading-mark">ZTA</span><p>Preparing your home…</p></main>;
-
-  if (!game) return <main className="welcome-screen">
-    <div className="welcome-brand">ZTA<span>.</span><small>ZERO TO ALPHA</small></div>
-    <section className="welcome-copy"><p className="eyebrow">A LIFE THAT FEELS LIKE YOURS</p><h1>Start with a place<br/>to call <em>home.</em></h1><p>Your story begins in a small room, with a whole life ahead of you. Choose your character and step inside.</p></section>
-    <form className="character-form" onSubmit={startNewGame}>
-      <label htmlFor="player-name">What should we call you?</label>
-      <input id="player-name" value={displayName} maxLength={24} onChange={(event) => setDisplayName(event.target.value)} required />
-      <span className="form-label">Choose your character</span>
-      <div className="avatar-choices">
-        <button type="button" className={avatarBase === "male" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("male")} aria-pressed={avatarBase === "male"}><span className="choice-avatar male-choice">M</span><span>Male</span></button>
-        <button type="button" className={avatarBase === "female" ? "avatar-choice active" : "avatar-choice"} onClick={() => setAvatarBase("female")} aria-pressed={avatarBase === "female"}><span className="choice-avatar female-choice">F</span><span>Female</span></button>
-      </div>
-      <button className="primary-button" type="submit">Enter your home <span aria-hidden="true">↗</span></button>
-      {error && <p className="error-message" role="alert">{error}</p>}
-      <p className="privacy-note">Your game is saved on this device. No account or internet connection required.</p>
-    </form>
+  if (!hydrated) return <main className="zg-loading" aria-live="polite"><Brand/><p>Preparing your world…</p></main>;
+  if (!game) return <main className="zg-create">
+    <header><Brand/></header>
+    <div className="zg-create-body">
+      <section className="zg-create-art"><div className="zg-create-character"><Character base={avatarBase} top={avatarBase === "female" ? STARTER_TOPS[1] : STARTER_TOPS[0]}/></div><div><h1>Every life starts<br/>somewhere.</h1><p>Build yours.</p></div></section>
+      <form className="zg-create-form zg-panel" onSubmit={startNewGame}>
+        <h1>Create your character</h1><p>Start your journey from zero to alpha.</p>
+        <div className="zg-avatar-choices">{(["male","female"] as const).map(base => <button key={base} type="button" aria-pressed={avatarBase === base} onClick={() => setAvatarBase(base)}><Character base={base} top={base === "female" ? STARTER_TOPS[1] : STARTER_TOPS[0]}/><strong>{base === "male" ? "Male" : "Female"}</strong></button>)}</div>
+        <label htmlFor="zg-name">Your name</label><input id="zg-name" value={displayName} maxLength={24} required onChange={event => setDisplayName(event.target.value)} />
+        <label htmlFor="zg-pronouns">Pronouns (optional)</label><select id="zg-pronouns" value={pronouns??""} onChange={e=>setPronouns((e.target.value||null) as Pronouns|null)}><option value="">Not specified</option><option>he/him</option><option>she/her</option><option>they/them</option></select>
+        <button className="zg-primary zg-wide" type="submit">Begin your life <span>→</span></button>
+        {error && <p role="alert" className="zg-error">{error}</p>}
+      </form>
+    </div>
   </main>;
 
-  return <main className="game-shell zta-world-shell">
-    <header className="game-topbar world-topbar">
-      <div className="game-brand">ZTA<span>.</span><small>ZERO TO ALPHA</small></div>
-      <div className="world-location"><span className="live-dot" /> STARTER HOME <span className="location-divider">/</span> MAIN ROOM</div>
-      <div className="topbar-player"><span className="player-initial">{game.identity.displayName.slice(0,1).toUpperCase()}</span><span>{game.identity.displayName}</span></div>
+  const base = game.identity.appearance.avatarBase;
+  const object = game.home.objects.find(item => item.id === selectedId);
+  const selected = object ? HOME_OBJECTS[object.definitionId] : undefined;
+  const action = selected?.actions.find(item => item.id === selectedActionId);
+  const job = getZeroJobs().find(item => item.id === jobId);
+  const currentTop = game.identity.appearance.equipped.tops;
+  const musicXp = game.skills["music-production"] ?? 0;
+  const musicProgress=getMusicProgress(game);
+  const life=getLife(game);
+  const recent = game.completedActivities.slice().reverse();
+
+  return <main className="zg-shell">
+    <header className="zg-header">
+      <Brand/>
+      <div className="zg-hud" aria-label="Your life status">
+        <div className="zg-chip zg-calendar"><span>▦</span><strong>Day {game.clock.day}</strong><small>{formatGameTime(game.clock.minuteOfDay)}</small></div>
+        <div className="zg-chip zg-energy"><span>⚡</span><small>Energy</small><strong>{game.health.energy}%</strong></div>
+        <div className="zg-chip zg-wallet"><span>$</span><strong>{currency(game.moneyCents)}</strong></div>
+      </div>
+      <button className="zg-profile" onClick={() => navigate("more")} aria-label="Open profile"><span><Character base={base} top={currentTop}/></span><strong>{game.identity.displayName}</strong></button>
     </header>
 
-    <section className="world-hud" aria-label="Your life status">
-      <div className="hud-day"><span className="hud-icon">☼</span><span><small>DAY</small><strong>{String(game.clock.day).padStart(2,"0")}</strong></span></div>
-      <div className="hud-time"><span className="hud-icon">◷</span><span><small>LOCAL TIME</small><strong>{formatGameTime(game.clock.minuteOfDay)}</strong></span></div>
-      <div className="hud-meter"><div><small>ENERGY</small><strong>{game.health.energy}%</strong></div><span className="meter"><i style={{ width: game.health.energy + "%" }} /></span></div>
-      <div className="hud-meter fatigue-hud"><div><small>FATIGUE</small><strong>{game.health.fatigue}%</strong></div><span className="meter"><i style={{ width: game.health.fatigue + "%" }} /></span></div>
-      <div className="hud-cash"><span className="hud-icon">$</span><span><small>WALLET</small><strong>${(game.moneyCents / 100).toFixed(2)}</strong></span></div>
-    </section>
-
-    <section className="world-intro">
-      <div><p className="eyebrow">YOUR STORY STARTS HERE</p><h1>Make yourself at home.</h1><p>A new day, a familiar space, and a life that&rsquo;s yours to shape.</p></div>
-      <div className="world-date-chip"><span className="date-spark">✦</span><span><strong>YOUR FIRST DAY</strong><small>{game.clock.remainingMinutes.toLocaleString()} minutes remaining</small></span></div>
-    </section>
-
-    <section className="life-hub-layout">
-      <aside className="world-rail" aria-label="Main navigation">
-        <div className="rail-avatar">{game.identity.displayName.slice(0,1).toUpperCase()}</div>
-        <span className="rail-separator" />
-        <button className="rail-link active" aria-current="page" aria-label="Home"><span>⌂</span><small>HOME</small></button>
-        <button className="rail-link" disabled title="Day planner is coming in a future gameplay update"><span>▦</span><small>DAY</small></button>
-        <button className="rail-link" disabled title="Career gameplay is coming in a future gameplay update"><span>↗</span><small>CAREER</small></button>
-        <button className="rail-link" disabled title="People and relationships are coming in a future gameplay update"><span>♡</span><small>PEOPLE</small></button>
-        <button className="rail-link" disabled title="Inventory is coming in a future gameplay update"><span>▣</span><small>BAG</small></button>
-        <span className="rail-spacer" />
-        <button className="rail-link" disabled title="More features are coming in a future gameplay update"><span>⋯</span><small>MORE</small></button>
-      </aside>
-
-      <div className="life-hub-main">
-        <div className="room-stage illustrated-room" aria-label="Your starter room" style={{ backgroundImage: `url(${HOME_SCENE_ASSETS.room})` }}>
-          <PixiHomeScene
-            objects={sceneObjects}
-            avatarBase={game.identity.appearance.avatarBase}
-            selectedId={selectedId}
-            onSelectObject={handleSceneSelection}
-            onReadyChange={handlePixiReady}
-          />
-          <div className={pixiReady ? "scene-dom-fallback scene-dom-fallback-hidden" : "scene-dom-fallback"} aria-hidden={pixiReady}>
-          <div className="scene-glow" />
-          {/* The environment plate supplies the room architecture and decor.
-              Keep only independently selectable furniture and the player layered above it. */}
-          <div className="room-furniture">
-            {game.home.objects.map((object) => {
-              const definition = HOME_OBJECTS[object.definitionId];
-              return <button key={object.id} className={"room-object " + object.id + " " + OBJECT_ART[object.id] + (selectedId === object.id ? " selected" : "")} onClick={() => { setSelectedId(object.id); setSelectedActionId(null); setError(""); setMessage(""); }} aria-pressed={selectedId === object.id} aria-label={"Select " + (definition?.name ?? "object")}>
-                <ObjectIllustration id={object.id} /><span className="object-label">{definition?.name ?? "Object"}</span>
-              </button>;
-            })}
-            <div className="avatar-placement"><Avatar base={game.identity.appearance.avatarBase}/></div>
-          </div>
-          <div className="scene-character-caption"><span className="caption-pulse" /> {game.identity.displayName.toUpperCase()}’S ROOM <span>·</span> STARTER HOME</div>
-          <div className="scene-hint">SELECT AN OBJECT TO INTERACT</div>
-          </div>
-        </div>
-
-        <aside className="interaction-panel world-interaction">
-          <div className="panel-heading"><div><span className="panel-kicker">YOUR SPACE</span><h2>What would you like to do?</h2></div><span className="panel-orbit">✦</span></div>
-          {selected ? <><div className="selected-object-title"><span className="selected-object-icon"><ObjectIllustration id={selectedId}/></span><div><h3>{selected.definition.name}</h3><p>At home <span>·</span> Ready to use</p></div></div>
-            <p className="panel-description">{selectedId === "bed-01" ? "Take a moment to rest, nap or get some proper sleep." : selectedId === "wardrobe-01" ? "Pick an outfit that feels like you. Your style, your choice." : selectedId === "desk-01" ? "Give your ideas some room. Learn, write and make plans." : selectedId === "computer-01" ? "Explore something new or spend time creating music." : "Slow down, get comfortable and enjoy a quiet moment."}</p>
-            <div className="action-list">{selected.definition.actions.map((action) => <button key={action.id} type="button" className={"action-button" + (selectedActionId === action.id ? " action-selected" : "")} aria-pressed={selectedActionId === action.id} onClick={() => { setSelectedActionId(action.id); setError(""); setMessage(""); }}><span><strong>{action.label}</strong><small>{action.durationMinutes === 0 ? "Anytime · No time cost" : action.durationMinutes + " min"}{action.skillXp ? " · +" + action.skillXp + " XP" : ""}</small></span><span className="action-arrow">↗</span></button>)}</div>
-            {selectedActionId && (() => { const action = selected.definition.actions.find((item) => item.id === selectedActionId); if (!action) return null; return <div className="action-preview"><span className="preview-title">ACTION PREVIEW</span><div><span>Time</span><strong>{action.durationMinutes === 0 ? "No time" : action.durationMinutes + " minutes"}</strong></div><div><span>Energy</span><strong>{(() => { const delta = Math.max(0, Math.min(100, game.health.energy - action.energyCost)) - game.health.energy; return (delta > 0 ? "+" : "") + delta + "%"; })()}</strong></div><div><span>Fatigue</span><strong>{(() => { const delta = Math.max(0, Math.min(100, game.health.fatigue + action.fatigueGain)) - game.health.fatigue; return (delta > 0 ? "+" : "") + delta + "%"; })()}</strong></div>{action.skillXp ? <div><span>Skill progress</span><strong>+{action.skillXp} XP · {action.skillId}</strong></div> : null}<button type="button" className="confirm-action" onClick={() => performAction(action.id)}>Do this <span>↗</span></button></div>; })()}
-          </> : <p>Select an object in your room to see what you can do.</p>}
-          {message && <p className="success-message" role="status">{message}</p>}
-          {error && <p className="error-message" role="alert">{error}</p>}
-          <div className="panel-footer"><span className={"save-indicator" + (saveStatus === "error" ? " save-error" : "")}><i /> {saveStatus === "saved" ? "SAVED ON THIS DEVICE" : "SAVE ERROR"}</span><span>DAY {game.clock.day}</span></div>
-        </aside>
+    {view === "home" && musicScene && <div className="zg-context">
+      <section className="zg-context-art" style={{backgroundImage:`url(${HUB_STUDIO})`}}>
+        <Character base={base} top={currentTop}/>
+        <div className="zg-context-title"><span className="zg-gold">♫</span><div><h1>Music practice</h1><p>Studio session · +6 music XP</p></div></div>
+      </section>
+      <section className="zg-panel zg-context-controls"><h2>Build a beat</h2><p>Play the three beats in order.</p>
+        <div className="zg-beat-pattern">{["Kick","Snare","Kick"].map((beat,index) => <div key={index} className={index < beatIndex ? "done" : index === beatIndex ? "current" : ""}><span>{index < beatIndex ? "✓" : index + 1}</span><strong>{beat}</strong></div>)}</div>
+        <div className="zg-beat-choices">{["Kick","Snare","Hi-hat"].map(beat => <button key={beat} className="zg-secondary" disabled={beatIndex === 3} onClick={() => chooseBeat(beat)}>{beat}</button>)}</div>
+        <p role="status">{beatIndex === 3 ? "Pattern complete. Finish your practice." : beatHint || "Select the next beat."}</p>
+        <Meter label="Energy" value={game.health.energy} color="#49edbd"/>
+        <p>60 minutes · 12% energy · +6 XP</p>
+        <button className="zg-primary zg-wide" disabled={beatIndex < 3 || game.clock.remainingMinutes < 60} onClick={() => performAction("create-music")}>Finish practice →</button>
+        <button className="zg-secondary zg-wide" onClick={closeMusic}>Step back · no time cost</button>
+      </section>
+    </div>}
+    {view === "home" && !musicScene && <div className="zg-home">
+      <section className="zg-scene" aria-label="Your starter home">
+        <div className="zg-scene-image" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }} />
+        <div className="zg-scene-overlay"/>
+        <div className="zg-location"><span className="zg-live"/> Starter home</div>
+        <Character base={base} top={currentTop} className="zg-hero-character" />
+        <div className="zg-hotspots" aria-label="Interactive room objects">{game.home.objects.filter(item => HOTSPOTS[item.id]).map(item => <button key={item.id} style={HOTSPOTS[item.id]} aria-label={"Select " + (HOME_OBJECTS[item.definitionId]?.name ?? "object")} aria-pressed={selectedId === item.id} onClick={() => selectObject(item.id)}><span aria-hidden="true">{OBJECT_ICONS[item.id] ?? "•"}</span><small>{HOME_OBJECTS[item.definitionId]?.name ?? "Object"}</small></button>)}</div>
+        <div className="zg-scene-name"><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div>
+        <div className="zg-scene-status"><Meter label="Energy" value={game.health.energy} color="#49edbd"/><Meter label="Fatigue" value={game.health.fatigue} color="#a88cff"/></div>
+      </section>
+      <div className="zg-home-side">
+        <DayPlan game={game} open={() => navigate("day")}/>
+        <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{life.direction==="music"?musicProgress.title:life.direction==="business"?"Market entrepreneur":"Free roam"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div><button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button><button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>View path <span>→</span></button></section>
       </div>
-    </section>
+      <section className="zg-panel zg-room-actions">
+        <header className="zg-panel-head"><h2>At home</h2><span>Choose an activity</span></header>
+        <div className="zg-object-tabs" aria-label="Room objects">{game.home.objects.map(item => <button key={item.id} type="button" aria-pressed={selectedId === item.id} onClick={() => selectObject(item.id)}><span>{OBJECT_ICONS[item.id] ?? "•"}</span><strong>{HOME_OBJECTS[item.definitionId]?.name ?? "Object"}</strong></button>)}</div>
+        <div className="zg-actions">
+          {selected?.actions.map(item => <button key={item.id} className="zg-action" aria-pressed={selectedActionId === item.id} onClick={() => { if (item.id === "change-outfit") navigate("style"); else if (item.id === "create-music") openMusic(); else { setSelectedActionId(item.id); setError(""); setMessage(""); } }}><strong>{item.label}</strong><small>{item.durationMinutes ? duration(item.durationMinutes) : "No time cost"}{item.skillXp ? " · +" + item.skillXp + " XP" : ""}</small><span>→</span></button>)}
+        </div>
+        {action && <div className="zg-confirm"><div><strong>{action.label}</strong><span>{duration(action.durationMinutes)} · Energy {clamp(game.health.energy - action.energyCost)}% · Fatigue {clamp(game.health.fatigue + action.fatigueGain)}%</span></div><button className="zg-primary" disabled={action.durationMinutes > game.clock.remainingMinutes} onClick={() => performAction(action.id)}>Start activity →</button></div>}
+      </section>
+      <button className="zg-opportunity zg-panel" onClick={() => navigate("world")}><div className="zg-opportunity-icon">↗</div><div><strong>Explore your city</strong><p>Meet people, perform, train and race.</p></div><span className="zg-opportunity-arrow">→</span></button>
+    </div>}
 
-    <nav className="mobile-game-nav" aria-label="Main navigation">
-      <button className="mobile-nav-link active" aria-current="page"><span>⌂</span><small>Home</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>▦</span><small>Day</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>↗</span><small>Career</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>♡</span><small>People</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>▣</span><small>Bag</small></button>
-      <button className="mobile-nav-link" disabled title="Coming in a future gameplay update"><span>⋯</span><small>More</small></button>
-    </nav>
-    <footer className="game-footer world-footer"><span>Every life begins somewhere.</span><button onClick={() => { if (window.confirm("Start a new life? This replaces the saved game on this device.")) { try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setMessage(""); setError(""); setSaveStatus("saved"); } catch { setError("The browser would not let ZTA clear this local save. Your current game has not been reset."); } } }}>Reset local game</button></footer>
+    {view === "day" && <div className="zg-detail-grid">
+      <section className="zg-detail-art" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }}><Character base={base} top={currentTop}/><div><h1>Your day</h1><p>Day {game.clock.day} · {formatGameTime(game.clock.minuteOfDay)}</p></div></section>
+      <div className="zg-detail-content"><DayPlan game={game} open={() => navigate("home")} label="Back home"/>
+      <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
+      <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
+      {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
+      <section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
+    </div>}
+
+    {view === "career" && job && <div className="zg-context">
+      <section className="zg-context-art" style={{backgroundImage:`url(${HUB_WORK})`}}>
+        <Character base={base} top={currentTop}/>
+        <div className="zg-context-title"><span className="zg-gold">↗</span><div><h1>{job.title}</h1><p>Local work · {duration(job.durationMinutes)}</p></div></div>
+      </section>
+      <section className="zg-panel zg-context-controls"><h2>Ready for your shift?</h2><div className="zg-wallet-card zg-panel"><span>Shift reward</span><strong>+{currency(job.moneyRewardCents)}</strong></div>
+        <Meter label="Energy" value={game.health.energy} color="#49edbd"/><Meter label="Fatigue" value={game.health.fatigue} color="#a88cff"/>
+        <p>{duration(job.durationMinutes)} · Energy cost {job.energyCost}% · Fatigue +{job.fatigueGain}% · +{job.skillXp ?? 0} XP</p>
+        <button className="zg-primary zg-wide" disabled={job.durationMinutes > game.clock.remainingMinutes} onClick={() => workJob(job.id)}>Complete shift · +{currency(job.moneyRewardCents)}</button>
+        {job.durationMinutes > game.clock.remainingMinutes && <p>Not enough time remains today.</p>}
+        <button className="zg-secondary zg-wide" onClick={() => setJobId("")}>Step back · no time cost</button>
+      </section>
+    </div>}
+    {view === "career" && !job && <div className="zg-detail-grid">
+      <section className="zg-detail-art zg-career-art" style={{backgroundImage:`url(${HUB_WORK})`}}><Character base={base} top={currentTop}/><div><h1>Money &amp; career</h1><p>Build your future, one opportunity at a time.</p></div></section>
+      <div className="zg-detail-content">
+        <section className="zg-panel zg-wallet-card"><span>Wallet balance</span><strong>{currency(game.moneyCents)}</strong><small>Earned through your in-game activities</small></section>
+        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><CareerProgress game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/>
+      </div>
+    </div>}
+
+    {view === "world" && <WorldPlay game={game} commit={commitLife}/>}
+    {view === "style" && <div className="zg-detail-grid zg-style">
+      <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>Wardrobe</h1><p>Style · Self-expression</p></div></section>
+      <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Starter wardrobe</h2><p>Your appearance never changes your ability or opportunities.</p><div className="zg-outfits">{STARTER_TOPS.map((top, index) => <button key={top} className="zg-outfit" aria-pressed={currentTop === top} onClick={() => changeTop(top)}><span className="zg-outfit-preview"><Character base={base} top={top}/></span><strong>{index === 0 ? "Charcoal & cream" : "Violet hoodie"}</strong><small>{currentTop === top ? "Equipped" : "Equip"}</small></button>)}</div><p className="zg-note">Your selected starter look is applied throughout the game.</p></section><section className="zg-panel zg-section"><h2>Current look</h2><div className="zg-object-tabs">{(["male","female"] as const).map(b=><button key={b} aria-pressed={base===b} onClick={()=>commitLife(g=>({...g,identity:changeAvatarBase(g.identity,b)}),"Character look updated.")}>{b}</button>)}</div><p>{currentTop === STARTER_TOPS[1] ? "Violet hoodie" : "Charcoal & cream"} · Cargo trousers · White sneakers</p><button className="zg-primary zg-wide" onClick={() => navigate("home")}>Back home →</button></section></div>
+    </div>}
+
+    {view === "more" && <div className="zg-detail-grid">
+      <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div></section>
+      <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
+    </div>}
+
+    {(message || error) && <div className={error ? "zg-feedback zg-error" : "zg-feedback"} role={error ? "alert" : "status"}>{error || message}</div>}
+    <nav className="zg-nav" aria-label="Main navigation">{NAV.map(item => <button key={item.id} aria-current={view === item.id ? "page" : undefined} onClick={() => navigate(item.id)}><span aria-hidden="true">{item.icon}</span><strong>{item.title}</strong></button>)}</nav>
   </main>;
 }

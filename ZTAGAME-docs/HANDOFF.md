@@ -1049,3 +1049,33 @@ Generated two initial visual concept boards for art direction: a Male/Female pai
 - Pixi selection outlines now render above the furniture/computer sprites rather than underneath them.
 - Object names are drawn in the Pixi scene so hiding the DOM fallback does not remove the labels. Label regions are included in the scene hit area.
 - Latest changes require fresh CI. Browser layout, touch target and label legibility remain unverified until real browser QA.
+
+## Interface recovery — 2026-12-20
+- Dedicated branch: feature/fix-zta-interface, from visual integration HEAD 0ed5e896e147f7b60ce3d423656aa04c9817f94f. PR #1 stays untouched. Earlier landing branches contain no engine; do not replace the playable route with them.
+- Source findings: the higher-z-index Pixi host intercepted fallback interaction; hidden keyboard controls were clipped and depended on renderer initialization; selection glows were not synchronized from external React selection; onboarding used letter placeholders despite registered avatar art.
+- Changes: client-only dynamic renderer import; hide and disable renderer input until ready; visible React object picker with 44px targets, independent of Pixi; synchronize selection; ignore late cancelled initialization errors; real avatar previews; accurate day label. Engine and save format unchanged.
+- Alpha Design Intelligence UI/UX skill consulted: keyboard, touch, contrast, progressive disclosure, responsive layout. ZTA VISUALS.md remains authoritative. No design search executed, no new paid assets or hosting.
+- Browser connector unavailable (originating browser context required). Source findings are not a reproduced browser failure. Browser QA, visual calibration, WebGL/context loss, save reload, and owner acceptance remain open. Unimplemented navigation destinations remain disabled, not claimed complete.
+
+## Playable navigation checkpoint — 2026-12-20
+- Previous interface repair cbdfbbe passed push and PR CI (50562744500, 50562756984).
+- Added Home/Day/Career/More navigation, completed-activity timeline, explicit sleep/end-day action through existing endDay, starter jobs through performActivity, skills and downloadable save backup. No engine or schema changes. People/Inventory remain disabled; backup import, wardrobe rendering and full career paths remain future work.
+- Browser visual acceptance remains open. New CI results must be checked before claiming verification. No deployment, merge or paid services.
+
+## Canonical PDF fidelity pass — 2026-12-20
+- Owner supplied the current four-page PDF again. Page 2: contextual scenes; page 3: illustrated life hub, open mic, gym and wardrobe; page 4: character identity, wardrobe, money/career and simulated investing. Reference art/sample figures are not runtime state.
+- Corrected prior CI lint error (unescaped apostrophe in life-panel). Applied canonical palette and teal primary controls; portrait-based avatar selection, player portrait HUD, daily-plan summary and illustrated day/career/profile headers, real wallet balance. Existing engine and assets retained.
+- These are initial fidelity changes, not pixel-matched screenshots. Full character appearance, wardrobe saved looks, contextual minigames, investing and browser visual acceptance remain outstanding. No simulated metrics fabricated. New CI pending; no deployment or merge.
+
+## Connected local-first gameplay checkpoint — 2026-12-20
+- Owner reported the illustrated interface looked better and asked to complete the documented game. Continue on `feature/fix-zta-interface` (draft PR #2); do not merge or deploy without approval.
+- Runtime now includes seven supplemental-catalogue scenes (PF-02, HU-09, HU-07, HU-01, FR-04, RM-01, JB-03): open mic, friendly rap cypher, gym pad drill, licensed track simulator, two social meetings and counter shift. Four original optimized scene plates complement existing room/studio/work/avatar assets. These are untimed cue/choice adaptations, not complete implementations of the named mini-game archetypes.
+- Scene choices, auto-resolve and safe alternatives have real time, energy, skill, income, fan, relationship and lesson effects. Maximum two encounters per day; repeat on following day. No wagering, real money or paid services.
+- Path progress has 12 derived milestones and reversible music/business/free-roam directions; song drafts, release and daily listener royalties; starter market stall stock and shifts. Finances include integer-cent ledger, savings, and one simulated market fund settled deterministically at explicit day transition. Existing v2 saves load without the optional life extension.
+- Backup import validates state before confirmation; optional pronouns and avatar base change (no ability effect). Daily summary data persisted. All new UI consumes engine functions rather than separately inventing state.
+- Next implementation gates: fully authored musician tiers/gigs/tours and business progression, formal path graph and challenge mode, real distinct timed mini-games/accessible alternatives, primary event catalogue integration and weighted event pacing, housing/rent/bills/debt/vehicles, richer relationship consent and memories, full character-part renderer, calendar/age/life stages, inventory, cloud recovery/generations, expansion packs and opt-in social, launch QA. No roadmap phase is declared complete by this checkpoint.
+- Local verification: 56 Vitest tests passed, TypeScript and static production export passed; ESLint reported zero errors and one pre-existing image warning in unused life-panel. Actual Chromium static-export test at 1280×900 and 390×844 passed onboarding, home activities, outfit, job earnings, song release, saving/investing, open mic, auto-resolved friendship, persistence, mobile overflow, and no uncaught browser errors. Full cross-browser/device and owner acceptance remain pending.
+
+## Musician gate checkpoint — 2026-12-20
+- First connected checkpoint 41a9a1d passed GitHub push CI (50639513025). Now adds documented Tier 0 Bedroom Dreamer → Tier 1 Busker → Tier 2 Local Act gates: three rehearsal songs, busking, $50 music earnings, 100 fans, five gigs, demo and persona. Gigs use existing show archetype and real time/health/skill effects; path progress derived retroactively from ledger and lifetime activity, with no save-version bump.
+- Day screen shows wellbeing and recent day summaries; profile shows scene lessons and memories. The visible path is a three-tier road, not the final authored branching Path Line. Higher tiers, label deals, team, demo quality pipeline, challenges and complete weekly reports remain pending.

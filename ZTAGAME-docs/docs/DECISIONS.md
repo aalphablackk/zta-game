@@ -182,3 +182,19 @@ Reason: the current CSS/SVG room prototype cannot reach the approved illustrated
 
 **D-052, 2026-12-10, Accepted.** D-049 remains the authoritative renderer decision: PixiJS 8.23.x owns scene presentation while React owns accessible controls and the pure TypeScript engine owns simulation state. D-051 defines the first incremental DOM-based asset-registry integration only; its phrase deferring PixiJS does not supersede D-049. No PixiJS runtime completion may be claimed until the dependency, lockfile, renderer component, fallback, tests and browser acceptance are complete.
 Reason: remove ambiguity between the accepted renderer architecture and the deliberately limited first asset-integration commit.
+## Interface recovery — 2026-12-20
+- Dedicated branch: feature/fix-zta-interface, from visual integration HEAD 0ed5e896e147f7b60ce3d423656aa04c9817f94f. PR #1 stays untouched. Earlier landing branches contain no engine; do not replace the playable route with them.
+- Source findings: the higher-z-index Pixi host intercepted fallback interaction; hidden keyboard controls were clipped and depended on renderer initialization; selection glows were not synchronized from external React selection; onboarding used letter placeholders despite registered avatar art.
+- Changes: client-only dynamic renderer import; hide and disable renderer input until ready; visible React object picker with 44px targets, independent of Pixi; synchronize selection; ignore late cancelled initialization errors; real avatar previews; accurate day label. Engine and save format unchanged.
+- Alpha Design Intelligence UI/UX skill consulted: keyboard, touch, contrast, progressive disclosure, responsive layout. ZTA VISUALS.md remains authoritative. No design search executed, no new paid assets or hosting.
+- Browser connector unavailable (originating browser context required). Source findings are not a reproduced browser failure. Browser QA, visual calibration, WebGL/context loss, save reload, and owner acceptance remain open. Unimplemented navigation destinations remain disabled, not claimed complete.
+
+## Canonical PDF fidelity pass — 2026-12-20
+- Owner supplied the current four-page PDF again. Page 2: contextual scenes; page 3: illustrated life hub, open mic, gym and wardrobe; page 4: character identity, wardrobe, money/career and simulated investing. Reference art/sample figures are not runtime state.
+- Corrected prior CI lint error (unescaped apostrophe in life-panel). Applied canonical palette and teal primary controls; portrait-based avatar selection, player portrait HUD, daily-plan summary and illustrated day/career/profile headers, real wallet balance. Existing engine and assets retained.
+- These are initial fidelity changes, not pixel-matched screenshots. Full character appearance, wardrobe saved looks, contextual minigames, investing and browser visual acceptance remain outstanding. No simulated metrics fabricated. New CI pending; no deployment or merge.
+
+### 2026-12-20 — Local-first connected gameplay checkpoint
+- Add optional life progress to existing v2 saves; older saves retain wallet and skills and start a ledger at their current balance. Avoid fabricated historical transactions.
+- Implement explicit daily settlement and safe/untimed encounter adaptations before full timing/reaction archetypes. Record original supplemental event IDs and test provenance. All currency is fictional integer cents. No cloud infrastructure or phase-completion claim.
+- New scene images are original generated game art; four optimized WebP plates are scoped to the illustrated hub, not a replacement for the reusable asset catalog or the long-term PixiJS renderer decision.

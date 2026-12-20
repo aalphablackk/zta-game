@@ -1,3 +1,4 @@
+import type { LifeProgress } from "./lifeState";
 export type AvatarBase="male"|"female"; export type Pronouns="she/her"|"he/him"|"they/them"|"custom";
 export type HealthState={physical:number;mentalWellbeing:number;energy:number;fatigue:number;sleepDebtMinutes:number;stress:number;burnout:number};
 export type Appearance={avatarBase:AvatarBase;bodyPreset:string;skinTone:string;facePreset:string;eyePreset:string;browPreset:string;nosePreset:string;mouthPreset:string;hairStyle:string;hairTexture:string;hairColour:string;facialHair:string|null;marks:string[];equipped:Partial<Record<"tops"|"bottoms"|"footwear"|"outerwear"|"hair"|"accessories"|"careerGear",string>>};
@@ -8,5 +9,5 @@ export type ActivityDefinition={id:string;title:string;durationMinutes:number;en
 export type ScheduledActivity=ActivityDefinition&{status:"completed";startedAtMinute:number};
 export type HomeObjectInstance={id:string;definitionId:string;roomId:string;};
 export type HomeState={propertyId:string;tier:"starter-room"|"shared-room"|"rented-room"|"apartment"|"house"|"mansion";rooms:{id:string;name:string}[];objects:HomeObjectInstance[];};
-export type GameState={schemaVersion:number;seed:number;identity:PlayerIdentity;clock:GameClock;health:HealthState;stats:GameStats;skills:Record<string,number>;moneyCents:number;completedActivities:ScheduledActivity[];home:HomeState;flags:Record<string,boolean|string|number>;lastWorldCatchUpUtc:string|null};
+export type GameState={schemaVersion:number;seed:number;identity:PlayerIdentity;clock:GameClock;health:HealthState;stats:GameStats;skills:Record<string,number>;moneyCents:number;completedActivities:ScheduledActivity[];home:HomeState;flags:Record<string,boolean|string|number>;lastWorldCatchUpUtc:string|null;life?:LifeProgress};
 export type OutcomeTier="flawless"|"success"|"scraped"|"setback"; export type ReadinessFactor={id:string;label:string;value:number;weight:number;explanation:string};
