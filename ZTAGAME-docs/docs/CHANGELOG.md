@@ -619,3 +619,7 @@
 - Persisted milestones, song drafts/releases/royalties, stall inventory/revenue, relationships/memories, simulated market fund and savings ledger.
 - Backward-compatible optional save extension, import validation, pronouns and avatar choice; regression coverage for day settlement and seven-figure balances.
 - Follow-up: reference musician gates through Local Act, three rehearsal songs, busking, paid café gigs, recording demos and selecting a stage persona. Added wellbeing, recent-day review and scene lesson archive.
+
+### 2026-12-23 — Path Line review
+- Added typed ten-node path, OR gate, branch selection, readiness, explicit stretch practice, proof history and user-pinned goal to Career.
+- Existing local v2 save and 24-hour engine preserved; 61 tests passed at first verification.
