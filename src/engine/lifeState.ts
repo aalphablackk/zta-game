@@ -1,6 +1,7 @@
 import type { ActivityDefinition, GameState } from "./types";
 import type { CreativeWork } from "./archetypes/craftRelease";
 import { randomInt } from "./rng";
+import { musicRoyaltyPercent } from "./musicDeals";
 
 export type LedgerEntry = { day: number; label: string; wallet: number; savings: number; investment: number };
 export type LifeProgress = {
@@ -25,7 +26,7 @@ export function recordActivity(game: GameState, activity: ActivityDefinition): L
 export function settleLifeDay(game:GameState):GameState {
   const life=getLife(game);
   const change=Math.round(life.investment*randomInt((game.seed+game.clock.day*7919)>>>0,-200,200).value/10000)||0;
-  const royalties=life.songs.filter(s=>s.status==="released").reduce((n,s)=>n+s.audience,0);
+  const royalties=Math.floor(life.songs.filter(s=>s.status==="released").reduce((n,s)=>n+s.audience,0)*musicRoyaltyPercent(game)/100);
   const next={...life,investment:life.investment+change,summaries:[...life.summaries,{day:game.clock.day,minutes:game.clock.minuteOfDay,wallet:game.moneyCents}],relationships:Object.fromEntries(Object.entries(life.relationships).map(([id,n])=>[id,Math.max(0,n-1)]))};
   if(!Number.isSafeInteger(game.moneyCents+royalties))throw new Error("Wallet limit reached.");
   return {...game,moneyCents:game.moneyCents+royalties,life:change||royalties?addLedger(next,{day:game.clock.day,label:"Daily market and royalties",wallet:royalties,savings:0,investment:change}):next};
