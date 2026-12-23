@@ -1,4 +1,5 @@
 import { TYPE_REPRESENTATIVES } from "./scene-type-representatives";
+import { EXPANDED_SCENES } from "./scene-expansion";
 import { LIFE_EVENTS, type ChoiceStep, type LifeEvent } from "./life-events";
 
 export type MiniGameFamily = "timing" | "motion" | "reaction" | "conversation" | "puzzle" | "management" | "restore";
@@ -27,7 +28,7 @@ const moreEvents: readonly LifeEvent[] = [
   {id:"calm-reset",source:"HL-01",title:"Quiet reset",minigame:"MG-26",art:"room",duration:20,energy:0,skill:"wellness",lesson:"Taking a break is part of progress.",reward:0,fans:0,steps:[cue("Take a comfortable seated pause.",["Ready"],0),cue("Notice how you feel without judging.",["Continue"],0),cue("Choose one gentle next step.",["Finish reset"],0)]},
   ...TYPE_REPRESENTATIVES
 ];
-export const SCENE_LIBRARY: readonly LifeEvent[] = [...LIFE_EVENTS, ...moreEvents];
+export const SCENE_LIBRARY: readonly LifeEvent[] = [...LIFE_EVENTS, ...moreEvents, ...EXPANDED_SCENES];
 export function getScene(id: string): LifeEvent {
   const scene = SCENE_LIBRARY.find(event => event.id === id);
   if (!scene) throw new Error("Unknown scene.");
