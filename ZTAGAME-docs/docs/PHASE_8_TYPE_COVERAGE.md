@@ -1,0 +1,7 @@
+# Phase 8 type coverage follow-up
+
+All 26 documented mini-game IDs now have at least one runtime scene. The original 15 scenes add 14 representative scenes, for 29 distinct scene IDs, with all sources verified against the supplemental canonical catalogue. Combined with phase 9's additional 25 scenes, the expected library count is 54.
+
+New shared controls let the player reproduce a memory sequence, order path/stack/route items, set a fictional offer or effort slider and allocate a fixed budget across categories. The pure engine validates permutations, numeric bounds and exact budget totals and computes scores; UI never supplies its own result score. Existing timing controls provide a moving marker/target band; accessible untimed controls remain available. Reaction, observation, choice, management and recovery families retain distinct scenario prompts and safe/auto routes. These are representative accessible interactions rather than a claim that 26 polished, bespoke animated games exist.
+
+Verification: 65 tests passed, typecheck passed, lint passed with only baseline life-panel image warning. Coverage checks require the exact set of 26 documented IDs to be represented by real playable authored scene definitions and exercise all 29 through the same resolution and save path, plus explicit tests of ordering, allocations, offers and effort controls. Mobile and human playtests remain outstanding.
