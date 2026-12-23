@@ -311,3 +311,15 @@
 .zg-gate-row progress{width:100%;height:7px;accent-color:#50edc5}
 .zg-section select{background:#171d30;color:inherit;border:1px solid #303547;padding:10px;border-radius:8px}
 .zg-release{flex-wrap:wrap}
+
+.zg-section-jumps{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.zg-section-jumps a{color:#eef0f9;border:1px solid #414653;border-radius:12px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+.zg-section-jumps a:focus-visible,.zg-shell button:focus-visible,.zg-create button:focus-visible{outline:2px solid var(--zg-gold);outline-offset:3px}
+#career-path,#career-music,#career-packs,#career-finances{scroll-margin-top:90px;min-width:0}
+@media(prefers-reduced-motion:reduce){.zg-shell *, .zg-create *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Keep intrinsic file-input widths and long labels inside narrow screens. */
+.zg-section,.zg-section form{grid-template-columns:minmax(0,1fr);min-width:0}
+.zg-shell input[type=file],.zg-create input[type=file]{width:100%;min-width:0;max-width:100%}
+.zg-gate-row>div>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:430px){.zg-detail-grid,.zg-create-body{grid-template-columns:minmax(0,1fr)}.zg-gate-row small{white-space:normal;text-align:right}}
