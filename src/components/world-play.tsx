@@ -1,6 +1,7 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 import { useState } from "react";
+import { MusicianWorkshop } from "./musician-workshop";
 import type { GameState } from "../engine/types";
 import { LIFE_EVENTS, type LifeEvent } from "../content/life-events";
 import { getLife, transfer } from "../engine/lifeState";
@@ -68,7 +69,7 @@ export function CareerProgress({game,commit}:{game:GameState;commit:Commit}){
       <form onSubmit={e=>{e.preventDefault();commit(g=>writeSong(g,title),"Song draft created.");}}><label htmlFor="song-title">Song title</label><input id="song-title" required maxLength={60} value={title} onChange={e=>setTitle(e.target.value)}/><button className="zg-primary zg-wide" disabled={game.clock.remainingMinutes<60}>Write song · 60 min</button></form>
       {l.songs.map(s=><div className="zg-release" key={s.id}><div><strong>{s.title}</strong><small>{s.status} · quality {s.quality}/100{s.status==="released"?" · "+s.audience+" listeners":""}</small></div>{s.status==="draft"&&!l.counts["demo:"+s.id]&&<button className="zg-secondary" disabled={game.moneyCents<300||game.clock.remainingMinutes<90} onClick={()=>commit(g=>musicAction(g,{kind:"demo",songId:s.id}),"Demo recorded.")}>Record demo · $3</button>}{s.status==="draft"&&<button className="zg-secondary" disabled={game.moneyCents<500||game.clock.remainingMinutes<90} onClick={()=>commit(g=>publishSong(g,s.id),"Song released. Royalties settle at day end.")}>Release · $5</button>}</div>)}
     </section>
-    <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Market stall</h2><span>{l.businessStock} stock lots</span></header><p>Buy a lot of inventory and run a shift. Earn business XP.</p><button className="zg-secondary zg-wide" disabled={game.moneyCents<1000||game.clock.remainingMinutes<45} onClick={()=>commit(g=>businessAction(g,"stock"),"Stock purchased.")}>Buy stock · $10 · 45 min</button><button className="zg-primary zg-wide" disabled={!l.businessStock||game.clock.remainingMinutes<120} onClick={()=>commit(g=>businessAction(g,"sell"),"Stall shift complete.")}>Run stall · $15 revenue · 2h</button></section>
+    <MusicianWorkshop game={game} commit={commit}/><section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Market stall</h2><span>{l.businessStock} stock lots</span></header><p>Buy a lot of inventory and run a shift. Earn business XP.</p><button className="zg-secondary zg-wide" disabled={game.moneyCents<1000||game.clock.remainingMinutes<45} onClick={()=>commit(g=>businessAction(g,"stock"),"Stock purchased.")}>Buy stock · $10 · 45 min</button><button className="zg-primary zg-wide" disabled={!l.businessStock||game.clock.remainingMinutes<120} onClick={()=>commit(g=>businessAction(g,"sell"),"Stall shift complete.")}>Run stall · $15 revenue · 2h</button></section>
   </>;
 }
 export function MoneyPanel({game,commit}:{game:GameState;commit:Commit}){
