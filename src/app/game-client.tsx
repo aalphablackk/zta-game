@@ -16,6 +16,7 @@ import { getZeroJobs } from "../engine/zeroJobs";
 import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
 import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
 import { LifeSystemsPanel, InvestmentPanel } from "../components/life-systems-panel";
+import { HustlesPanel } from "../components/hustles-panel";
 import { PathLine } from "../components/path-line";
 import { CareerProgress, MoneyPanel, WorldPlay } from "../components/world-play";
 import { getLife } from "../engine/lifeState";
@@ -277,7 +278,7 @@ export default function GameClient() {
       </div>
     </div>}
 
-    {view === "world" && <WorldPlay game={game} commit={commitLife}/>}
+    {view === "world" && <><WorldPlay game={game} commit={commitLife}/><HustlesPanel game={game} commit={commitLife}/></>}
     {view === "style" && <div className="zg-detail-grid zg-style">
       <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>Wardrobe</h1><p>Style · Self-expression</p></div></section>
       <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Starter wardrobe</h2><p>Your appearance never changes your ability or opportunities.</p><div className="zg-outfits">{STARTER_TOPS.map((top, index) => <button key={top} className="zg-outfit" aria-pressed={currentTop === top} onClick={() => changeTop(top)}><span className="zg-outfit-preview"><Character base={base} top={top}/></span><strong>{index === 0 ? "Charcoal & cream" : "Violet hoodie"}</strong><small>{currentTop === top ? "Equipped" : "Equip"}</small></button>)}</div><p className="zg-note">Your selected starter look is applied throughout the game.</p></section><section className="zg-panel zg-section"><h2>Current look</h2><div className="zg-object-tabs">{(["male","female"] as const).map(b=><button key={b} aria-pressed={base===b} onClick={()=>commitLife(g=>({...g,identity:changeAvatarBase(g.identity,b)}),"Character look updated.")}>{b}</button>)}</div><p>{currentTop === STARTER_TOPS[1] ? "Violet hoodie" : "Charcoal & cream"} · Cargo trousers · White sneakers</p><button className="zg-primary zg-wide" onClick={() => navigate("home")}>Back home →</button></section></div>

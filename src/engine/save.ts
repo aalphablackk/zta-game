@@ -1,3 +1,4 @@
+import { validateHustles } from "./hustles";
 import { validateLifeSystems } from "./lifeSystems";
 import { validateLife } from "./lifeState";
 import type { GameState } from "./types";
@@ -41,6 +42,7 @@ export function loadGame(serialized: string): GameState {
   }
   const errors = validateAppearance(parsed.identity.appearance);
   if (errors.length) throw new Error(errors.join(" "));
+  if (parsed.hustles !== undefined) validateHustles(parsed.hustles);
   if (parsed.lifeSystems !== undefined) validateLifeSystems(parsed.lifeSystems);
   if (parsed.life !== undefined) validateLife(parsed.life);
   if (!Number.isSafeInteger(parsed.moneyCents) || parsed.moneyCents < 0) throw new Error("Save money must be integer cents.");
