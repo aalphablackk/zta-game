@@ -19,6 +19,7 @@ import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
 import { LifeSystemsPanel, InvestmentPanel } from "../components/life-systems-panel";
 import { HustlesPanel } from "../components/hustles-panel";
 import { DailyQuestsPanel, LegacyPanel } from "../components/legacy-panel";
+import { CareerExpansion } from "../components/career-expansion";
 import { PathLine } from "../components/path-line";
 import { SceneLibrary } from "../components/scene-library";
 import { CareerProgress, MoneyPanel } from "../components/world-play";
@@ -284,7 +285,7 @@ export default function GameClient() {
       <section className="zg-detail-art zg-career-art" style={{backgroundImage:`url(${HUB_WORK})`}}><Character base={base} top={currentTop}/><div><h1>Money &amp; career</h1><p>Build your future, one opportunity at a time.</p></div></section>
       <div className="zg-detail-content">
         <section className="zg-panel zg-wallet-card"><span>Wallet balance</span><strong>{currency(game.moneyCents)}</strong><small>Earned through your in-game activities</small></section>
-        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><PathLine game={game} commit={commitLife}/><CareerProgress game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/><InvestmentPanel game={game} commit={commitLife}/>
+        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><PathLine game={game} commit={commitLife}/><CareerProgress game={game} commit={commitLife}/><CareerExpansion game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/><InvestmentPanel game={game} commit={commitLife}/>
       </div>
     </div>}
 
