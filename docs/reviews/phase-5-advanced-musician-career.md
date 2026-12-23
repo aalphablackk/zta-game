@@ -1,0 +1,9 @@
+# Phase 5 — Full Musician career review increment
+
+Builds on the Phase 4 workshop and existing Tier 0–2 progression. The extended career panel adds the authored Local Act → Signed/Independent Artist → Star → Icon route and an explicit optional legacy project. The player chooses Performer, Songwriter, Producer or Band Leader and gains branch-specific bookings. Negotiated label/management offers expose advance, royalty share, creative control, release term, exclusivity, marketing and buyout before acceptance. A contract changes simulated daily royalty settlement in cents and expires at its release term; a buyout is explicit and charged through the activity engine. Independent remains a legitimate choice.
+
+Career activities add commissioned writing, NPC production, band rehearsal, promotional campaigns, tour legs, local-chart entry, a crisis choice, a festival, award and mentoring. All use the shared clock and integer-cent wallet. Require cash, time, energy and tier; milestone actions cannot be repeated. The current branch supports a market-stall pivot at Busker with explicit retraining cost, one-time transferable business experience, seven-day cooldown and resume of the unchanged music state.
+
+Integrate `AdvancedCareerPanel` inside existing CareerProgress after `MusicianWorkshop`. Existing beginner UI remains usable; optional older v2 saves continue reading the default 100% royalty share until a new deal is accepted.
+
+Remaining acceptance: full career run on the real browser, player balance and duration tests, richer multi-day touring, defined NPC artist identities and full team/studio inventory systems, fame and volatile world events. This branch does not claim those are complete. It uses no paid or network services and never moves the day outside an explicit end-day choice.
