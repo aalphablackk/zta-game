@@ -15,6 +15,7 @@ import { performActivity } from "../engine/activity";
 import { getZeroJobs } from "../engine/zeroJobs";
 import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
 import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
+import { LifeSystemsPanel, InvestmentPanel } from "../components/life-systems-panel";
 import { PathLine } from "../components/path-line";
 import { CareerProgress, MoneyPanel, WorldPlay } from "../components/world-play";
 import { getLife } from "../engine/lifeState";
@@ -252,7 +253,7 @@ export default function GameClient() {
       <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
       <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
       {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
-      <section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
+      <LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
     </div>}
 
     {view === "career" && job && <div className="zg-context">
@@ -272,7 +273,7 @@ export default function GameClient() {
       <section className="zg-detail-art zg-career-art" style={{backgroundImage:`url(${HUB_WORK})`}}><Character base={base} top={currentTop}/><div><h1>Money &amp; career</h1><p>Build your future, one opportunity at a time.</p></div></section>
       <div className="zg-detail-content">
         <section className="zg-panel zg-wallet-card"><span>Wallet balance</span><strong>{currency(game.moneyCents)}</strong><small>Earned through your in-game activities</small></section>
-        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><PathLine game={game} commit={commitLife}/><CareerProgress game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/>
+        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><PathLine game={game} commit={commitLife}/><CareerProgress game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/><InvestmentPanel game={game} commit={commitLife}/>
       </div>
     </div>}
 
