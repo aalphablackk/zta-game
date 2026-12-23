@@ -11,11 +11,11 @@ const fresh=()=>createInitialState({displayName:"Test",avatarBase:"female",seed:
 const bestMoves=(id:string)=>sceneChallenge(fresh(),id).rounds.map(round=>({choice:round.best}));
 
 describe("phase 8 scene family integration",()=>{
-  it("registers all 26 design IDs in seven families and maps 29 playable scenes to authored catalogue sources",()=>{
+  it("registers all 26 design IDs in seven families and maps 54 playable scenes to authored catalogue sources",()=>{
     expect(Object.keys(MINI_GAME_FAMILIES)).toHaveLength(26);
     expect(new Set(Object.values(MINI_GAME_FAMILIES)).size).toBe(7);
-    expect(SCENE_LIBRARY).toHaveLength(29);
-    expect(new Set(SCENE_LIBRARY.map(s=>s.id)).size).toBe(29);
+    expect(SCENE_LIBRARY).toHaveLength(54);
+    expect(new Set(SCENE_LIBRARY.map(s=>s.id)).size).toBe(54);
     expect(new Set(SCENE_LIBRARY.map(s=>s.minigame))).toEqual(new Set(Object.keys(MINI_GAME_FAMILIES)));
     for(const scene of SCENE_LIBRARY){
       expect(catalogue.events.find(e=>e.id===scene.source)?.approaches.flatMap(a=>a.minigames)).toContain(scene.minigame);

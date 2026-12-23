@@ -3,11 +3,12 @@
 /* Existing illustrated assets and button styles keep the game hub consistent. */
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
-import { SCENE_LIBRARY, getScene } from "../content/scene-library";
+import { getScene } from "../content/scene-library";
 import { completeScene, prepareScene, sceneChallenge, type SceneMode, type SceneMove } from "../engine/scenePlay";
 import { SceneControls } from "./scene-controls";
 import { sceneControl } from "../engine/sceneControls";
 import { getLife } from "../engine/lifeState";
+import { availableSceneLibrary, recommendScene, deferScene, coachAdvice, recordReflection, setGentleMode } from "../engine/eventDirector";
 import type { GameState } from "../engine/types";
 import { hubAvatar } from "../content/hub-art";
 
@@ -42,16 +43,44 @@ export function SceneLibrary({game,commit,initialScene}: {game:GameState;commit:
   const [selected,setSelected] = useState(initialScene ?? "");
   const [moves,setMoves] = useState<SceneMove[]>([]);
   const [assisted,setAssisted] = useState(true);
+  const [preview,setPreview] = useState(false);
+  const [reflection,setReflection] = useState("");
+  const suggestion = recommendScene(game);
+  const advice = coachAdvice(game);
   const life=getLife(game);
   const limit=Object.values(life.eventDay).filter(day=>day===game.clock.day).length>=2;
   const chosen=selected ? getScene(selected) : null;
   function open(id: string) {
     setSelected(id);
+    setPreview(false);
     setMoves([]);
   }
   if (!chosen) return <div className="zg-world">
     <header className="zg-world-heading"><h1>Explore your city</h1><p>{limit?"You've completed today's two scenes.":"Choose a short challenge, a safe option, or practise."}</p></header>
-    <div className="zg-world-grid">{SCENE_LIBRARY.map(scene=><button className="zg-world-card zg-panel" key={scene.id} onClick={()=>open(scene.id)}>
+    <section className="zg-panel zg-section">
+      <header className="zg-panel-head"><h2>Today&apos;s optional moment</h2><span>Never required</span></header>
+      {suggestion ? <>
+        <h3>{suggestion.title}</h3><p>{suggestion.reason}</p>
+        <button className="zg-secondary zg-wide" onClick={()=>setPreview(value=>!value)} aria-expanded={preview}>Preview choice</button>
+        {preview && <div className="zg-panel" aria-label="Decision preview">
+          <p>Full scene: {suggestion.duration} in-game minutes. Safe route: {suggestion.safeMinutes} minutes.</p>
+          <p>Potential reward: up to ${(suggestion.maxReward/100).toFixed(2)}. No mandatory cost. Your calendar remains yours.</p>
+          <button className="zg-primary zg-wide" onClick={()=>open(suggestion.id)}>Open scene</button>
+          <button className="zg-secondary zg-wide" onClick={()=>{commit(g=>deferScene(g,suggestion.id),"Deferred for today.");setPreview(false);}}>Not today</button>
+        </div>}
+      </>:<p>No recommendation right now. Free roam remains available.</p>}
+      <label><input type="checkbox" checked={game.flags["gentle-scenes"]===true} onChange={e=>commit(g=>setGentleMode(g,e.target.checked),"Content preference saved.")}/> Gentle mode (hide higher-pressure scenes)</label>
+    </section>
+    <section className="zg-panel zg-section">
+      <h2>Mentor corner</h2><p>{advice.message}</p>
+      {advice.lesson && <p>Recent lesson: {advice.lesson}</p>}
+      <label htmlFor="reflection">{advice.reflection}</label>
+      <textarea id="reflection" rows={3} maxLength={240} value={reflection} onChange={e=>setReflection(e.target.value)} />
+      <button className="zg-secondary zg-wide" disabled={!reflection.trim()} onClick={()=>{commit(g=>recordReflection(g,reflection),"Reflection saved on this device.");setReflection("");}}>Save reflection locally</button>
+      {typeof game.flags["coach-reflection"]==="string"&&<p>Last reflection: {game.flags["coach-reflection"]}</p>}
+      {limit&&<p>Two contextual scenes done. Take a break or explore without another challenge.</p>}
+    </section>
+    <div className="zg-world-grid">{availableSceneLibrary(game).map(scene=><button className="zg-world-card zg-panel" key={scene.id} onClick={()=>open(scene.id)}>
       <img src={"/assets/zta-hub/"+scene.art+".webp"} alt=""/>
       <div><strong>{scene.title}</strong><small>{life.eventDay[scene.id]===game.clock.day?"Completed today":scene.duration+" min · "+scene.skill}</small><span>→</span></div>
     </button>)}</div>
