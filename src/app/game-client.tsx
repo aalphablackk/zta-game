@@ -8,6 +8,7 @@ import { createInitialState } from "../engine/state";
 import { formatGameTime } from "../engine/calendar";
 import { HOME_OBJECTS, getHomeObject, interactWithHome } from "../engine/home";
 import { loadGame, serializeGame } from "../engine/save";
+import { readLocalSave, writeLocalSave, clearLocalSave } from "../lib/local-save";
 import { STARTER_TOPS, changeAvatarBase } from "../engine/character";
 import type { AvatarBase, GameState, Pronouns } from "../engine/types";
 import { endDay } from "../engine/dayTransition";
@@ -17,6 +18,7 @@ import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
 import { HUB_ROOM, HUB_STUDIO, HUB_WORK, hubAvatar } from "../content/hub-art";
 import { LifeSystemsPanel, InvestmentPanel } from "../components/life-systems-panel";
 import { HustlesPanel } from "../components/hustles-panel";
+import { DailyQuestsPanel, LegacyPanel } from "../components/legacy-panel";
 import { PathLine } from "../components/path-line";
 import { SceneLibrary } from "../components/scene-library";
 import { CareerProgress, MoneyPanel } from "../components/world-play";
@@ -24,7 +26,7 @@ import { getLife } from "../engine/lifeState";
 import { getMusicProgress } from "../engine/musicCareer";
 import "./life-game.css";
 
-const SAVE_KEY = "zta.local-save.v2";
+
 const NAV = [
   { id: "home", title: "Home", icon: "⌂" },
   { id: "day", title: "Day", icon: "▦" },
@@ -94,7 +96,12 @@ export default function GameClient() {
     let active = true;
     queueMicrotask(() => {
       if (!active) return;
-      try { const saved = window.localStorage.getItem(SAVE_KEY); if (saved) setGame(loadGame(saved)); }
+      try {
+        const saved = readLocalSave(window.localStorage);
+        if (saved.kind === "current" || saved.kind === "recovered") setGame(saved.game);
+        if (saved.kind === "recovered") setMessage("Recovered your previous valid save. Review your progress before continuing.");
+        if (saved.kind === "corrupt") setError("No valid local save could be recovered. Restore a downloaded backup, if you have one.");
+      }
       catch { setError("Your previous save could not be loaded. Starting a new game will replace it."); }
       setHydrated(true);
     });
@@ -102,7 +109,7 @@ export default function GameClient() {
   }, []);
   useEffect(() => {
     if (!hydrated || !game) return;
-    try { window.localStorage.setItem(SAVE_KEY, serializeGame(game)); queueMicrotask(() => setSaveStatus("saved")); }
+    try { writeLocalSave(window.localStorage, game); queueMicrotask(() => setSaveStatus("saved")); }
     catch { queueMicrotask(() => { setSaveStatus("error"); setError("Autosave is unavailable. Export a backup before leaving."); }); }
   }, [game, hydrated]);
 
@@ -167,7 +174,7 @@ export default function GameClient() {
   }
   function resetGame() {
     if (!window.confirm("Start a new life? This replaces the saved game on this device.")) return;
-    try { window.localStorage.removeItem(SAVE_KEY); setGame(null); setView("home"); setSelectedId("bed-01"); clearFeedback(); setSaveStatus("saved"); }
+    try { clearLocalSave(window.localStorage); setGame(null); setView("home"); setSelectedId("bed-01"); clearFeedback(); setSaveStatus("saved"); }
     catch { setError("Could not clear the local save. Your current game has not been reset."); }
   }
 
@@ -183,6 +190,8 @@ export default function GameClient() {
         <label htmlFor="zg-pronouns">Pronouns (optional)</label><select id="zg-pronouns" value={pronouns??""} onChange={e=>setPronouns((e.target.value||null) as Pronouns|null)}><option value="">Not specified</option><option>he/him</option><option>she/her</option><option>they/them</option></select>
         <button className="zg-primary zg-wide" type="submit">Begin your life <span>→</span></button>
         {error && <p role="alert" className="zg-error">{error}</p>}
+        <label htmlFor="restore-start-save">Restore an existing backup</label>
+        <input id="restore-start-save" type="file" accept=".json,application/json" onChange={e=>{const file=e.target.files?.[0];if(file)void importSave(file);e.currentTarget.value="";}}/>
       </form>
     </div>
   </main>;
@@ -255,7 +264,7 @@ export default function GameClient() {
       <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
       <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
       {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
-      <LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
+      <DailyQuestsPanel game={game} commit={commitLife}/><LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
     </div>}
 
     {view === "career" && job && <div className="zg-context">
@@ -287,7 +296,7 @@ export default function GameClient() {
 
     {view === "more" && <div className="zg-detail-grid">
       <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div></section>
-      <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
+      <div className="zg-detail-content"><LegacyPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
     </div>}
 
     {(message || error) && <div className={error ? "zg-feedback zg-error" : "zg-feedback"} role={error ? "alert" : "status"}>{error || message}</div>}
