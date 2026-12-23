@@ -623,3 +623,7 @@
 ### 2026-12-23 — Path Line review
 - Added typed ten-node path, OR gate, branch selection, readiness, explicit stretch practice, proof history and user-pinned goal to Career.
 - Existing local v2 save and 24-hour engine preserved; 61 tests passed at first verification.
+
+### 2026-12-23 — Stacked review increments, phases 3–13
+- Added Path Line, early and advanced musician mechanics, everyday life systems and hustles, 26 mini-game type representations across 54 authored scenes, recommendation and coaching, local recovery/generations, four expanding career packs, local achievements and an offline installable shell.
+- Preserved phase-based review branches, original artwork, explicit calendar and integer cents. Final local automated gate: 103 tests; coverage 89.27/85.94/95.25/96.53%; lint/typecheck/build pass. See stack review for precise scope and open acceptance gates.

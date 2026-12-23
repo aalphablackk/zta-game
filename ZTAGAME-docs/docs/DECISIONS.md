@@ -201,3 +201,6 @@ Reason: remove ambiguity between the accepted renderer architecture and the deli
 
 ### Phase 3 review decision (2026-12-23)
 Record Path Line proof only when genuine requirements are met. Stretch practice uses ordinary time and skill XP, not a fabricated successful gate. Preserve the save schema and visual baseline. Review branch only; manual acceptance is open.
+
+### 2026-12-23 — Review stack, not production release
+The owner requested continued implementation on separate branches. Stack the review increments in roadmap order from the later illustrated interface branch, not main or an earlier incomplete visual prototype. Retain zero-cost infrastructure guardrails. Keep local scorecards explicitly unverified; no trusted public rankings or cloud sync are claimed until an authoritative service is configured and tested. Browser/device/human acceptance and owner merge/deploy approval remain mandatory.

@@ -21,6 +21,7 @@ import { HustlesPanel } from "../components/hustles-panel";
 import { DailyQuestsPanel, LegacyPanel } from "../components/legacy-panel";
 import { CareerExpansion } from "../components/career-expansion";
 import { AchievementPanel } from "../components/achievement-panel";
+import { InstallAppPanel } from "../components/pwa-controls";
 import { PathLine } from "../components/path-line";
 import { SceneLibrary } from "../components/scene-library";
 import { CareerProgress, MoneyPanel } from "../components/world-play";
@@ -116,7 +117,7 @@ export default function GameClient() {
   }, [game, hydrated]);
 
   function clearFeedback() { setMessage(""); setError(""); setSelectedActionId(null); }
-  function navigate(next: View) { setView(next); setJobId(""); setMusicScene(false); if (next === "home" && selectedId === "wardrobe-01") setSelectedId("bed-01"); clearFeedback(); }
+  function navigate(next: View) { setView(next); setJobId(""); setMusicScene(false); if (next === "home" && selectedId === "wardrobe-01") setSelectedId("bed-01"); clearFeedback(); window.scrollTo(0, 0); if (window.location.hash.startsWith("#career-")) window.history.replaceState(null, "", window.location.pathname + window.location.search); }
   function selectObject(id: string) { setMusicScene(false); setSelectedId(id); clearFeedback(); if (id === "wardrobe-01") setView("style"); }
   function openMusic() { setSelectedId("computer-01"); setSelectedActionId("create-music"); setBeatIndex(0); setBeatHint(""); setMusicScene(true); setError(""); setMessage(""); }
   function closeMusic() { setMusicScene(false); clearFeedback(); }
@@ -236,7 +237,7 @@ export default function GameClient() {
       </section>
     </div>}
     {view === "home" && !musicScene && <div className="zg-home">
-      <section className="zg-scene" aria-label="Your starter home">
+      <section className="zg-scene" aria-label="Your home interaction area">
         <div className="zg-scene-image" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }} />
         <div className="zg-scene-overlay"/>
         <div className="zg-location"><span className="zg-live"/> Starter home</div>
@@ -286,7 +287,7 @@ export default function GameClient() {
       <section className="zg-detail-art zg-career-art" style={{backgroundImage:`url(${HUB_WORK})`}}><Character base={base} top={currentTop}/><div><h1>Money &amp; career</h1><p>Build your future, one opportunity at a time.</p></div></section>
       <div className="zg-detail-content">
         <section className="zg-panel zg-wallet-card"><span>Wallet balance</span><strong>{currency(game.moneyCents)}</strong><small>Earned through your in-game activities</small></section>
-        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><PathLine game={game} commit={commitLife}/><CareerProgress game={game} commit={commitLife}/><CareerExpansion game={game} commit={commitLife}/><MoneyPanel game={game} commit={commitLife}/><InvestmentPanel game={game} commit={commitLife}/>
+        <section className="zg-panel zg-section"><header className="zg-panel-head"><h2>Local opportunities</h2><span>{getZeroJobs().length} available</span></header><div className="zg-jobs">{getZeroJobs().map(item => <button className="zg-job" key={item.id} aria-pressed={jobId === item.id} onClick={() => setJobId(item.id)}><span className="zg-job-icon">↗</span><strong>{item.title}<small>{duration(item.durationMinutes)} · {item.energyCost}% energy</small></strong><b>+{currency(item.moneyRewardCents)}</b></button>)}</div></section><nav className="zg-section-jumps" aria-label="Career sections"><a href="#career-path">Path</a><a href="#career-music">Music</a><a href="#career-packs">Careers</a><a href="#career-finances">Finances</a></nav><div id="career-path"><PathLine game={game} commit={commitLife}/></div><div id="career-music" className="zg-detail-content"><CareerProgress game={game} commit={commitLife}/></div><div id="career-packs"><CareerExpansion game={game} commit={commitLife}/></div><div id="career-finances" className="zg-detail-content"><MoneyPanel game={game} commit={commitLife}/><InvestmentPanel game={game} commit={commitLife}/></div>
       </div>
     </div>}
 
@@ -298,7 +299,7 @@ export default function GameClient() {
 
     {view === "more" && <div className="zg-detail-grid">
       <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div></section>
-      <div className="zg-detail-content"><AchievementPanel game={game}/><LegacyPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
+      <div className="zg-detail-content"><AchievementPanel game={game}/><InstallAppPanel/><LegacyPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Your progress</h2><Meter label="Confidence" value={game.stats.confidence} color="#fbb951"/><Meter label="Discipline" value={game.stats.discipline} color="#54e9c4"/><Meter label="Wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><h3>Skills</h3>{Object.keys(game.skills).length ? <ul className="zg-history">{Object.entries(game.skills).map(([id,xp]) => <li key={id}><strong>{formatSkill(id)}</strong><small>{xp} XP</small></li>)}</ul> : <p>Develop skills by choosing activities.</p>}</section>{life.lessons.length>0&&<section className="zg-panel zg-section"><h2>Proof wall &amp; lessons</h2><p>{life.memories.length} completed encounters · {life.fans} fans</p><ul className="zg-history">{life.lessons.map(lesson=><li key={lesson}><strong>{lesson}</strong></li>)}</ul>{life.memories.slice(-4).map((memory,i)=><p key={i}>{memory}</p>)}</section>}<section className="zg-panel zg-section"><h2>Manage your save</h2><p>{saveStatus === "saved" ? "Saved locally on this device." : "Autosave failed; download a backup."}</p><button className="zg-primary zg-wide" onClick={exportSave}>Download save backup</button><label htmlFor="import-save">Restore backup</label><input id="import-save" type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importSave(f);e.currentTarget.value="";}}/><button className="zg-secondary zg-wide" onClick={resetGame}>Reset local game</button></section></div>
     </div>}
 
     {(message || error) && <div className={error ? "zg-feedback zg-error" : "zg-feedback"} role={error ? "alert" : "status"}>{error || message}</div>}

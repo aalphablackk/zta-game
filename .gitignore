@@ -12,3 +12,6 @@ coverage/
 *.log
 .DS_Store
 *.tsbuildinfo
+
+# Local browser QA outputs
+/qa-artifacts/
