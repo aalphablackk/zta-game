@@ -198,3 +198,6 @@ Reason: remove ambiguity between the accepted renderer architecture and the deli
 - Add optional life progress to existing v2 saves; older saves retain wallet and skills and start a ledger at their current balance. Avoid fabricated historical transactions.
 - Implement explicit daily settlement and safe/untimed encounter adaptations before full timing/reaction archetypes. Record original supplemental event IDs and test provenance. All currency is fictional integer cents. No cloud infrastructure or phase-completion claim.
 - New scene images are original generated game art; four optimized WebP plates are scoped to the illustrated hub, not a replacement for the reusable asset catalog or the long-term PixiJS renderer decision.
+
+### Phase 3 review decision (2026-12-23)
+Record Path Line proof only when genuine requirements are met. Stretch practice uses ordinary time and skill XP, not a fabricated successful gate. Preserve the save schema and visual baseline. Review branch only; manual acceptance is open.
