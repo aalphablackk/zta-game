@@ -26,7 +26,8 @@ Benchmarks (reviewed for design principles, not copied): [The Sims 4](https://ww
 - TypeScript passed; ESLint zero errors with one existing image warning.
 - 106/106 Vitest tests in 26 suites. Three new tests cover free meal/day boundaries with save/restore; NPC visit windows and transactional contact; and 30 real personal days using actual earning, furniture, social contact, housing, Engineer preparation/qualification, safe scene, financial holding, wallet ledger, daily save/load and successor transition without injected cash/XP.
 - Next.js static build passed, with 52 offline resources totaling 4.40 MiB.
-- Browser acceptance of this exact reconstructed branch is tracked separately. Human enjoyment and long-term balance still require player testing.
+- Actual Chromium smoke passed on this exact reconstructed code: six views at 320/390/768/1024/1440px; character creation, genuine earned cents, path milestone, Engineer selection, safe scene, day transition, backup export/reload and controlled offline reload. Zero page errors.
+- Actual Chromium life journey passed: home → two shifts → buy/use comfort bed → free meal → NPC conversation → daily contact boundary → reload → sell → end day. Town width checks at 320/390/1440px, zero page errors. Human enjoyment and long-term balance still require player testing.
 
 ## What remains
 
@@ -53,4 +54,4 @@ If the branch already exists locally: `git switch feature/gameplay-completion &&
 6. Day → Rest for tomorrow → explicitly End day. Continue the life. After 30 personal days, More → Generational legacy; export a backup, preview inheritance, choose whether to start a successor.
 7. Try phone and desktop, navigation, focus, touch, reload and offline after production build. Tell us whether the loop feels enjoyable, not merely functional.
 
-Run `npm test`, `npm run typecheck`, `npm run lint`, `npm run build` from the repository root. No merge until reviewed by Alpha.
+Run `npm test`, `npm run typecheck`, `npm run lint`, `npm run build` from the repository root. Browser scripts: `python scripts/browser-smoke.py out qa-artifacts` and `python scripts/browser-life-journey.py out qa-artifacts` with Python Playwright/Chromium installed; custom free Chromium binary may be passed via `ZTA_BROWSER`. No merge until reviewed by Alpha.

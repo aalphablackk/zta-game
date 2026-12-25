@@ -21,7 +21,7 @@ url="http://127.0.0.1:"+str(server.server_address[1])
 with sync_playwright() as p:
     args=["--no-sandbox","--disable-dev-shm-usage","--disable-gpu"]
     executable=os.environ.get("ZTA_BROWSER")
-    if executable:
+    if executable and os.environ.get("ZTA_SINGLE_PROCESS") == "1":
         args.append("--single-process")
     browser=p.chromium.launch(executable_path=executable,headless=True,args=args)
     context=browser.new_context(viewport={"width":390,"height":844},reduced_motion="reduce",accept_downloads=True)
