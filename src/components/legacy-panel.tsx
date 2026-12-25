@@ -37,7 +37,7 @@ export function LegacyPanel({ game, commit }: Props) {
       <p>Inherits {(preview.inheritedCents / 100).toLocaleString("en-US", { style: "currency", currency: "USD" })}, {Object.keys(preview.skills).length} reduced skills, {Object.keys(preview.relationships).length} reduced connections, and {preview.earnedLegacyPoints} new legacy points.</p>
       <label htmlFor="successor-name">Successor name</label><input id="successor-name" required value={name} maxLength={24} onChange={e => setName(e.target.value)}/>
       <label htmlFor="successor-base">Avatar</label><select id="successor-base" value={base} onChange={e => setBase(e.target.value as AvatarBase)}><option value="male">Male</option><option value="female">Female</option></select>
-      <p>Download a backup first if you want to keep playing this life later. This handoff starts a fresh personal calendar and discards the current portfolio except for the previewed inheritance.</p>
+      <p>Download a backup first if you want to keep playing this life later. This handoff starts a fresh personal calendar and calculates the previewed inheritance from current fictional holdings and furniture resale values.</p>
       <label><input type="checkbox" checked={confirm} onChange={e => setConfirm(e.target.checked)}/> I choose this new generation.</label>
       <button className="zg-primary zg-wide" disabled={!confirm || !name.trim()}>Begin successor&apos;s life</button>
     </form>}

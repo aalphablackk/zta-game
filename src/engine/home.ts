@@ -57,6 +57,20 @@ export const HOME_OBJECTS: Record<string, HomeObjectDefinition> = {
   ] }
 };
 
+// Each fixed slot keeps its original interactions, with meaningful upgraded results.
+HOME_OBJECTS["bed-comfort"] = {
+  ...HOME_OBJECTS["bed-basic"], id: "bed-comfort", name: "Comfort bed",
+  actions: HOME_OBJECTS["bed-basic"].actions.map(action => ({ ...action, energyCost: action.energyCost - 8, fatigueGain: action.fatigueGain - 4 })),
+};
+HOME_OBJECTS["desk-study"] = {
+  ...HOME_OBJECTS["desk-basic"], id: "desk-study", name: "Study desk",
+  actions: HOME_OBJECTS["desk-basic"].actions.map(action => ({ ...action, skillXp: (action.skillXp ?? 0) + 3 })),
+};
+HOME_OBJECTS["sofa-comfort"] = {
+  ...HOME_OBJECTS["sofa-basic"], id: "sofa-comfort", name: "Comfort sofa",
+  actions: HOME_OBJECTS["sofa-basic"].actions.map(action => ({ ...action, energyCost: action.energyCost - 6, fatigueGain: action.fatigueGain - 3 })),
+};
+
 export function getHomeObject(state: GameState, objectInstanceId: string) {
   const instance = state.home.objects.find((item) => item.id === objectInstanceId);
   if (!instance) throw new Error("This object is not in your home.");

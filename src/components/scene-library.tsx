@@ -4,7 +4,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
 import { getScene } from "../content/scene-library";
-import { completeScene, prepareScene, sceneChallenge, type SceneMode, type SceneMove } from "../engine/scenePlay";
+import { completeScene, prepareScene, sceneChallenge, scoreSceneRound, type SceneMode, type SceneMove } from "../engine/scenePlay";
 import { SceneControls } from "./scene-controls";
 import { sceneControl } from "../engine/sceneControls";
 import { getLife } from "../engine/lifeState";
@@ -39,7 +39,7 @@ function TimingRound({target,tolerance,onSelect}: {target:number;tolerance:numbe
   </>;
 }
 
-export function SceneLibrary({game,commit,initialScene}: {game:GameState;commit:Commit;initialScene?:string}) {
+export function SceneLibrary({game,commit,initialScene,onOpen}: {game:GameState;commit:Commit;initialScene?:string;onOpen?:(open:boolean)=>void}) {
   const [selected,setSelected] = useState(initialScene ?? "");
   const [moves,setMoves] = useState<SceneMove[]>([]);
   const [assisted,setAssisted] = useState(true);
@@ -52,6 +52,7 @@ export function SceneLibrary({game,commit,initialScene}: {game:GameState;commit:
   const chosen=selected ? getScene(selected) : null;
   function open(id: string) {
     setSelected(id);
+    onOpen?.(!!id);
     setPreview(false);
     setMoves([]);
   }
@@ -93,6 +94,8 @@ export function SceneLibrary({game,commit,initialScene}: {game:GameState;commit:
   const available=!limit && !completed && game.clock.remainingMinutes>=chosen.duration;
   const finish=(mode:SceneMode)=>commit(g=>completeScene(g,chosen.id,mode), "Scene progress saved.");
   const best=Number(game.flags["scene-best:"+chosen.id]??0);
+  const recentMove=moves.at(-1);
+  const lastRound=recentMove ? scoreSceneRound(game, chosen.id, recentMove, assisted, moves.length-1) : null;
   return <div className="zg-context">
     <section className="zg-context-art zg-world-scene" style={{backgroundImage:"url(/assets/zta-hub/"+chosen.art+".webp)"}}>
       {chosen.art!=="race" && <img className="zg-scene-avatar" src={hubAvatar(game.identity.appearance.avatarBase,game.identity.appearance.equipped.tops)} alt="Your character"/>}
@@ -100,12 +103,13 @@ export function SceneLibrary({game,commit,initialScene}: {game:GameState;commit:
     </section>
     <section className="zg-panel zg-context-controls">
       <header className="zg-panel-head"><h2>{completed?"Session complete":"Your next move"}</h2><span>{Math.round(challenge.readiness.score*100)}% ready</span></header>
-      {completed ? <><p role="status">{[...life.memories].reverse().find(entry=>entry.startsWith(chosen.title+":"))}</p><p>{chosen.lesson}</p></> : <>
+      {completed ? <><p role="status">{[...life.memories].reverse().find(entry=>entry.startsWith(chosen.title+":"))}</p><p>{chosen.lesson}</p>{typeof game.flags["scene-result:"+chosen.id]==="string" && <p>{game.flags["scene-result:"+chosen.id]}</p>}</> : <>
       <progress max={100} value={Math.round(challenge.readiness.score*100)} aria-label="Readiness"/>
       <details><summary>What affects readiness?</summary>{challenge.readiness.factors.map(item=><p key={item.id}>{item.label}: {Math.round(item.value*100)}% · {item.explanation}</p>)}</details>
       {challenge.mercy && <p>Recovery support is active after two setbacks.</p>}
       {available && <>
       {challenge.family==="timing" && <label><input type="checkbox" checked={assisted} onChange={e=>{setAssisted(e.target.checked);setMoves([]);}}/> Untimed accessible controls (recommended for reduced motion)</label>}
+      {lastRound && <p role="status">{lastRound.label} · {Math.round(lastRound.score*100)}%</p>}
       <p>Round {Math.min(moves.length+1,challenge.rounds.length)} of {challenge.rounds.length} · {challenge.family}</p>
       {round ? control ? <><h3>{control.kind==="order"&&control.memory?"Repeat the sequence when ready.":round.prompt}</h3><SceneControls key={chosen.id+"-"+moves.length} control={control} onSelect={move=>setMoves(list=>[...list,move])}/></> : challenge.family==="timing" && !assisted ?
         <TimingRound key={moves.length} target={round.target} tolerance={challenge.tolerance} onSelect={timing=>setMoves(list=>[...list,{timing}])}/> :

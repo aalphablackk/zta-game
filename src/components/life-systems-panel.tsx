@@ -48,7 +48,7 @@ export function InvestmentPanel({ game, commit }: Props) {
   const validAmount = Number.isSafeInteger(cents) && cents > 0;
   return <section className="zg-panel zg-section">
     <header className="zg-panel-head"><h2>Financial goals &amp; portfolio</h2><span>Fictional economy</span></header>
-    <p>All financial assets: <strong>{usd(assets.total)}</strong> (including the existing market fund and new portfolio).</p>
+    <p>Net worth: <strong>{usd(assets.total)}</strong> (cash, savings, market fund, portfolio and furniture resale value).</p>
     <label htmlFor="savings-goal">Savings goal ($)</label><input id="savings-goal" type="number" min="0" step=".01" value={goal} onChange={e => setGoal(e.target.value)}/>
     <button className="zg-secondary zg-wide" disabled={!Number.isSafeInteger(goalCents) || goalCents < 0} onClick={() => commit(g => setSavingsGoal(g, goalCents), "Savings goal updated.")}>Set goal</button>
     {systems.savingsGoal > 0 && <p>Saved {usd(l.savings)} of {usd(systems.savingsGoal)} <progress value={Math.min(l.savings, systems.savingsGoal)} max={systems.savingsGoal} aria-label="Savings goal"/></p>}
