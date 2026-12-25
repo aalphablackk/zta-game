@@ -1,3 +1,4 @@
+import { getFinancialAssets } from "./lifeSystems";
 import { createInitialState } from "./state";
 import { getLife } from "./lifeState";
 import type { AvatarBase, GameState } from "./types";
@@ -47,7 +48,7 @@ export function legacyPreview(game: GameState) {
   const life = getLife(game);
   const generation = Math.max(1, nonnegative(game.flags["legacy.generation"]));
   const existing = nonnegative(game.flags["legacy.points"]);
-  const wealth = game.moneyCents + life.savings + life.investment;
+  const wealth = getFinancialAssets(game).total;
   if (!Number.isSafeInteger(wealth) || wealth < 0) throw new Error("Inherited wealth exceeds safe currency bounds.");
   // Use only the two strongest skills, with a bounded reduction to avoid instant mastery.
   const skills = Object.fromEntries(Object.entries(game.skills)

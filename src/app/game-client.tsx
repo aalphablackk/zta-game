@@ -27,6 +27,9 @@ import { SceneLibrary } from "../components/scene-library";
 import { CareerProgress, MoneyPanel } from "../components/world-play";
 import { getLife } from "../engine/lifeState";
 import { getMusicProgress } from "../engine/musicCareer";
+import { LivingDayPanel, TownPanel, FurnishingsPanel, HomeStatus } from "../components/living-day-panel";
+import { CAREER_PACKS, packProgress } from "../engine/careerPacks";
+import { HOUSING } from "../content/life-systems";
 import "./life-game.css";
 
 
@@ -84,6 +87,7 @@ export default function GameClient() {
   const [pronouns, setPronouns] = useState<Pronouns | null>(null);
   const [avatarBase, setAvatarBase] = useState<AvatarBase>("male");
   const [view, setView] = useState<View>("home");
+  const [worldMode, setWorldMode] = useState<"browse" | "town" | "scene">("browse");
   const [selectedId, setSelectedId] = useState("bed-01");
   const [selectedActionId, setSelectedActionId] = useState<string | null>(null);
   const [jobId, setJobId] = useState("");
@@ -117,7 +121,7 @@ export default function GameClient() {
   }, [game, hydrated]);
 
   function clearFeedback() { setMessage(""); setError(""); setSelectedActionId(null); }
-  function navigate(next: View) { setView(next); setJobId(""); setMusicScene(false); if (next === "home" && selectedId === "wardrobe-01") setSelectedId("bed-01"); clearFeedback(); window.scrollTo(0, 0); if (window.location.hash.startsWith("#career-")) window.history.replaceState(null, "", window.location.pathname + window.location.search); }
+  function navigate(next: View) { setView(next); setWorldMode("browse"); setJobId(""); setMusicScene(false); if (next === "home" && selectedId === "wardrobe-01") setSelectedId("bed-01"); clearFeedback(); window.scrollTo(0, 0); if (window.location.hash.startsWith("#career-")) window.history.replaceState(null, "", window.location.pathname + window.location.search); }
   function selectObject(id: string) { setMusicScene(false); setSelectedId(id); clearFeedback(); if (id === "wardrobe-01") setView("style"); }
   function openMusic() { setSelectedId("computer-01"); setSelectedActionId("create-music"); setBeatIndex(0); setBeatHint(""); setMusicScene(true); setError(""); setMessage(""); }
   function closeMusic() { setMusicScene(false); clearFeedback(); }
@@ -205,7 +209,9 @@ export default function GameClient() {
   const action = selected?.actions.find(item => item.id === selectedActionId);
   const job = getZeroJobs().find(item => item.id === jobId);
   const currentTop = game.identity.appearance.equipped.tops;
-  const musicXp = game.skills["music-production"] ?? 0;
+  const active = CAREER_PACKS.find(pack => game.flags.packActive === pack.id);
+  const activeProgress = active ? packProgress(game, active.id) : null;
+  const musicXp = active ? (game.skills[active.skill] ?? 0) : (game.skills["music-production"] ?? 0);
   const musicProgress=getMusicProgress(game);
   const life=getLife(game);
   const recent = game.completedActivities.slice().reverse();
@@ -240,15 +246,15 @@ export default function GameClient() {
       <section className="zg-scene" aria-label="Your home interaction area">
         <div className="zg-scene-image" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }} />
         <div className="zg-scene-overlay"/>
-        <div className="zg-location"><span className="zg-live"/> Starter home</div>
+        <div className="zg-location"><span className="zg-live"/> {HOUSING.find(h => h.tier === game.home.tier)?.label ?? "Your home"}</div>
         <Character base={base} top={currentTop} className="zg-hero-character" />
         <div className="zg-hotspots" aria-label="Interactive room objects">{game.home.objects.filter(item => HOTSPOTS[item.id]).map(item => <button key={item.id} style={HOTSPOTS[item.id]} aria-label={"Select " + (HOME_OBJECTS[item.definitionId]?.name ?? "object")} aria-pressed={selectedId === item.id} onClick={() => selectObject(item.id)}><span aria-hidden="true">{OBJECT_ICONS[item.id] ?? "•"}</span><small>{HOME_OBJECTS[item.definitionId]?.name ?? "Object"}</small></button>)}</div>
         <div className="zg-scene-name"><h1>{game.identity.displayName}</h1><p>Age {game.clock.ageYears} · Day {game.clock.day}</p></div>
         <div className="zg-scene-status"><Meter label="Energy" value={game.health.energy} color="#49edbd"/><Meter label="Fatigue" value={game.health.fatigue} color="#a88cff"/></div>
       </section>
       <div className="zg-home-side">
-        <DayPlan game={game} open={() => navigate("day")}/>
-        <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{life.direction==="music"?musicProgress.title:life.direction==="business"?"Market entrepreneur":"Free roam"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div><button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button><button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>View path <span>→</span></button></section>
+        <LivingDayPanel game={game} commit={commitLife} navigate={navigate}/><DayPlan game={game} open={() => navigate("day")}/><HomeStatus game={game}/>
+        <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{activeProgress ? activeProgress.pack.tiers[activeProgress.tier] : life.direction==="music"?musicProgress.title:life.direction==="business"?"Market entrepreneur":"Free roam"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div>{active ? <button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>Continue {active.title} <span>→</span></button> : <button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button>}<button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>View path <span>→</span></button></section>
       </div>
       <section className="zg-panel zg-room-actions">
         <header className="zg-panel-head"><h2>At home</h2><span>Choose an activity</span></header>
@@ -267,7 +273,7 @@ export default function GameClient() {
       <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
       <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
       {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
-      <DailyQuestsPanel game={game} commit={commitLife}/><LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
+      <DailyQuestsPanel game={game} commit={commitLife}/><FurnishingsPanel game={game} commit={commitLife}/><LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
     </div>}
 
     {view === "career" && job && <div className="zg-context">
@@ -278,7 +284,7 @@ export default function GameClient() {
       <section className="zg-panel zg-context-controls"><h2>Ready for your shift?</h2><div className="zg-wallet-card zg-panel"><span>Shift reward</span><strong>+{currency(job.moneyRewardCents)}</strong></div>
         <Meter label="Energy" value={game.health.energy} color="#49edbd"/><Meter label="Fatigue" value={game.health.fatigue} color="#a88cff"/>
         <p>{duration(job.durationMinutes)} · Energy cost {job.energyCost}% · Fatigue +{job.fatigueGain}% · +{job.skillXp ?? 0} XP</p>
-        <button className="zg-primary zg-wide" disabled={job.durationMinutes > game.clock.remainingMinutes} onClick={() => workJob(job.id)}>Complete shift · +{currency(job.moneyRewardCents)}</button>
+        <button className="zg-primary zg-wide" disabled={job.durationMinutes > game.clock.remainingMinutes || job.energyCost > game.health.energy} onClick={() => workJob(job.id)}>Complete shift · +{currency(job.moneyRewardCents)}</button>
         {job.durationMinutes > game.clock.remainingMinutes && <p>Not enough time remains today.</p>}
         <button className="zg-secondary zg-wide" onClick={() => setJobId("")}>Step back · no time cost</button>
       </section>
@@ -291,7 +297,7 @@ export default function GameClient() {
       </div>
     </div>}
 
-    {view === "world" && <><SceneLibrary game={game} commit={commitLife}/><HustlesPanel game={game} commit={commitLife}/></>}
+    {view === "world" && <>{worldMode !== "scene" && <TownPanel game={game} commit={commitLife} onOpen={open => setWorldMode(open ? "town" : "browse")}/>} {worldMode !== "town" && <SceneLibrary game={game} commit={commitLife} onOpen={open => setWorldMode(open ? "scene" : "browse")}/>} {worldMode === "browse" && <HustlesPanel game={game} commit={commitLife}/>}</>}
     {view === "style" && <div className="zg-detail-grid zg-style">
       <section className="zg-detail-art" style={{backgroundImage:`url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})`}}><Character base={base} top={currentTop}/><div><h1>Wardrobe</h1><p>Style · Self-expression</p></div></section>
       <div className="zg-detail-content"><section className="zg-panel zg-section"><h2>Starter wardrobe</h2><p>Your appearance never changes your ability or opportunities.</p><div className="zg-outfits">{STARTER_TOPS.map((top, index) => <button key={top} className="zg-outfit" aria-pressed={currentTop === top} onClick={() => changeTop(top)}><span className="zg-outfit-preview"><Character base={base} top={top}/></span><strong>{index === 0 ? "Charcoal & cream" : "Violet hoodie"}</strong><small>{currentTop === top ? "Equipped" : "Equip"}</small></button>)}</div><p className="zg-note">Your selected starter look is applied throughout the game.</p></section><section className="zg-panel zg-section"><h2>Current look</h2><div className="zg-object-tabs">{(["male","female"] as const).map(b=><button key={b} aria-pressed={base===b} onClick={()=>commitLife(g=>({...g,identity:changeAvatarBase(g.identity,b)}),"Character look updated.")}>{b}</button>)}</div><p>{currentTop === STARTER_TOPS[1] ? "Violet hoodie" : "Charcoal & cream"} · Cargo trousers · White sneakers</p><button className="zg-primary zg-wide" onClick={() => navigate("home")}>Back home →</button></section></div>

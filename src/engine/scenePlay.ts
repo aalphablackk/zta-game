@@ -40,28 +40,37 @@ export function sceneChallenge(game: GameState, id: string, assisted = true) {
     durationSeconds: 45};
 }
 
+/** Report the same scored input used by the actual outcome calculation. */
+export function scoreSceneRound(game: GameState, id: string, move: SceneMove, assisted: boolean, index: number) {
+  const challenge = sceneChallenge(game, id, assisted);
+  const round = challenge.rounds[index];
+  if (!round) throw new Error("Invalid round.");
+  const control = sceneControl(id);
+  let score: number;
+  let kind: string;
+  if ("value" in move || "ordering" in move || "allocation" in move) {
+    if (!control) throw new Error("Scene does not use this control.");
+    score = scoreControl(control, move, assisted);
+    kind = "ordering" in move ? "Sequence accuracy" : "allocation" in move ? "Resource balance" : "Precision";
+  } else if ("timing" in move) {
+    if (challenge.family !== "timing" || assisted || !Number.isFinite(move.timing) || move.timing < 0 || move.timing > 100)
+      throw new Error("Invalid timing response.");
+    score = Math.abs(move.timing - round.target) <= challenge.tolerance ? 1 : 0;
+    kind = "Timing accuracy";
+  } else {
+    if (!Number.isInteger(move.choice) || move.choice < 0 || move.choice >= round.choices.length)
+      throw new Error("Invalid challenge response.");
+    if (challenge.family === "timing" && !assisted) throw new Error("Use the timing control for this round.");
+    score = move.choice === round.best ? 1 : 0;
+    kind = "Decision quality";
+  }
+  return { score, label: kind + (score >= .8 ? " · strong" : score >= .4 ? " · getting there" : " · try another approach next time") };
+}
+
 export function scoreScene(game: GameState, id: string, moves: readonly SceneMove[], assisted: boolean) {
   const challenge = sceneChallenge(game, id, assisted);
   if (moves.length !== challenge.rounds.length) throw new Error("Complete every challenge round.");
-  let score = 0;
-  for (let index = 0; index < moves.length; index++) {
-    const move = moves[index];
-    const round = challenge.rounds[index];
-    const control=sceneControl(id);
-    if ("value" in move || "ordering" in move || "allocation" in move) {
-      if(!control)throw new Error("Scene does not use this control.");
-      score += scoreControl(control,move,assisted);
-    } else if ("timing" in move) {
-      if (challenge.family !== "timing" || assisted || !Number.isFinite(move.timing) || move.timing < 0 || move.timing > 100)
-        throw new Error("Invalid timing response.");
-      score += Math.abs(move.timing - round.target) <= challenge.tolerance ? 1 : 0;
-    } else {
-      if (!Number.isInteger(move.choice) || move.choice < 0 || move.choice >= round.choices.length)
-        throw new Error("Invalid challenge response.");
-      if (challenge.family === "timing" && !assisted) throw new Error("Use the timing control for this round.");
-      score += move.choice === round.best ? 1 : 0;
-    }
-  }
+  const score = moves.reduce((sum, move, index) => sum + scoreSceneRound(game, id, move, assisted, index).score, 0);
   return challenge.family === "restore" ? 1 : score / moves.length;
 }
 
@@ -119,7 +128,7 @@ export function completeScene(game: GameState, id: string, mode: SceneMode): Gam
     flags: {...next.flags,[bestKey]: Math.max(numberFlag(game,bestKey), Math.round(performance*100)),
       "scene-setbacks": tier === "setback" ? numberFlag(game,"scene-setbacks")+1 : 0, "scene-last-family":challenge.family,
       "scene-last-tier":tier,"scene-last-performance":Math.round(performance*100),
-      "scene-last-readiness":Math.round(readiness*100),["scene-highlight:"+id]:againstOdds || game.flags["scene-highlight:"+id] === true},
+      "scene-last-readiness":Math.round(readiness*100),["scene-result:"+id]:Math.round(performance*100)+"% performance · "+(safe ? Math.min(20,scene.duration) : scene.duration)+"m · $"+(reward/100).toFixed(2)+" earned · +"+(safe ? 1 : 2 + Math.round(6 * performance))+" XP",["scene-highlight:"+id]:againstOdds || game.flags["scene-highlight:"+id] === true},
     life: {...currentLife,eventDay:{...currentLife.eventDay,[id]:game.clock.day},fans:currentLife.fans+(safe ? 0 : Math.round(scene.fans*performance)),
       relationships:scene.person ? {...currentLife.relationships,[scene.person]:Math.min(100,(currentLife.relationships[scene.person]??0)+gain)} : currentLife.relationships,
       memories:[...currentLife.memories,scene.title + ": " + (safe ? "Chose a safe option" : name) + (againstOdds ? " · against the odds" : "")],

@@ -17,6 +17,14 @@ const required = [
   "assets/characters/npc-cast/npc-teacher-miriam.svg",
   "assets/characters/npc-cast/npc-musician-zara.svg",
   "assets/characters/npc-cast/npc-rival-ife.svg",
+  "assets/environments/locations/environment-city-center.svg",
+  "assets/environments/interiors/environment-interior-cafe-v01.svg",
+  "assets/environments/venues/environment-public-library-v01.webp",
+  "assets/environments/venues/environment-music-studio-v01.webp",
+  "assets/environments/locations/environment-market-district.svg",
+  "assets/home/furniture/beds/furniture-bed-improved-v01.png",
+  "assets/home/furniture/desks/furniture-desk-study-v01.png",
+  "assets/home/furniture/sofas/furniture-sofa-improved-v01.png",
 ];
 function fixture() {
   const root = mkdtempSync(join(tmpdir(), "zta-pwa-test-"));

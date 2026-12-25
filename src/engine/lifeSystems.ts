@@ -1,3 +1,4 @@
+import { furnitureValue } from "./furniture";
 import { HOUSING, INVESTMENTS, PEOPLE, type InvestmentId, type PersonId } from "../content/life-systems";
 import { performActivity } from "./activity";
 import { addLedger, getLife } from "./lifeState";
@@ -135,7 +136,8 @@ export function tradeInvestment(game: GameState, id: InvestmentId, direction: "b
 export function getFinancialAssets(game: GameState) {
   const life = getLife(game);
   const portfolio = Object.values(getLifeSystems(game).positions).reduce((sum, p) => sum + p.value, 0);
-  return { portfolio, marketFund: life.investment, total: game.moneyCents + life.savings + life.investment + portfolio };
+  const furnishings = furnitureValue(game);
+  return { portfolio, marketFund: life.investment, furnishings, total: game.moneyCents + life.savings + life.investment + portfolio + furnishings };
 }
 
 export function getWeeklyRecap(game: GameState) {
