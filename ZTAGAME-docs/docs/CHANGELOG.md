@@ -1,3 +1,10 @@
+## 2026-12-29 — Player day review and recovery
+
+- Added a deterministic, non-mutating review of the active 24-hour day with time across activity categories, actual activity earnings and spending, and exact remaining sleep/time allocation.
+- Moved the sleep decision earlier in the Day view; offered sleep presets, projected energy/fatigue/debt and warnings, and a choice to continue activities. Explicit confirmation remains mandatory; yesterday's saved activity/closing-balance recap appears as a new day begins.
+- Reused the authoritative prepaid-housing recovery calculation in preview and day settlement. No save version, market calculation, time progression, server, or paid infrastructure changes.
+- Verified 110 tests, typecheck, lint (one existing warning), static build and three real Chromium journeys. Owner playtest/review still required; no merge or deployment.
+
 ## 2026-12-10 — Phase 2.5 visual integration handoff and acceptance tracking
 - Re-verified the active branch as `feature/phase-2-visual-asset-integration` at `612e8e5b87cd16cb5391e5394bf8001498db0a09` before this documentation commit.
 - Clarified that the existing starter-room integration is DOM/React-based and transitional; PixiJS is not yet installed in the current package manifest or lockfile.

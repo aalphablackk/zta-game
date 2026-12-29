@@ -12,6 +12,8 @@ import { readLocalSave, writeLocalSave, clearLocalSave } from "../lib/local-save
 import { STARTER_TOPS, changeAvatarBase } from "../engine/character";
 import type { AvatarBase, GameState, Pronouns } from "../engine/types";
 import { endDay } from "../engine/dayTransition";
+import { reviewDay } from "../engine/dayReview";
+import { DayReviewPanel, YesterdayReview, dayDuration } from "../components/day-review-panel";
 import { performActivity } from "../engine/activity";
 import { getZeroJobs } from "../engine/zeroJobs";
 import { PLAYER_BASE_ASSETS, HOME_SCENE_ASSETS } from "../content/assets";
@@ -154,9 +156,11 @@ export default function GameClient() {
   }
   function finishDay() {
     if (!game) return;
-    const minutes = Math.min(sleep, game.clock.remainingMinutes);
-    if (!window.confirm("End today with " + minutes + " minutes of sleep?")) return;
-    try { setGame(endDay(game, { transitionId: `day-${game.clock.day}`, sleepMinutes: minutes, sleepQuality: 1 })); navigate("home"); setMessage("A new day begins."); }
+    const review = reviewDay(game, sleep);
+    const minutes = review.sleepMinutes;
+    const warning = review.belowTargetMinutes > 0 ? " This adds " + dayDuration(review.belowTargetMinutes) + " of sleep debt." : "";
+    if (!window.confirm("End Day " + game.clock.day + " with " + dayDuration(minutes) + " of sleep? " + dayDuration(review.unallocatedMinutes) + " of unused time will be discarded." + warning)) return;
+    try { setGame(endDay(game, { transitionId: `day-${game.clock.day}`, sleepMinutes: minutes, sleepQuality: 1 })); navigate("home"); setSleep(480); setMessage("Day " + (game.clock.day + 1) + " begins. You have a fresh 24-hour budget."); }
     catch (reason) { setError(reason instanceof Error ? reason.message : "Unable to end the day."); }
   }
   function changeTop(top: (typeof STARTER_TOPS)[number]) {
@@ -253,7 +257,7 @@ export default function GameClient() {
         <div className="zg-scene-status"><Meter label="Energy" value={game.health.energy} color="#49edbd"/><Meter label="Fatigue" value={game.health.fatigue} color="#a88cff"/></div>
       </section>
       <div className="zg-home-side">
-        <LivingDayPanel game={game} commit={commitLife} navigate={navigate}/><DayPlan game={game} open={() => navigate("day")}/><HomeStatus game={game}/>
+        <YesterdayReview game={game}/><LivingDayPanel game={game} commit={commitLife} navigate={navigate}/><DayPlan game={game} open={() => navigate("day")}/><HomeStatus game={game}/>
         <section className="zg-panel zg-path"><header className="zg-panel-head"><h2><span className="zg-gold">♫</span> My path</h2><span>{getLife(game).direction}</span></header><strong>{activeProgress ? activeProgress.pack.tiers[activeProgress.tier] : life.direction==="music"?musicProgress.title:life.direction==="business"?"Market entrepreneur":"Free roam"}</strong><div className="zg-path-progress"><span className="zg-path-node active">✓</span><i/><span className="zg-path-node">{musicXp}</span><i/><span className="zg-path-node">♬</span></div><div className="zg-path-label"><span>Getting started</span><span>{musicXp} XP earned</span><span>Keep practising</span></div>{active ? <button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>Continue {active.title} <span>→</span></button> : <button className="zg-secondary zg-wide" onClick={openMusic}>Practise music <span>→</span></button>}<button className="zg-secondary zg-wide" onClick={()=>navigate("career")}>View path <span>→</span></button></section>
       </div>
       <section className="zg-panel zg-room-actions">
@@ -270,10 +274,11 @@ export default function GameClient() {
     {view === "day" && <div className="zg-detail-grid">
       <section className="zg-detail-art" style={{ backgroundImage: `url(${HUB_ROOM}), url(${HOME_SCENE_ASSETS.room})` }}><Character base={base} top={currentTop}/><div><h1>Your day</h1><p>Day {game.clock.day} · {formatGameTime(game.clock.minuteOfDay)}</p></div></section>
       <div className="zg-detail-content"><DayPlan game={game} open={() => navigate("home")} label="Back home"/>
+      <DayReviewPanel game={game} sleep={sleep} onSleep={setSleep} onEnd={finishDay} onKeepPlaying={() => navigate("home")}/>
       <section className="zg-panel zg-section"><h2>Activity history</h2>{recent.length ? <ul className="zg-history">{recent.map((item,index) => <li key={item.id + index}><span>{formatGameTime(item.startedAtMinute)}</span><strong>{item.title}</strong><small>{duration(item.durationMinutes)}</small></li>)}</ul> : <p>No completed activities yet.</p>}</section>
       <section className="zg-panel zg-section"><h2>Wellbeing</h2><Meter label="Physical health" value={game.health.physical} color="#54e9c4"/><Meter label="Mental wellbeing" value={game.health.mentalWellbeing} color="#a88cff"/><Meter label="Stress" value={game.health.stress} color="#fbb951"/><Meter label="Burnout" value={game.health.burnout} color="#fbb951"/><p>Sleep debt: {duration(game.health.sleepDebtMinutes)}</p></section>
       {life.summaries.length>0&&<section className="zg-panel zg-section"><h2>Recent days</h2><ul className="zg-history">{life.summaries.slice(-7).reverse().map(d=><li key={d.day}><span>Day {d.day}</span><strong>{duration(d.minutes)} active</strong><small>{currency(d.wallet)}</small></li>)}</ul><p>Review your time and earnings before planning tomorrow.</p></section>}
-      <DailyQuestsPanel game={game} commit={commitLife}/><FurnishingsPanel game={game} commit={commitLife}/><LifeSystemsPanel game={game} commit={commitLife}/><section className="zg-panel zg-section"><h2>Rest for tomorrow</h2><label htmlFor="zg-sleep">Sleep duration (minutes)</label><input id="zg-sleep" type="number" min={0} max={game.clock.remainingMinutes} value={Math.min(sleep, game.clock.remainingMinutes)} onChange={event => setSleep(Math.max(0, Math.min(game.clock.remainingMinutes, Math.trunc(Number(event.target.value) || 0))))}/><p>Ending the day uses your chosen sleep time and discards unused time.</p><button className="zg-primary zg-wide" onClick={finishDay}>End day &amp; sleep →</button></section></div>
+      <DailyQuestsPanel game={game} commit={commitLife}/><FurnishingsPanel game={game} commit={commitLife}/><LifeSystemsPanel game={game} commit={commitLife}/></div>
     </div>}
 
     {view === "career" && job && <div className="zg-context">

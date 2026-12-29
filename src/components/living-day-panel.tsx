@@ -15,14 +15,14 @@ const usd = (cents: number) => "$" + (cents / 100).toFixed(2);
 export function LivingDayPanel({game, commit, navigate}: Props & {navigate: (view: "career" | "world" | "day" | "more") => void}) {
   const plan = dayGuide(game);
   return <section className="zg-panel zg-section zg-living-guide">
-    <header className="zg-panel-head"><h2>{plan.chapter}</h2><span>{plan.done}/3 optional goals</span></header>
+    <header className="zg-panel-head"><h2>{plan.chapter}</h2><span>{plan.done}/3 suggested activities</span></header>
     <p>{plan.tip}</p>
     <ul className="zg-guide-checks">{plan.goals.map(goal => <li key={goal.id}><span>{goal.done ? "✓" : "○"}</span>{goal.label}</li>)}</ul>
     <p>Time to reserve for sleep: {plan.sleepReserve}m</p>
     <div className="zg-guide-actions">
       <button className="zg-secondary" onClick={() => navigate("career")}>Find work</button>
       <button className="zg-secondary" onClick={() => navigate("world")}>Go into town</button>
-      <button className="zg-secondary" onClick={() => navigate("day")}>Plan tomorrow</button>
+      <button className="zg-secondary" onClick={() => navigate("day")}>Review day &amp; rest</button>
       <button className="zg-secondary" disabled={game.flags["day:community-meal"] === game.clock.day || game.clock.remainingMinutes < 25} onClick={() => commit(freeMeal, "Community meal collected.")}>Free meal · 25m</button>
       {game.clock.day >= 31 && <button className="zg-secondary" onClick={() => navigate("more")}>Explore your legacy</button>}
     </div>

@@ -149,6 +149,12 @@ export function getWeeklyRecap(game: GameState) {
 }
 
 /** Called only during validated, idempotent day transition, after legacy settlement. */
+/** Fixed, known daily recovery from a currently prepaid property. */
+export function housingEnergyBenefit(game: GameState): number {
+  const housing = HOUSING.find(h => h.tier === game.home.tier);
+  return getLifeSystems(game).paidThroughDay >= game.clock.day ? housing?.energy ?? 0 : 0;
+}
+
 export function settleLifeSystems(game: GameState): GameState {
   const systems = getLifeSystems(game);
   let life = getLife(game);
@@ -177,8 +183,7 @@ export function settleLifeSystems(game: GameState): GameState {
     expenses: cashflow.reduce((n, e) => n + Math.max(0, -e.wallet), 0),
     confidence: game.stats.confidence, affinity: { ...life.relationships },
   };
-  const housing = HOUSING.find(h => h.tier === game.home.tier);
-  const roomBenefit = systems.paidThroughDay >= game.clock.day ? housing?.energy ?? 0 : 0;
+  const roomBenefit = housingEnergyBenefit(game);
   return { ...game, life, health: { ...game.health, energy: bounded(game.health.energy + roomBenefit) },
     lifeSystems: { ...systems, bonds, positions, days: [...systems.days.slice(-29), day] },
   };
