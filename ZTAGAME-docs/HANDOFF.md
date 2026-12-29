@@ -3,7 +3,14 @@
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
 > Last updated: 2026-12-11 — Pixi lifecycle fix and responsive room composition updated; owner browser acceptance remains open.
 
-## CURRENT VERIFIED WORKING STATE — 2026-12-11
+## CURRENT REVIEW CHECKPOINT — 2026-12-29
+
+- Branch: `feature/player-day-review`, based on the complete local gameplay branch at `a337f72`. Existing phase stack and save schema are unchanged; the dated 11 December state below is historical.
+- A meaningful daily loop is now easy to understand: Home → Day review → explicit sleep and consequences → new-day recap. Day review shows actual time/activities and integer-cent earnings/spending; changing the sleep preview never commits the day. The preview matches actual sleep and known prepaid housing recovery, but does not reveal overnight market or royalty results.
+- Verification: 110/110 Vitest tests (27 suites), TypeScript and static build passed. ESLint zero errors, one pre-existing image warning. Fresh real Chromium checks passed for the new day-review workflow (four widths), original six-view smoke (five widths, offline backup/reload), and full connected home/work/town/furniture journey. No deployment, production merge or billing.
+- Owner acceptance and broader enjoyment/balance tests remain open. See `docs/reviews/PLAYER_DAY_REVIEW.md` at the repository root (not inside ZTAGAME-docs) for the exact review steps and scope.
+
+## HISTORICAL VERIFIED WORKING STATE — 2026-12-11
 
 - Active implementation branch: `feature/phase-2-visual-asset-integration`.
 - Latest implementation HEAD: `9dc4323936e06a2f3670795b9997387b6e8ec7eb` (docs-only follow-up; latest scene code is `7f2e6dca53cab7c1d23b5696b82aa3088dffacef`).

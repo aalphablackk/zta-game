@@ -204,3 +204,7 @@ Record Path Line proof only when genuine requirements are met. Stretch practice 
 
 ### 2026-12-23 — Review stack, not production release
 The owner requested continued implementation on separate branches. Stack the review increments in roadmap order from the later illustrated interface branch, not main or an earlier incomplete visual prototype. Retain zero-cost infrastructure guardrails. Keep local scorecards explicitly unverified; no trusted public rankings or cloud sync are claimed until an authoritative service is configured and tested. Browser/device/human acceptance and owner merge/deploy approval remain mandatory.
+
+### 2026-12-29 — Review-only daily recovery decision
+
+Keep the 1,440-minute personal clock authoritative. Before an explicit end-day confirmation, show the day's real activities and a non-mutating sleep projection including known prepaid-housing recovery. Do not preview deterministic market movements or royalties, add automatic time, or change save schema. Keep the final day transition and voluntary unfinished-day choice with the player. Show the last completed day's existing persisted summary rather than inventing data. Owner acceptance remains open.
