@@ -50,6 +50,7 @@ with sync_playwright() as p:
     button("Free meal").click()
     button("Review day").click()
     panel = page.locator(".zg-day-review")
+    panel.get_by_text("Open today's journal", exact=True).click()
     expect(panel).to_contain_text("Activity earnings$18.00")
     expect(panel).to_contain_text("Work2h")
     expect(panel).to_contain_text("Care25m")

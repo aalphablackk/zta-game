@@ -76,6 +76,7 @@ with sync_playwright() as p:
     assert state()["life"]["eventDay"]["wallet"]==1
     page.screenshot(path=str(screens/"scene-mobile.png"))
     nav("Day")
+    page.get_by_text("Memories & wellbeing", exact=True).click()
     head("Optional daily goals")
     # Day 1 has enough time after a short job and safe scene.
     button("End day & sleep").click()

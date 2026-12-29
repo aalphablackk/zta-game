@@ -57,7 +57,12 @@ export function SceneLibrary({game,commit,initialScene,onOpen}: {game:GameState;
     setMoves([]);
   }
   if (!chosen) return <div className="zg-world">
-    <header className="zg-world-heading"><h1>Explore your city</h1><p>{limit?"You've completed today's two scenes.":"Choose a short challenge, a safe option, or practise."}</p></header>
+    <header className="zg-world-heading"><h1>Explore your city</h1><p>{limit?"You've completed today's two scenes.":"There is always another story waiting around the corner."}</p></header>
+    <div className="zg-world-grid">{availableSceneLibrary(game).map(scene=><button className="zg-world-card zg-panel" key={scene.id} onClick={()=>open(scene.id)}>
+      <img src={"/assets/zta-hub/"+scene.art+".webp"} alt=""/>
+      <div><strong>{scene.title}</strong><small>{life.eventDay[scene.id]===game.clock.day?"Completed today":scene.duration+" min · "+scene.skill}</small><span>→</span></div>
+    </button>)}</div>
+    <details className="zg-game-details"><summary>Optional moment &amp; mentor advice</summary>
     <section className="zg-panel zg-section">
       <header className="zg-panel-head"><h2>Today&apos;s optional moment</h2><span>Never required</span></header>
       {suggestion ? <>
@@ -81,10 +86,7 @@ export function SceneLibrary({game,commit,initialScene,onOpen}: {game:GameState;
       {typeof game.flags["coach-reflection"]==="string"&&<p>Last reflection: {game.flags["coach-reflection"]}</p>}
       {limit&&<p>Two contextual scenes done. Take a break or explore without another challenge.</p>}
     </section>
-    <div className="zg-world-grid">{availableSceneLibrary(game).map(scene=><button className="zg-world-card zg-panel" key={scene.id} onClick={()=>open(scene.id)}>
-      <img src={"/assets/zta-hub/"+scene.art+".webp"} alt=""/>
-      <div><strong>{scene.title}</strong><small>{life.eventDay[scene.id]===game.clock.day?"Completed today":scene.duration+" min · "+scene.skill}</small><span>→</span></div>
-    </button>)}</div>
+    </details>
     <section className="zg-panel zg-section"><h2>People in your life</h2>{["Maya","Jordan"].map(name=><div className="zg-relationship" key={name}><strong>{name}</strong><progress max={100} value={life.relationships[name]??0} aria-label={name+" relationship"}/><span>{life.relationships[name]??0}/100</span></div>)}</section>
   </div>;
   const challenge=sceneChallenge(game,chosen.id,assisted);
@@ -92,36 +94,36 @@ export function SceneLibrary({game,commit,initialScene,onOpen}: {game:GameState;
   const round=challenge.rounds[moves.length];
   const control=sceneControl(chosen.id);
   const available=!limit && !completed && game.clock.remainingMinutes>=chosen.duration;
-  const finish=(mode:SceneMode)=>commit(g=>completeScene(g,chosen.id,mode), "Scene progress saved.");
+  const finish=(mode:SceneMode)=>commit(g=>completeScene(g,chosen.id,mode), "You lived through the moment.");
   const best=Number(game.flags["scene-best:"+chosen.id]??0);
   const recentMove=moves.at(-1);
   const lastRound=recentMove ? scoreSceneRound(game, chosen.id, recentMove, assisted, moves.length-1) : null;
   return <div className="zg-context">
     <section className="zg-context-art zg-world-scene" style={{backgroundImage:"url(/assets/zta-hub/"+chosen.art+".webp)"}}>
       {chosen.art!=="race" && <img className="zg-scene-avatar" src={hubAvatar(game.identity.appearance.avatarBase,game.identity.appearance.equipped.tops)} alt="Your character"/>}
-      <div className="zg-context-title"><div><h1>{chosen.title}</h1><p>{chosen.duration} min · {chosen.skill} · {chosen.energy}% energy</p></div></div>
+      <div className="zg-context-title"><div><small>LIFE ENCOUNTER</small><h1>{chosen.title}</h1><p>{chosen.duration} min · {chosen.skill} · {chosen.energy}% energy</p></div></div>
     </section>
     <section className="zg-panel zg-context-controls">
       <header className="zg-panel-head"><h2>{completed?"Session complete":"Your next move"}</h2><span>{Math.round(challenge.readiness.score*100)}% ready</span></header>
       {completed ? <><p role="status">{[...life.memories].reverse().find(entry=>entry.startsWith(chosen.title+":"))}</p><p>{chosen.lesson}</p>{typeof game.flags["scene-result:"+chosen.id]==="string" && <p>{game.flags["scene-result:"+chosen.id]}</p>}</> : <>
-      <progress max={100} value={Math.round(challenge.readiness.score*100)} aria-label="Readiness"/>
-      <details><summary>What affects readiness?</summary>{challenge.readiness.factors.map(item=><p key={item.id}>{item.label}: {Math.round(item.value*100)}% · {item.explanation}</p>)}</details>
+      <progress className="zg-ready-meter" max={100} value={Math.round(challenge.readiness.score*100)} aria-label="Readiness"/>
+      <details className="zg-game-details"><summary>Why am I ready?</summary>{challenge.readiness.factors.map(item=><p key={item.id}>{item.label}: {Math.round(item.value*100)}% · {item.explanation}</p>)}</details>
       {challenge.mercy && <p>Recovery support is active after two setbacks.</p>}
       {available && <>
       {challenge.family==="timing" && <label><input type="checkbox" checked={assisted} onChange={e=>{setAssisted(e.target.checked);setMoves([]);}}/> Untimed accessible controls (recommended for reduced motion)</label>}
       {lastRound && <p role="status">{lastRound.label} · {Math.round(lastRound.score*100)}%</p>}
-      <p>Round {Math.min(moves.length+1,challenge.rounds.length)} of {challenge.rounds.length} · {challenge.family}</p>
+      <div className="zg-round-track" aria-label={`Round ${Math.min(moves.length+1,challenge.rounds.length)} of ${challenge.rounds.length}`}><strong>Round {Math.min(moves.length+1,challenge.rounds.length)} / {challenge.rounds.length}</strong><div>{challenge.rounds.map((_, i) => <span key={i} className={i<moves.length?"done":i===moves.length?"active":""}/>)}</div></div>
       {round ? control ? <><h3>{control.kind==="order"&&control.memory?"Repeat the sequence when ready.":round.prompt}</h3><SceneControls key={chosen.id+"-"+moves.length} control={control} onSelect={move=>setMoves(list=>[...list,move])}/></> : challenge.family==="timing" && !assisted ?
         <TimingRound key={moves.length} target={round.target} tolerance={challenge.tolerance} onSelect={timing=>setMoves(list=>[...list,{timing}])}/> :
         <><h3>{round.prompt}</h3>{round.choices.map((label,choice)=><button className="zg-secondary zg-wide" key={choice} onClick={()=>setMoves(list=>[...list,{choice}])}>{label}</button>)}</> :
         <button className="zg-primary zg-wide" onClick={()=>finish({moves,assisted})}>Complete session</button>}
       </>}
       {!available && <p>Not enough time or today&apos;s scene limit has been reached.</p>}
-      <button className="zg-secondary zg-wide" disabled={!available} onClick={()=>finish("auto")}>Auto-resolve · {chosen.duration} min</button>
+      <button className="zg-secondary zg-wide" disabled={!available} onClick={()=>finish("auto")}>Let the moment play out · {chosen.duration} min</button>
       <button className="zg-secondary zg-wide" disabled={limit||game.clock.remainingMinutes<Math.min(20,chosen.duration)} onClick={()=>finish("safe")}>Safe option · {Math.min(20,chosen.duration)} min</button>
       </>}
       <p>Personal best: {best}% · {best>=85?"Gold":best>=60?"Silver":best>0?"Bronze":"Not ranked"}</p>
-      <button className="zg-secondary zg-wide" disabled={game.clock.remainingMinutes<30||game.flags["scene-prepared:"+chosen.id]===game.clock.day} onClick={()=>commit(g=>prepareScene(g,chosen.id),"Preparation recorded.")}>Prepare · 30 min</button>
+      <button className="zg-secondary zg-wide" disabled={game.clock.remainingMinutes<30||game.flags["scene-prepared:"+chosen.id]===game.clock.day} onClick={()=>commit(g=>prepareScene(g,chosen.id),"You feel more prepared for this moment.")}>Prepare · 30 min</button>
       <button className="zg-secondary zg-wide" disabled={game.clock.remainingMinutes<20||game.flags["scene-practice:"+chosen.id]===game.clock.day} onClick={()=>finish("practice")}>Practice · 20 min, no reward</button>
       <button className="zg-secondary zg-wide" onClick={()=>open("")}>Back to town · free</button>
     </section>

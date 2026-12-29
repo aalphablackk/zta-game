@@ -28,6 +28,7 @@ const paths = [
   "/assets/characters/npc-cast/npc-musician-zara.svg",
   "/assets/characters/npc-cast/npc-rival-ife.svg",
   "/assets/environments/locations/environment-city-center.svg",
+  "/assets/environments/city/environment-residential-street-v01.webp",
   "/assets/environments/interiors/environment-interior-cafe-v01.svg",
   "/assets/environments/venues/environment-public-library-v01.webp",
   "/assets/environments/venues/environment-music-studio-v01.webp",

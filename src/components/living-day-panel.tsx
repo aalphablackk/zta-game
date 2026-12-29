@@ -11,6 +11,8 @@ import type { GameState } from "../engine/types";
 
 type Props = { game: GameState; commit: (fn: (game: GameState) => GameState, note: string) => void };
 const usd = (cents: number) => "$" + (cents / 100).toFixed(2);
+const communityArt = "/assets/environments/city/environment-residential-street-v01.webp";
+const districtArt = (id: DistrictId, art: string) => id === "square" ? communityArt : art;
 
 export function LivingDayPanel({game, commit, navigate}: Props & {navigate: (view: "career" | "world" | "day" | "more") => void}) {
   const plan = dayGuide(game);
@@ -32,22 +34,23 @@ export function LivingDayPanel({game, commit, navigate}: Props & {navigate: (vie
 export function TownPanel({game, commit, onOpen}: Props & {onOpen?: (open: boolean) => void}) {
   const [selected, setSelected] = useState<DistrictId | null>(null);
   const info = selected ? districtInfo(game, selected) : null;
-  return <section className="zg-panel zg-section zg-town">
-    <header className="zg-panel-head"><h2>Life around town</h2><span>{DISTRICTS.filter(d => game.flags["town:discovered:" + d.id]).length}/5 visited</span></header>
+  return <section className={"zg-town zg-town-game" + (info ? " zg-town-encounter" : "")}>
+    {!info && <header className="zg-town-hero"><div><small>OUT IN THE CITY</small><h2>Life around town</h2><p>{DISTRICTS.filter(d => game.flags["town:discovered:" + d.id]).length} of 5 places discovered · Where will you go?</p></div></header>}
     {info ? <>
-      <div className="zg-town-scene" style={{backgroundImage: "url(" + info.district.art + ")"}}>
+      <div className="zg-town-scene" style={{backgroundImage: "url(" + districtArt(info.district.id, info.district.art) + ")"}}>
         <img className="zg-town-avatar" alt="Your character" src={hubAvatar(game.identity.appearance.avatarBase, game.identity.appearance.equipped.tops)}/>
         <img className="zg-town-npc" alt={info.person.name} src={info.person.portrait}/>
+        <div className="zg-town-location">{info.district.title}</div>
+        <div className="zg-dialogue"><strong>{info.person.name}</strong><p>{info.bond.lastContactDay===game.clock.day && typeof game.flags["town:lastVisit"]==="string" && game.flags["town:lastVisit"].startsWith(info.person.name + ": ") ? game.flags["town:lastVisit"].slice(info.person.name.length + 2) : info.greeting}</p></div>
       </div>
-      <h3>{info.district.title} · {info.person.name}</h3>
-      <p>{info.greeting}</p><p>{info.bond.status} · {info.bond.affinity}/100 affinity · {info.bond.trust}/100 trust</p>
+      <div className="zg-encounter-choices"><h3>What will you say to {info.person.name}?</h3>
+      <p>{info.bond.status} · {info.bond.affinity}/100 affinity · {info.bond.trust}/100 trust</p>
       <p>Visit window {formatGameTime(info.district.hours[0])}–{formatGameTime(info.district.hours[1])} · Round trip {info.district.minutes}m · {usd(info.district.cost)}</p>
       {info.blocked && <p role="status">{info.blocked}</p>}
       {info.actions.map(action => { const choice = relationshipDetails[action]; return <button className="zg-secondary zg-wide" key={action} disabled={!!info.blocked || game.clock.remainingMinutes < info.district.minutes + choice.minutes || game.health.energy < choice.energy + 2} onClick={() => commit(g => visitResident(g, info.district.id, action), choice.label + " complete.")}>{choice.label} · {choice.minutes + info.district.minutes}m{action === info.preferred ? " · preferred" : ""}</button>; })}
-      {typeof game.flags["town:lastVisit"] === "string" && <p role="status">{game.flags["town:lastVisit"]}</p>}
-      <button className="zg-secondary zg-wide" onClick={() => {setSelected(null); onOpen?.(false);}}>Back to town · no time cost</button>
-    </> : <><p>Find a familiar face. Travelling and meeting someone costs personal time only when you confirm an encounter.</p>
-      <div className="zg-town-directory">{DISTRICTS.map(d => { const place = districtInfo(game, d.id); return <button key={d.id} className="zg-secondary zg-town-place" onClick={() => {setSelected(d.id); onOpen?.(true);}}><img alt="" src={d.art}/><strong>{d.title}</strong><small>{d.description}</small><small>{place.person.name} · {place.open ? "Around now" : "Elsewhere"} · {usd(d.cost)} round trip</small></button>; })}</div></>}
+      <button className="zg-secondary zg-wide" onClick={() => {setSelected(null); onOpen?.(false);}}>Back to town · no time cost</button></div>
+    </> : <><p className="zg-town-caption">Familiar faces are waiting. Explore a place, then choose how to spend your time.</p>
+      <div className="zg-town-directory">{DISTRICTS.map(d => { const place = districtInfo(game, d.id); return <button key={d.id} className="zg-secondary zg-town-place" onClick={() => {setSelected(d.id); onOpen?.(true);}}><img alt="" src={districtArt(d.id,d.art)}/><div><strong>{d.title}</strong><small>{place.person.name} · {place.open ? "Around now" : "Elsewhere"}</small><small>{usd(d.cost)} round trip</small></div></button>; })}</div></>}
   </section>;
 }
 

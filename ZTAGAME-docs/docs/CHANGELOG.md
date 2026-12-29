@@ -1,3 +1,10 @@
+## 2026-12-29 — Game-first experience correction
+
+- Replaced the home dashboard composition with an illustrated room stage, character, actual interactive objects, compact game HUD, attached action deck, chapter cue and illustrated destinations.
+- Introduced consistent SVG HUD controls, actual consequence feedback, a visual town/NPC encounter, optional playable local-shift activities and round-based life-scene presentation. Engine remains authoritative for time, earnings and XP.
+- Moved detailed summaries and management into secondary in-game menus; sleep choices remain explicit and use the prior tested mechanic. Fixed mobile/desktop scene aspect-ratio and control overflow. Preserved existing assets, offline cache budget and save format.
+- Passed 111 tests, lint/typecheck/build, four actual Chromium journeys; screenshots captured. No merge/deployment. Owner playtest still required.
+
 ## 2026-12-29 — Player day review and recovery
 
 - Added a deterministic, non-mutating review of the active 24-hour day with time across activity categories, actual activity earnings and spending, and exact remaining sleep/time allocation.
