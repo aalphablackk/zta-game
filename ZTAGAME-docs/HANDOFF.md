@@ -3,7 +3,14 @@
 > **PROJECT SOURCE OF TRUTH.** Read this file first. Update it before finishing every work session.
 > Last updated: 2026-12-11 — Pixi lifecycle fix and responsive room composition updated; owner browser acceptance remains open.
 
-## CURRENT REVIEW CHECKPOINT — 2026-12-29
+## CURRENT GAME-FIRST REVIEW — 2026-12-29
+
+- Latest review branch: `feature/game-first-experience`, stacked on `feature/player-day-review` commit `01845df`. Owner's correction: ZTA must feel like a game, not a technical interface. Revisited the agreed canonical visual PDF page 3 and game experience specification.
+- Player now enters the illustrated home stage: selectable physical objects, compact game HUD, attached activity deck, day chapter, illustrated destinations and genuine outcome feedback. Town has a visual neighborhood and NPC dialogue; work has optional three-step playable choices. Existing deeper records remain available in secondary drawers. No engine or save-schema changes. The previously implemented daily review is a mechanic, not the home screen.
+- Verified 111/111 tests, typecheck, lint (one existing warning), static build and four actual Chromium game journeys (320–1440px, no page errors). Actual desktop/mobile screenshots captured. No merge, deployment, billing or new integration.
+- See root `docs/reviews/GAME_FIRST_EXPERIENCE.md`. Owner playtest and wider world/career/art depth remain open.
+
+## PREVIOUS DAILY-REVIEW CHECKPOINT — 2026-12-29
 
 - Branch: `feature/player-day-review`, based on the complete local gameplay branch at `a337f72`. Existing phase stack and save schema are unchanged; the dated 11 December state below is historical.
 - A meaningful daily loop is now easy to understand: Home → Day review → explicit sleep and consequences → new-day recap. Day review shows actual time/activities and integer-cent earnings/spending; changing the sleep preview never commits the day. The preview matches actual sleep and known prepaid housing recovery, but does not reveal overnight market or royalty results.

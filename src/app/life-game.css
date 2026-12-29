@@ -367,3 +367,127 @@
 .zg-day-warning { padding: .65rem; border-left: 3px solid #fbb951; background: #463621; color: #ffe1ae !important; border-radius: .35rem; }
 .zg-yesterday { display: grid; gap: .4rem; padding: .8rem; border: 1px solid #347f70; background: #14332f; border-radius: .75rem; color: #d6fff2; }
 .zg-yesterday p { margin: 0; }
+
+/* Game-first scene presentation: the illustration is the playable stage, not a dashboard card. */
+.zg-shell{--zg-bg:#0f1220;--zg-card:#1a1f36;--zg-border:#37435a;width:min(100%,1320px);gap:18px}
+.zg-game-icon{display:block;width:20px;height:20px;flex:none}
+.zg-chip .zg-game-icon{color:var(--zg-gold);width:17px;height:17px}.zg-calendar .zg-game-icon{color:var(--zg-teal)}.zg-wallet .zg-game-icon{color:#73ffcc}
+.zg-nav .zg-game-icon{width:24px;height:24px}.zg-nav{background:#0d1421f7;border-color:#324057}
+.zg-game-home{grid-template-columns:minmax(0,1.8fr) minmax(290px,1fr);align-items:start;gap:22px}
+.zg-home-stage{min-width:0;overflow:hidden;border:1px solid #a77a4f;border-radius:22px;background:#121827;box-shadow:0 15px 45px #0005}
+.zg-home-stage .zg-scene{aspect-ratio:16/10;border:0;border-radius:0;background:#211c2b}
+.zg-home-stage .zg-scene-image{background-position:center}
+.zg-home-stage .zg-hero-character{bottom:2%;left:15%;height:93%;width:43%}
+.zg-home-stage .zg-scene-name{left:22px;bottom:17px}
+.zg-scene-name>small,.zg-detail-art>div>small{font-size:.68rem;letter-spacing:.15em;font-weight:800;color:#ffcf83}
+.zg-home-stage .zg-scene-status{padding:9px 12px;width:34%;background:#0b1420df;border-color:#466b6e}
+.zg-home-stage .zg-hotspots button{width:46px;height:46px;border:1px solid #ffe1ad;background:#111d2bd9;color:#f7dfb6}
+.zg-home-stage .zg-hotspots button[aria-pressed=true]{background:#11655c;border-color:#71ffe8;color:#d9fff5}
+.zg-action-deck{padding:17px;position:relative;border-top:1px solid #8f7453;background:linear-gradient(135deg,#242e43,#131a28);gap:12px}
+.zg-action-deck .zg-panel-head{align-items:flex-end}.zg-action-deck .zg-panel-head>div>small{color:#ffbf63;font-size:.67rem;letter-spacing:.14em;font-weight:800}
+.zg-action-deck .zg-panel-head h2{font-size:1.2rem}
+.zg-action-deck .zg-object-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.zg-action-deck .zg-object-tabs button{display:flex;min-height:44px;gap:7px;flex:1 1 70px;justify-content:center;padding:7px;font-size:.78rem}
+.zg-action-deck .zg-object-tabs .zg-game-icon{width:18px;height:18px}
+.zg-action-deck .zg-action{min-height:62px;background:#1b2534;border-color:#485770}
+.zg-action-deck .zg-action[aria-pressed=true]{background:#163f42;border-color:#5bf2d8}
+.zg-next-moment{display:grid;gap:14px;min-width:0;align-content:start}
+.zg-story-prompt{padding:5px 2px 12px;border-bottom:1px solid #344158;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.zg-story-copy{min-width:0}.zg-story-copy>small{color:#ffbf63;font-weight:800;letter-spacing:.12em;font-size:.72rem}
+.zg-story-copy h2{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:900;letter-spacing:-.025em;margin:6px 0!important}
+.zg-story-copy p{color:#c8d0e5;font-size:1rem;line-height:1.55}
+.zg-life-stars{display:flex;gap:5px;color:#919cb3;padding-top:8px}
+.zg-life-stars span{display:grid;place-items:center;width:25px;height:25px;border:1px solid #50627b;border-radius:50%;font-size:.9rem}
+.zg-life-stars span.complete{color:#84ffe4;background:#075a52;border-color:#3dd6b0}
+.zg-destination-list{display:grid;gap:10px}
+.zg-destination{position:relative;isolation:isolate;min-height:128px;display:flex;align-items:flex-end;justify-content:space-between;gap:9px;text-align:left;padding:15px;border:1px solid #7c6b56;border-radius:15px;overflow:hidden;background:center/cover no-repeat;color:#fff}
+.zg-destination:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101423f4 4%,#121828af 52%,#0a151b32)}
+.zg-dest-work{background-image:url('/assets/zta-hub/work.webp')}.zg-dest-town{background-image:url('/assets/zta-hub/people.webp')}
+.zg-destination:hover,.zg-destination:focus-visible{border-color:#ffbf63;box-shadow:0 0 0 2px #ffbf6355}
+.zg-destination>span{display:grid;gap:4px;min-width:0}.zg-destination>span>small:first-child{font-size:.65rem;letter-spacing:.12em;color:#ffd995;font-weight:800}
+.zg-destination strong{font-size:1.38rem;font-weight:900;line-height:1.1}.zg-destination small{color:#e2e5f1;font-size:.82rem}
+.zg-destination>.zg-game-icon{padding:8px;width:38px;height:38px;border-radius:11px;background:#ffc06d;color:#18202a;box-shadow:0 3px 16px #0008}
+.zg-moment-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.zg-moment-actions button{padding:10px;justify-content:flex-start;gap:7px;font-size:.88rem;line-height:1.2;min-height:54px;background:#171f31}
+.zg-moment-actions .zg-game-icon{color:#ffbf63;width:20px;height:20px}
+.zg-current-path{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(90deg,#202a40,#151a2a);border:1px solid #405371;border-radius:14px;padding:13px}
+.zg-current-path>div{display:grid;min-width:0;gap:4px}.zg-current-path>div>small{font-size:.66rem;letter-spacing:.12em;color:#c2b8ff;font-weight:800}
+.zg-current-path strong{font-size:1.02rem}.zg-current-path p{color:#b9c2d7;font-size:.8rem}.zg-current-path button{padding:10px;border-radius:50%;min-width:44px;min-height:44px}
+.zg-game-details{border:1px solid #37435a;border-radius:12px;background:#131b2a;min-width:0;overflow:hidden}
+.zg-game-details>summary{padding:13px 15px;min-height:44px;cursor:pointer;font-weight:750;color:#d7e3f4}
+.zg-game-details[open]>summary{border-bottom:1px solid #37435a;color:#8cf4dd}
+.zg-game-details[open]>:not(summary){margin:10px;max-width:calc(100% - 20px)}
+.zg-game-toast{position:fixed;z-index:15;right:max(16px,calc((100vw - 1260px)/2));bottom:88px;display:flex;align-items:flex-start;gap:10px;padding:13px 14px;background:#123833f5;border:1px solid #6be8c9;border-radius:14px;color:#e8fff8;max-width:min(390px,calc(100vw - 30px));box-shadow:0 12px 38px #0008;animation:zg-toast-in .2s ease-out}
+.zg-game-toast-error{background:#452931f5;border-color:#ff8a7a;color:#ffe6e1}
+.zg-game-toast>div{display:grid;gap:5px;min-width:0}.zg-game-toast>div>small{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:#a1edda;font-weight:800}.zg-game-toast-error>div>small{color:#ffbfba}
+.zg-game-toast>div>strong{overflow-wrap:anywhere}.zg-game-toast>button{width:44px;height:44px;flex:none;display:grid;place-items:center;border:1px solid #8bc4b544;border-radius:9px;background:#101e29aa;color:#fff}
+.zg-outcome-tags{display:flex;gap:6px;flex-wrap:wrap}.zg-outcome-tags span{font-size:.75rem;border:1px solid #74d4c571;background:#0c2929;border-radius:999px;padding:4px 8px;color:#c6fcf0}
+@keyframes zg-toast-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.zg-encounter-label,.zg-context-title small{color:#ffbf63;font-size:.7rem;letter-spacing:.13em;font-weight:800}
+.zg-game-reward{padding:17px;background:radial-gradient(ellipse at 100% 0%,#3d5966,#142a32);border:1px solid #3dd6b0;border-radius:14px;display:grid;gap:4px}.zg-game-reward small{font-size:.76rem;letter-spacing:.09em;color:#affce3;font-weight:700}.zg-game-reward strong{font-size:2rem;color:#78ffe0}
+.zg-town-game{display:grid;gap:13px;min-width:0}.zg-town-hero{position:relative;min-height:190px;display:flex;align-items:flex-end;background:linear-gradient(90deg,#111c2aee,#111b2840),url('/assets/environments/city/environment-residential-street-v01.webp') center/cover;border:1px solid #987d55;border-radius:20px;padding:22px}
+.zg-town-hero small{color:#ffbf63;font-size:.73rem;letter-spacing:.12em;font-weight:800}.zg-town-hero h2{font-size:clamp(1.6rem,4vw,2.5rem);font-weight:900;line-height:1.1}.zg-town-hero p{margin-top:7px;color:#eae4d7}
+.zg-town-caption{color:#c6d2e4;padding-inline:3px}.zg-town-directory{grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}.zg-town-place{padding:0;overflow:hidden;position:relative;display:block;border-color:#667083;background:#161d2b}
+.zg-town-place img{display:block;border-radius:0;aspect-ratio:4/3;object-fit:cover}.zg-town-place>div{display:grid;gap:4px;padding:10px;text-align:left;min-width:0}.zg-town-place strong{font-size:1rem}.zg-town-place small{color:#b9cce4;overflow-wrap:anywhere}
+.zg-town-encounter{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:16px;align-items:start}.zg-town-encounter .zg-town-scene{aspect-ratio:5/4;min-height:320px;margin:0;border:1px solid #a77a4f;border-radius:20px}
+.zg-town-location{position:absolute;top:14px;left:14px;z-index:2;background:#142132e6;border:1px solid #8daccd88;padding:7px 12px;border-radius:99px;font-weight:800}
+.zg-town-scene .zg-dialogue{position:absolute;z-index:2;bottom:14px;left:14px;right:14px;background:#0d1525ed;border:1px solid #b9acdd;border-left:4px solid #8b7cff;padding:14px;border-radius:12px;display:grid;gap:5px}
+.zg-dialogue strong{color:#c6b9ff;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em}.zg-dialogue p{font-size:1rem;color:#f2f4ff;line-height:1.5}
+.zg-encounter-choices{display:grid;gap:12px;padding:18px;border-radius:20px;border:1px solid #3b4e66;background:#161f32}.zg-encounter-choices h3{font-size:1.25rem;font-weight:850}.zg-encounter-choices>p{font-size:.85rem;color:#cfdaef}.zg-encounter-choices button{min-height:50px}
+.zg-world-heading{padding:8px 0}.zg-world-heading h1{font-weight:900}.zg-world-card img{aspect-ratio:16/9}.zg-world-card:hover{box-shadow:0 0 0 2px #f9bd7040}
+.zg-context-controls{background:linear-gradient(140deg,#242f47,#151c2c);border-color:#5c6e88}.zg-context-controls>h3{font-size:1.24rem;font-weight:800;color:#f4eee4}
+.zg-ready-meter{display:block;width:100%;height:9px;accent-color:#3dd6b0}
+.zg-round-track{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:100px;background:#101a2b;border:1px solid #465974;padding:11px 14px}
+.zg-round-track>div{display:flex;gap:8px}.zg-round-track span{width:12px;height:12px;border:1px solid #8b9db7;border-radius:50%;background:#28364b}.zg-round-track span.active{border-color:#ffd390;background:#f8b961;box-shadow:0 0 8px #ffbf63}.zg-round-track span.done{background:#3dd6b0;border-color:#3dd6b0}
+.zg-detail-grid:has(.zg-day-review) .zg-detail-art{background-color:#192235;min-height:440px;aspect-ratio:4/4.4}.zg-detail-grid:has(.zg-day-review) .zg-detail-art:after{content:"";position:absolute;inset:0;background:#08152c42;pointer-events:none}
+@media(max-width:900px){.zg-game-home{grid-template-columns:minmax(0,1.45fr) minmax(260px,1fr);gap:15px}.zg-destination{min-height:112px}.zg-town-directory{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+ .zg-shell{gap:11px}.zg-game-home{display:flex;flex-direction:column;gap:12px;width:100%}.zg-home-stage,.zg-next-moment{width:100%;min-width:0}
+ .zg-home-stage{border-radius:17px}.zg-home-stage .zg-scene{aspect-ratio:4/3}.zg-home-stage .zg-hero-character{left:12%;width:49%;height:92%}.zg-home-stage .zg-scene-name{left:13px;bottom:13px}.zg-home-stage .zg-scene-name h1{font-size:1.55rem}.zg-home-stage .zg-scene-name p{max-width:150px;font-size:.69rem}.zg-home-stage .zg-scene-status{width:42%;min-width:0;padding:8px}
+ .zg-home-stage .zg-hotspots button{width:44px;height:44px}.zg-home-stage .zg-hotspots .zg-game-icon{width:19px;height:19px}
+ .zg-action-deck{padding:12px;gap:9px}.zg-action-deck .zg-panel-head>span{font-size:.68rem}.zg-action-deck .zg-object-tabs button{flex:1 1 55px;min-height:44px;padding:6px 3px;font-size:.7rem;gap:4px}.zg-action-deck .zg-object-tabs .zg-game-icon{width:16px;height:16px}
+ .zg-next-moment{gap:10px}.zg-destination-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.zg-destination{min-height:111px;padding:10px;border-radius:12px;align-items:flex-end;gap:4px}.zg-destination strong{font-size:1rem}.zg-destination>span>small:first-child{font-size:.55rem}.zg-destination small{font-size:.68rem}.zg-destination>.zg-game-icon{padding:6px;width:29px;height:29px}
+ .zg-story-copy h2{font-size:1.28rem}.zg-story-copy p{font-size:.92rem}.zg-story-prompt{padding-bottom:8px}.zg-life-stars{gap:3px}
+ .zg-game-toast{left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));max-width:none;padding:9px 11px}
+ .zg-town-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.zg-town-hero{min-height:145px;padding:15px}.zg-town-encounter{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.zg-town-encounter .zg-town-scene{min-height:0;aspect-ratio:4/3;border-radius:15px}
+ .zg-town-scene img{bottom:13%}.zg-town-scene .zg-dialogue{bottom:8px;left:8px;right:8px;padding:9px}.zg-dialogue p{font-size:.86rem}.zg-encounter-choices{padding:13px;gap:9px;border-radius:14px}
+ .zg-detail-grid:has(.zg-day-review) .zg-detail-art{min-height:0;aspect-ratio:16/8}.zg-detail-grid:has(.zg-day-review) .zg-detail-art>img{height:100%;left:43%;width:50%;bottom:0}
+}
+@media(max-width:350px){.zg-action-deck .zg-object-tabs button{flex:1 1 82px}.zg-current-path>div{min-width:0}.zg-destination>span>small:last-child{display:none}.zg-life-stars span{width:22px;height:22px}}
+
+.zg-game-toast{pointer-events:none}.zg-game-toast>button{pointer-events:auto}
+
+.zg-context{align-items:start}
+.zg-context-art{width:100%;max-width:100%;min-width:0;align-self:start}
+.zg-context-controls,.zg-town-encounter,.zg-encounter-choices,.zg-town-scene{min-width:0;max-width:100%}
+.zg-shift-moment{display:grid;gap:10px}
+.zg-shift-moment h3{font-size:1.12rem;font-weight:800}
+.zg-shift-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.zg-shift-choices button{min-height:60px;background:linear-gradient(140deg,#254153,#18302f);border-color:#439f9e;justify-content:center;text-align:center}
+.zg-shift-moment>small{color:#b6c4d5;font-size:.75rem}
+.zg-town-scene .zg-town-avatar{bottom:16%;height:69%}
+.zg-town-scene .zg-town-npc{bottom:14%;height:62%}
+@media(max-width:680px){
+ .zg-action-deck .zg-object-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+ .zg-action-deck .zg-object-tabs button{display:grid;justify-items:center;gap:3px;padding:5px 1px;font-size:.64rem;min-width:0;overflow-wrap:anywhere}
+ .zg-home-stage .zg-scene-name{left:9px;padding:5px 9px;background:#101827bc;border-radius:8px;max-width:54%}
+ .zg-home-stage .zg-scene-name p{font-size:.68rem;line-height:1.2;max-width:130px}
+ .zg-shift-choices button{font-size:.86rem;padding:8px;min-height:52px}
+ .zg-home-stage .zg-hotspots button small{font-size:.64rem}
+}
+
+.zg-ready-meter{appearance:none;overflow:hidden;border:0;border-radius:99px;background:#353f51}
+.zg-ready-meter::-webkit-progress-bar{background:#353f51;border-radius:99px}
+.zg-ready-meter::-webkit-progress-value{background:linear-gradient(90deg,#238c8d,#70f8d8);border-radius:99px}
+.zg-ready-meter::-moz-progress-bar{background:linear-gradient(90deg,#238c8d,#70f8d8);border-radius:99px}
+@media(max-width:680px){
+ .zg-context-art{aspect-ratio:16/9}
+ .zg-context-art>img{height:90%;bottom:0}
+ .zg-context-controls{padding:12px;gap:9px}
+ .zg-context-controls h2{font-size:1.13rem}
+ .zg-context-controls .zg-game-reward{display:flex;align-items:center;justify-content:space-between;padding:10px}
+ .zg-game-reward small{font-size:.67rem}.zg-game-reward strong{font-size:1.43rem}
+ .zg-home-stage .zg-hotspots button small{display:none}
+ .zg-town-scene .zg-town-avatar{bottom:11%;height:66%}
+ .zg-town-scene .zg-town-npc{bottom:12%;height:60%}
+}

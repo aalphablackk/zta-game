@@ -208,3 +208,7 @@ The owner requested continued implementation on separate branches. Stack the rev
 ### 2026-12-29 — Review-only daily recovery decision
 
 Keep the 1,440-minute personal clock authoritative. Before an explicit end-day confirmation, show the day's real activities and a non-mutating sleep projection including known prepaid-housing recovery. Do not preview deterministic market movements or royalties, add automatic time, or change save schema. Keep the final day transition and voluntary unfinished-day choice with the player. Show the last completed day's existing persisted summary rather than inventing data. Owner acceptance remains open.
+
+### 2026-12-29 — Game-first presentation (owner direction)
+
+The game should feel like entering a life, not filling an administrative interface. The home room, player, actual in-world interactions, meaningful narrative choices and consequence feedback come first. Keep optional detailed records in secondary menus. For a local job, offer a simple playable three-task moment and a direct completion route; neither adds time or changes the reward until the same authoritative engine action is committed. Preserve all existing phase branches, original assets, 24-hour day, and offline persistence. This is a tested local review slice, not an assertion that the entire open world is complete.

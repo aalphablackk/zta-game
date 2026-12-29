@@ -25,8 +25,10 @@ export function DayReviewPanel({
   const shortfall = review.belowTargetMinutes;
   return <section className="zg-panel zg-section zg-day-review" aria-labelledby="zg-day-review-heading">
     <header className="zg-panel-head">
-      <h2 id="zg-day-review-heading">Rest for tomorrow</h2><span>Day {game.clock.day} review</span>
+      <h2 id="zg-day-review-heading">Rest for tomorrow</h2><span>Day {game.clock.day} · lights out</span>
     </header>
+    <p>Settle in for the night. You have {dayDuration(review.remainingMinutes)} left in your day.</p>
+    <details className="zg-game-details"><summary>Open today&apos;s journal</summary>
     <div className="zg-day-balance">
       <div><small>Used today</small><strong>{dayDuration(review.activeMinutes)}</strong></div>
       <div><small>Time left</small><strong>{dayDuration(review.remainingMinutes)}</strong></div>
@@ -43,6 +45,7 @@ export function DayReviewPanel({
       {review.time.filter(category => category.minutes > 0).map(category =>
         <li key={category.id}><span>{category.label}</span><strong>{dayDuration(category.minutes)}</strong></li>)}
     </ul>}
+    </details>
     <label htmlFor="zg-sleep">Sleep duration (minutes)</label>
     <div className="zg-day-presets" aria-label="Sleep presets">
       {presets.map(preset => <button key={preset.minutes} className="zg-secondary" type="button"
@@ -64,7 +67,7 @@ export function DayReviewPanel({
       {shortfall > 0 && <p className="zg-day-warning">You are {dayDuration(shortfall)} below your 8-hour sleep target. Ending now adds that time to your sleep debt. You may still choose to proceed.</p>}
       {review.remainingMinutes === 0 && <p>There is no time left today. End the day to begin a fresh 24-hour budget.</p>}
     </div>
-    <p>Sleep and overnight recovery only happen when you confirm. Investment, royalty and relationship settlement also run when the new day begins.</p>
+    <p>Tomorrow waits for your choice. Sleeping restores your energy; any unused time stays behind.</p>
     <button className="zg-primary zg-wide" onClick={onEnd}>End day &amp; sleep →</button>
     <button className="zg-secondary zg-wide" onClick={onKeepPlaying}>Keep playing today</button>
   </section>;

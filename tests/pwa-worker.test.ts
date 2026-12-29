@@ -18,6 +18,7 @@ const required = [
   "assets/characters/npc-cast/npc-musician-zara.svg",
   "assets/characters/npc-cast/npc-rival-ife.svg",
   "assets/environments/locations/environment-city-center.svg",
+  "assets/environments/city/environment-residential-street-v01.webp",
   "assets/environments/interiors/environment-interior-cafe-v01.svg",
   "assets/environments/venues/environment-public-library-v01.webp",
   "assets/environments/venues/environment-music-studio-v01.webp",
@@ -46,6 +47,7 @@ describe("offline build cache", () => {
       expect(first).toContain("/_next/static/chunks/app.js");
       expect(first).toContain("housing-shared-room.svg");
       expect(first).toContain("npc-teacher-miriam.svg");
+      expect(first).toContain("environment-residential-street-v01.webp");
       expect(first).not.toContain("private-user.json");
       writeFileSync(join(root, "_next/static/chunks/app.js"), "changed");
       expect(build(root)).not.toBe(first);
